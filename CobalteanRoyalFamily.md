@@ -7,11 +7,25 @@
 1. There are new Cobalteans, and some of the people on this list are dead or missing.
 1. Missing and dead Cobalteans are in italics; those of the Blood of Amber are in color.
 
-The [Cobalt Family Bush](http://www2.primushost.com/~dskern/amber/CobaltXtreeXcolor.GIF) is more graphic, but outdated.
+The [Cobalt Family Bush](http://www2.primushost.com/~dskern/amber/CobaltXtreeXcolor.GIF) is more graphic, but outdated:
 
-The [![Cobalt Family Bush](http://web.mit.edu/~dskern/www/amber/CobaltXtreeXcolor.GIF "Cobalt Family Bush")](http://web.mit.edu/~dskern/www/amber/CobaltXtreeXcolor.GIF) is more graphic, but outdated.
+[![Cobalt Family Bush](http://web.mit.edu/~dskern/www/amber/CobaltXtreeXcolor.GIF "Cobalt Family Bush")](http://web.mit.edu/~dskern/www/amber/CobaltXtreeXcolor.GIF)
 
 ### People:
+
+Dana
+ : ???? Ancient, abdicated Queen of Cobalt. Designer of the Spiral. A charming old lady, she is an old grandmotherly type. She doesn't get out much anymore, and leaves the governance of Cobalt to her daughter. Mother of Aurelia, Duke, and Bast. 
+Aurelia
+ : ???, Daughter of Dana and an unknown elder god. Aura to her friends, she rules Cobalt. She's an amazing one for taking care of problems once they happen, but she tends not to foresee them. Powerful as all get out. Current wielder of the Gem of Fate. Mother of Beryl, Ozma, Fiona, Erica, Coral, Cynthia, Derek, Alia, Finndo, Blaze, Llewellyn, Brandy, Flavius, Julia, Isis, Guinevere, and Chance.
+*Duke*
+ : (???), Son of Dana and an Elder God. Weirdo. Vanished into the Fractal Realm a long time ago. Father of Erica, Coral, Cynthia, and Derek.
+ Beryl
+  : 737, Daughter of Aura and Mortalius, the Warlord of the Fractal Realm. Ancient Warrior. She is Master of Arms for Cobalt, and is the coordinator for the defenses of that place with Cynthia, Finndo, and Julia, also working closely with Ylwin (Marshal of Sapphire) and Lapis Lazuli's force  ommanders. Mother of Beryllium and Pyar.
+*Ozma*
+ : (714) Daughter of Aura and Mortalius. Dead. Mother of Osric.
+ *Fiona*
+  : (712) Daughter of Aura and Mortalius. Dead. Mother of Caerlas.
+
 
  + **Dana** -- ???? Ancient, abdicated Queen of Cobalt. Designer of the Spiral. A charming old lady, she is an old grandmotherly type. She doesn't get out much anymore, and leaves the governance of Cobalt to her daughter. Mother of Aurelia, Duke, and Bast. 
  + **Aurelia** -- ???, Daughter of Dana and an unknown elder god. Aura to her friends, she rules Cobalt. She's an amazing one for taking care of problems once they happen, but she tends not to foresee them. Powerful as all get out. Current wielder of the Gem of Fate. Mother of Beryl, Ozma, Fiona, Erica, Coral, Cynthia, Derek, Alia, Finndo, Blaze, Llewellyn, Brandy, Flavius, Julia, Isis, Guinevere, and Chance.
@@ -72,4 +86,5 @@ The [![Cobalt Family Bush](http://web.mit.edu/~dskern/www/amber/CobaltXtreeXcolo
  + <SPAN class="quadrupleChildOfOberon">**Cera**</span> -- 8, Daughter of Damiana and Hadrian. A quiet child.
  + <SPAN class="quadrupleChildOfOberon">**Alan**</SPAN> -- 4, Son of Catherine and Alaric. Born not long ago at all, he is presently going through basic schooling in Sapphire. Still a child.
  + **Kieranne** -- 3, Son of Loviatar and Leo. Destined for Bad Things. As powerful as his father, but with his mother's control. He is also a functioning psionic (Telepathy and Coercion). Involved in the kidnapping and torturing of Serena and Tazik. Got away.
+
 
