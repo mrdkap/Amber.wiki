@@ -1,12 +1,17 @@
 ## Cobaltean Royal Family
 
-Notes:
+### Notes:
+
 1. Ages are as of the introduction of Cobalt, two time jumps and one Spiral boom ago, needs much updating.
 1. Many Cobalteans have the same name as other Real people, but the [Benedict](BenedictOfOberon) ''is'' Benedict of [Amber](ShadowKolvir).
 1. There are new Cobalteans, and some of the people on this list are dead or missing.
 1. Missing and dead Cobalteans are in italics; those of the Blood of Amber are in color.
 
 The [Cobalt Family Bush](http://www2.primushost.com/~dskern/amber/CobaltXtreeXcolor.GIF) is more graphic, but outdated.
+
+The [![Cobalt Family Bush](http://web.mit.edu/~dskern/www/amber/CobaltXtreeXcolor.GIF "Cobalt Family Bush")](http://web.mit.edu/~dskern/www/amber/CobaltXtreeXcolor.GIF) is more graphic, but outdated.
+
+### People:
 
  + **Dana** -- ???? Ancient, abdicated Queen of Cobalt. Designer of the Spiral. A charming old lady, she is an old grandmotherly type. She doesn't get out much anymore, and leaves the governance of Cobalt to her daughter. Mother of Aurelia, Duke, and Bast. 
  + **Aurelia** -- ???, Daughter of Dana and an unknown elder god. Aura to her friends, she rules Cobalt. She's an amazing one for taking care of problems once they happen, but she tends not to foresee them. Powerful as all get out. Current wielder of the Gem of Fate. Mother of Beryl, Ozma, Fiona, Erica, Coral, Cynthia, Derek, Alia, Finndo, Blaze, Llewellyn, Brandy, Flavius, Julia, Isis, Guinevere, and Chance.
