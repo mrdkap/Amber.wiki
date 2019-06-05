@@ -1,5 +1,7 @@
 <!DOCTYPE svg PUBLIC "-//W3C//DDTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg width="5em" height="1.5em" version="1.1" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0" y="0" width="100%" height="100%" fill="black" />
+  <!--
+      <rect x="0" y="0" width="100%" height="100%" fill="black" />
+  -->
   <text x="0" y="50%" fill="red">Beauregard</text>    
 </svg>
