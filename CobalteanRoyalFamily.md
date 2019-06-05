@@ -13,20 +13,6 @@ The [Cobalt Family Bush](http://www2.primushost.com/~dskern/amber/CobaltXtreeXco
 
 ### People:
 
-Dana
- : ???? Ancient, abdicated Queen of Cobalt. Designer of the Spiral. A charming old lady, she is an old grandmotherly type. She doesn't get out much anymore, and leaves the governance of Cobalt to her daughter. Mother of Aurelia, Duke, and Bast. 
-Aurelia
- : ???, Daughter of Dana and an unknown elder god. Aura to her friends, she rules Cobalt. She's an amazing one for taking care of problems once they happen, but she tends not to foresee them. Powerful as all get out. Current wielder of the Gem of Fate. Mother of Beryl, Ozma, Fiona, Erica, Coral, Cynthia, Derek, Alia, Finndo, Blaze, Llewellyn, Brandy, Flavius, Julia, Isis, Guinevere, and Chance.
-*Duke*
- : (???), Son of Dana and an Elder God. Weirdo. Vanished into the Fractal Realm a long time ago. Father of Erica, Coral, Cynthia, and Derek.
- Beryl
-  : 737, Daughter of Aura and Mortalius, the Warlord of the Fractal Realm. Ancient Warrior. She is Master of Arms for Cobalt, and is the coordinator for the defenses of that place with Cynthia, Finndo, and Julia, also working closely with Ylwin (Marshal of Sapphire) and Lapis Lazuli's force  ommanders. Mother of Beryllium and Pyar.
-*Ozma*
- : (714) Daughter of Aura and Mortalius. Dead. Mother of Osric.
- *Fiona*
-  : (712) Daughter of Aura and Mortalius. Dead. Mother of Caerlas.
-
-
  + **Dana** -- ???? Ancient, abdicated Queen of Cobalt. Designer of the Spiral. A charming old lady, she is an old grandmotherly type. She doesn't get out much anymore, and leaves the governance of Cobalt to her daughter. Mother of Aurelia, Duke, and Bast. 
  + **Aurelia** -- ???, Daughter of Dana and an unknown elder god. Aura to her friends, she rules Cobalt. She's an amazing one for taking care of problems once they happen, but she tends not to foresee them. Powerful as all get out. Current wielder of the Gem of Fate. Mother of Beryl, Ozma, Fiona, Erica, Coral, Cynthia, Derek, Alia, Finndo, Blaze, Llewellyn, Brandy, Flavius, Julia, Isis, Guinevere, and Chance.
  + *Duke* -- (???), Son of Dana and an Elder God. Weirdo. Vanished into the Fractal Realm a long time ago. Father of Erica, Coral, Cynthia, and Derek.
@@ -37,7 +23,7 @@ Aurelia
  + **Coral** -- 571, Daughter of Aura and Indra. [Melkizedik](TimeLordMelkizedik)'s Apprentice. She could have been a warrior to rival Erica or Blaze, but instead focused her attentions and energy on Cerulean until it cracked. Wearer of the Cerulean Crown. She is an accomplished shapeshifter, poet, architect, musician, and the best fortune-teller of the family. She's not a bad warrior, just nowhere near as good as she could be if she put her mind to it. Mother of Carlton and Leo.
  + **Cynthia** -- 526, Daughter of Aura and Indra. A fascinating woman, she has often been compared to a beautiful snake. She is usually encased in black leather that would impress a cenobite. Admiral of the Northern Fleet. Mother of Cyndia, Samantha, and Loviatar.
  + **Derek** -- 485, Son of Aura and Indra. Captain of the Palace Guard. Has a thing for Coral, but she's oblivious. Wields an immense magical axe named Syrbal, which can split mountains and cut canyons in flat land. He is known for tremendous feats of Endurance. Father of Francesca, Hadrian, Flavius, Julia, Guinevere, Lily, Vale, and Damien.
- + <SPAN class="doubleChildOfOberon">*Beauregard*</span> -- (399), Erica and Benedict's son. Dead; died of treachery trying to negotiate a treaty with the FractalRealm.  Avenged by Cynthia. A PC. Father of Charlemagne, Samantha, Catherine, Paulette, and Natasha.
+ + <SPAN class="doubleChildOfOberon" style="color:red">*Beauregard*</span> -- (399), Erica and Benedict's son. Dead; died of treachery trying to negotiate a treaty with the FractalRealm.  Avenged by Cynthia. A PC. Father of Charlemagne, Samantha, Catherine, Paulette, and Natasha.
  + <SPAN class="doubleChildOfOberon">*Caerlas*</span> -- (399) Fiona and Benedict's daughter. Dead. Mother of Hadrian.
  + <SPAN class="doubleChildOfOberon">**Cyndia**</SPAN> -- 399, Cynthia and Benedict's daughter. Also called Cindy. Guildmistress of the WarriorsGuild, fighting her way up to the top to earn the respect of the guild. She has inherited her mother's deviousness, but tends more to practical jokes than torture. Not that her mother would torture anyone, mind you... Mother of Charlemagne and Sirona.
  + <SPAN class="doubleChildOfOberon">*Carlton*</SPAN> -- (399), Coral and Benedict's son. Died in the SpiralExplosion. A shapeshifter as well, but far more pragmatic than his mother. Has little interest in Cerulean.  Known for his good taste in clothing, and his engineering skills. Father of Steven, Jillian, and Rowan.
