@@ -74,5 +74,14 @@ The [Cobalt Family Bush](http://www2.primushost.com/~dskern/amber/CobaltXtreeXco
  + <a class="quadrupleChildOfOberon" name="alan">![Alan](Alan.svg "Alan")</a> -- 4, Son of [Catherine](#catherine) and [Alaric](#alaric). Born not long ago at all, he is presently going through basic schooling in Sapphire. Still a child.
  + **<a name="kieranne">Kieranne</a>** -- 3, Son of [Loviatar](#loviatar) and [Leo](#leo). Destined for Bad Things. As physically powerful as his father, but with his mother's control. He is also a functioning psionic (Telepathy and Coercion). Involved in the kidnapping and torturing of Serena and Tazik. Got away.  Is on a number of folks "Need to be hunted down as soon as we have time." list, including [Malachai](MalachaiOfCorwin).
  + *<a name="gaspar">Gaspar</a>* -- (?), Son of [Damiana](#damiana) and [Damien](#damien) after both were ghosts. He was born a ghost, and no one knows how that was done.  His temper-tantrums and the like are quite nasty hauntings. 
- * **<a name="kipo">Kipo</a>** -- ?, Son of [Bast](#bast) and Bucephalus. Occasionally strange behavior as the soul of [Beldan](BeldanOfBrandt) was merged before birth with Kipo's own soul.  But despite that seems to be equally comfortable in the shape of a horse, a cat, and a chandroid individual.  Has yet to master language though.
+ + **<a name="kipo">Kipo</a>** -- ?, Son of [Bast](#bast) and Bucephalus. Occasionally strange behavior as the soul of [Beldan](BeldanOfBrandt) was merged before birth with Kipo's own soul.  But despite that seems to be equally comfortable in the shape of a horse, a cat, and a chandroid individual.  Has yet to master language though.
 
+### Key:
+ + **Alive**
+ + *Dead or missing*
+ + <a class="doubleChildOfOberon" name="grandchild">![Grandchild of Oberon](Grandchild.svg "Grandchild Of Oberon")</a>
+ + <a class="tripleChildOfOberon" name="great-grandchild">![Great-Grandchild of Oberon](Great-grandchild.svg "Great-Grandchild of Oberon")</a>
+ + <a class="quadrupleChildOfOberon" name="great-great-grandchild">![Great-Great-Grandchild of Oberon](Great-great-grandchild.svg "Great-Great-Grandchild of Oberon")</a>
+ + <a class="tripleChildOfOberon,tripleChildOfOberon" name="great-grandchild-twice">![Great-Grandchild of Oberon Twice](Great-grandchild-twice.svg "Great-Grandchild of Oberon Twice")</a>
+ + <a class="tripleChildOfOberon,quadrupleChildOfOberon" name="great-grandchild-and-great-great">![Great-Grandchild and Great-Great-Grandchild of Oberon](Great-grandchild-and-great-great-grandchild.svg "Great-Grandchild and Great Great Grandchild of Oberon")</a>
+ 
