@@ -11,6 +11,10 @@ The [Cobalt Family Bush](http://www2.primushost.com/~dskern/amber/CobaltXtreeXco
 
 [![Cobalt Family Bush](http://web.mit.edu/~dskern/www/amber/CobaltXtreeXcolor.GIF "Cobalt Family Bush")](http://web.mit.edu/~dskern/www/amber/CobaltXtreeXcolor.GIF)
 
+This is a newer dot-generated picture (dot -Tsvg CobalteanRoyalFamily.gv -o CobalteanRoyalFamily.svg) from the [Cobalt Royal Family Bush GV file](CobalteanRoyalFamily.gv), but still needs updating with the information in the picture above:
+
+![Cobalt Royal Family Bush from dot](CobalteanRoyalFamily.svg "Cobalt Royal Family Bush from dot")
+  
 ### People:
 
  + **<a name="dana">Dana</a>** -- ???? Ancient, abdicated Queen of [Cobalt](CobaltPromontory). Designer of the Spiral. A charming old lady, she is an old grandmotherly type. She doesn't get out much anymore, and leaves the governance of [Cobalt](CobaltPromontory) to her daughter. Mother of [Aurelia](#aurelia), [Duke](#duke), and [Bast](#bast).
