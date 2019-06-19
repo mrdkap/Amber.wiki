@@ -1,4 +1,5 @@
 digraph "Cobalt Royal Family Bush" {
+	rankdir=LR;
 	Dana -> Aurelia;
 	Dana -> Duke;
 	Dana -> Bast;
