@@ -1,7 +1,7 @@
 ## War in Chaos Ends
  + [Celeste](CelesteOfBleys) is acknowledged in the [Courts](CourtsOfChaos) as the Regent to the Regent for the [King of Amber](KingOfAmber)
  + [Gwen](GwenOfDworkin](GwenOfDworkin)) is attacked on the [Rebman pattern](RebmaPattern)
- + Through [Laetatio](LaetatioOfCaelin)'s Trump shields (and bad stuff), the swarm of demons that is now controlled by [Jean](JeanOfFlorimel) is transported to "places not threatening to Laetatio".  Many of these places are later revealed to be cross-reality.
+ + Through [Laetatio](LaetatioOfRandom)'s Trump shields (and bad stuff), the swarm of demons that is now controlled by [Jean](JeanOfFlorimel) is transported to "places not threatening to Laetatio".  Many of these places are later revealed to be cross-reality.
  + [Zorro](ZorroOfAssassins), formerly the apprentice to [Princess Chandra](PrincessChandraOfAssassins), kills [House Swayvill](HouseSwayvill).  [Jean](JeanOfFlorimel) takes over the remnants of the house. [Log](//web.mit.edu/~dskern/amber/log990119.html#jeasway)
  + With the support of [Ilk](IlkandacianOfCara) and others, [Neville](NevilleOfEric) of [House Helgram](HouseHelgram) participates in a successful coup in his house, becoming the new House Second and placing an ally as House Head.
  + [Silver Lyra](SilverLyra) is crowned the [King of Chaos](KingOfChaos), replacing the absent (and presumably deceased) [Jance](JanceOfPhilosophers)

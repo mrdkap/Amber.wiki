@@ -1,8 +1,12 @@
 digraph "Cobalt Royal Family Bush" {
 	rankdir=LR;
+	Oberon [shape=box];
+	Benedict [shape=box];
 	Dana -> Aurelia;
 	Dana -> Duke;
 	Dana -> Bast;
+	Oberon -> Random [color=red];
+	Oberon -> Mirelle [color=red];
 	Aurelia -> Beryl;
 	Aurelia -> Ozma;
 	Aurelia -> Fiona;
@@ -44,12 +48,21 @@ digraph "Cobalt Royal Family Bush" {
 	Derek -> Lily;
 	Derek -> Vale;
 	Derek -> Damien;
+	edge [color=red];
+	Benedict -> Beauregard;
+	Benedict -> Caerlas;
+	Benedict -> Cyndia;
+	Benedict -> Carlton;
+	Benedict -> Osric;
+	Benedict -> Beryllium;
+	Benedict -> Alia;
+	edge [color=black];
 	Beauregard -> Charlemagne;
 	Beauregard -> Samantha;
 	Beauregard -> Catherine;
 	Beauregard -> Paulette;
 	Beauregard -> Natasha;
-	Caerkas -> Hadrian;
+	Caerlas -> Hadrian;
 	Cyndia -> Charlemagne;
 	Cyndia -> Sirona;
 	Carlton -> Steven;
@@ -63,8 +76,8 @@ digraph "Cobalt Royal Family Bush" {
 	Finndo -> Columbine;
 	Finndo -> Terrance;
 	Finndo -> Loviatar;
-	Francessca -> Jillian;
-	Francessca -> Damiana;
+	Francesca -> Jillian;
+	Francesca -> Damiana;
 	Hadrian -> Theresa;
 	Hadrian -> Cera;
 	Blaze -> Steven;
@@ -100,11 +113,12 @@ digraph "Cobalt Royal Family Bush" {
 	Damiana -> Rowan;
 	Damiana -> Cera;
 	Damiana -> Gaspar;
+	Random -> Kieron [style=dotted];
 	Alaric -> Alan;
 	Damien -> Althea;
 	Damien -> Gaspar;
 	Natasha -> Kieron;
 	Bast -> Kipo;
-	Leo -> Kieranne;
-	Loviatar -> Kieranne;
+	Leo -> Karanne;
+	Loviatar -> Karanne;
 }
