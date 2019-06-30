@@ -3,5 +3,5 @@
   <!--
       <rect x="0" y="0" width="100%" height="100%" fill="black" />
   -->
-  <text x="0" y="75%" font-style="italic" fill="#FF8C00">Great-Grandchild and Great-Great-Grandchild of Oberon</text>
+  <text x="0" y="75%" font-style="bold" fill="#FF8C00">Great-Grandchild and Great-Great-Grandchild of Oberon</text>
 </svg>
