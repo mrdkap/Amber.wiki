@@ -19,7 +19,7 @@ digraph "Cobalt Royal Family Bush" {
 	Valentine;
 	Leo;
 	Loviatar;
-	Oberon [fontcolor=red];
+	Oberon [fontcolor=red,URL="OberonOfDworkin"];
 	node [color=blue]; // Spiral Explosion
 	Carlton;
 	Hadrian;

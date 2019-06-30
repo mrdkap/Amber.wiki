@@ -209,8 +209,11 @@
 </g>
 <!-- Oberon -->
 <g id="node18" class="node"><title>Oberon</title>
+<g id="a_node18"><a xlink:href="OberonOfDworkin" xlink:title="Oberon">
 <polygon fill="none" stroke="black" points="482.588,-1124.81 425.588,-1124.81 425.588,-1088.81 482.588,-1088.81 482.588,-1124.81"/>
 <text text-anchor="middle" x="454.088" y="-1103.11" font-family="Times,serif" font-size="14.00" fill="red">Oberon</text>
+</a>
+</g>
 </g>
 <!-- Random -->
 <g id="node34" class="node"><title>Random</title>
