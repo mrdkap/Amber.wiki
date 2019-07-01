@@ -8,7 +8,7 @@
    + [House Cara](HouseCara) is infested with small black demons that appear from corners and multiply in the presence of the [Logrus](TheLogrus).  [Vlad](HouseCara), the House Second to [REN](House Cara) and titualur house head, is showing up in small pieces pattern-stapled to things around [Chaos](CourtsOfChaos) and the [Black Zone](BlackZone).
    + [House Jesby](HouseJesby) and its ways are "no longer contiguous with the [Courts](CourtsOfChaos)"
    + [House Sawall](HouseSawall) and its holdings are set on fire.
- + [Damia](DamianaOfCobalt) introduces herself to [Random](RandomOfOberon) as "Paulette", his mother (and technically [Queen in Amber](KingOfAmber)).
+ + [Damia](CobalteanRoyalFamily#damiana) introduces herself to [Random](RandomOfOberon) as "Paulette", his mother (and technically [Queen in Amber](KingOfAmber)).
  + "rioting" demons begin to appear in the [Courts of Chaos](CourtsOfChaos), followed by a massive invasion of heavily armored blue demons.
  + [Malachai](MalachaiOfCorwin) acts as Regent of [Amber](KolvirPromontory#shadowkolvir), and proposes to Serena.
  + [Zach](ZachariasOfJulian), [Auricle](AuricleOfTir), and [Theraat](TheraatOfVale) loot [Rhiannon](RhiannonOfFiona)'s magical laboratory and home, then travel to [Amber](KolvirPromontory#shadowkolvir).
@@ -73,7 +73,7 @@
  + [Cassanrda](CassandraOfCorwin) becomes the apprentice of [Princess Chandra](PrincessChandraOfAssassins), after discovering that the Sith are a cadet (fringe?) branch of the [Assassins Guild](AssassinsGuild).
 
 ## Party and Amber Formal Court
- + Formal Court is held in Amber by its two surviving queens:  [Clarissa](ClarissaOfDarkover) and [Damia](DamianaOfCobalt) (a.k.a. "Paulette").
+ + Formal Court is held in Amber by its two surviving queens:  [Clarissa](ClarissaOfDarkover) and [Damia](CobalteanRoyalFamily#damiana) (a.k.a. "Paulette").
    + [Neville](NevilleOfEric) (later revealed as ["Eric Junior"](NevilleOfEric)) arrives at the court somewhat by accident, on a tracking mission.  He survives the encounter because no one wants to upset [Flora](FlorimelOfOberon) by killing a guest at her function.
    + A shapeshifter from [House Helgram](HouseHelgram) is [pink morganti'd](MorgantiWeapon) and budded into by [Jean](JeanOfFlorimel), setting the stage for Jean's later consumption and assumption of the demon horde in [Chaos](CourtsOfChaos).
  + [Suhuy](LogrusMasterSuhuy) and [Gentleman Suhuy](GentlemanSuhuy) create a [Variable Pattern](VariablePattern) golem and pour [Toram](ToramOfMages)'s essence onto the [Primal Pattern](PrimalPattern), destroying it.  [Dworkin](DworkinOfAmber) is pissy, but distractable.
