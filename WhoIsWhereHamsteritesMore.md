@@ -1,12 +1,10 @@
- + <SPAN class="childOfOberon">[Corwin](HamsterCorwin)</SPAN>: Working with [Finndo](HamsterFinndo) to defend [House Swayvill](HouseSwayvill) in [Chaos](CourtsOfChaos)
- + <SPAN class="childOfOberon">[Caine](HamsterCaine)</SPAN>: The [Hamster Verse](HamsterVerse), trying to learn how to navigate the Nebula Logrus.
- + <SPAN class="childOfOberon">[Deirdre](HamsterDeirdre)</SPAN>: in [Darkover](DarkoverPromontory), laying Dworkinetics groundwork for a wooden samurai.
- + <SPAN class="childOfOberon">[Fiona](HamsterFiona)</SPAN>: The [Hamster Verse](HamsterVerse)
- + <SPAN class="childOfOberon">[Bleys](HamsterBleys)</SPAN>: The [Hamster Verse](HamsterVerse)
- + <SPAN class="childOfOberon">[Llewella](HamsterLlewella)</SPAN>: The [Hamster Verse](HamsterVerse), with Ted the former leafbug and their children.  [Llewwella](HamsterLlewella) is the only hamsterite known to have children.
- + <SPAN class="childOfOberon">[Brand](HamsterBrand)</SPAN>: The [Hamster Verse](HamsterVerse)
- + <SPAN class="childOfOberon">[Julian](HamsterJulian)</SPAN>: With, and trying to console [Zach](ZachariasOfJulian).
- + <SPAN class="childOfOberon">[Gerard](HamsterGerard)</SPAN>: The [Hamster Verse](HamsterVerse).  For a while, [Gerard](HamsterGerard) was the Steward of [Castle Amber](KolvirPromonotory), and has now returned to the castle to hang out (unofficially) on the arm of the throne.
- + <SPAN class="childOfOberon">[Flora](HamsterFlorimel)</SPAN>: The [Hamster Verse](HamsterVerse).  Kinda hot, for a hamster.  [Rainbow](RainbowOfDancers) can be blamed for this.
- + <SPAN class="childOfOberon">[Random](HamsterRandom)</SPAN>: Was in Shadow exploring what might and might not effect his physiology, is rumored to be wherever the newly reconstructed [Healers Guild](ChaosGuilds) is.
- + <SPAN class="childOfOberon">[Mirelle](HamsterMirelle)</SPAN>: The [Hamster Verse](HamsterVerse), after being recreated.  The first [Mirelle](HamsterMirelle) died on the Pattern, not realizing the difficulties inherent in quadrupeds navigating the Pattern.
+## Hamsterites
+
+Dworkinetics:
+: A whole new way of looking at an individuals place in the universe.
+
+Hamsterverse:
+The [Hamsterverse](Hamster Verse) is their new home. An invite there is a signal honor, or a statement that you need to spend some time studying Dworkinetics.  Sometimes both.
+
+Compassion:
+The Hamsterites are quite compassionate, and are often willing to help those who have befrended them.

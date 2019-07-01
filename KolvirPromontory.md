@@ -1,25 +1,34 @@
 The area lumped together as "Amber" rests on the Kolvir Promontory (which in turn is supported by a 'kraken', not a Serpent.)
 
 On this promontory are:
- + Primal Kolvir
+ + <a name="primalkolvir">Primal Kolvir</a>
 : + The location of the [Primal Pattern](PrimalPattern), a slow and primal location where few powers work.  The true underpinning of this side of reality, and not well known at all.
 : + The [Primal Pattern](PrimalPattern) is protected by the replacement Wixer.  This Wixer was designed by [Jean](JeanOfFlorimel) and [Ilk](IlkandacianOfCara), then made real by [Logrus Master Suhuy](LogrusMasterSuhuy) and [Dworkin](DworkinOfAmber).  Parts of the new Wixer were designed by other people, including [Snarsht](SnarshtOfBeastmasters).  One of Wixer's armaments is [Dworkin-Brau](DworkinBrau).
 
- + Shadow Kolvir
+ + <a name="shadowkolvir">Shadow Kolvir</a>
 : "One shadow over", what most people mean when they say "Amber".
 
- + Castle Amber
+ + <a name="castleamber>Castle Amber</a>
 : + Seat of the [King of Amber](KingOfAmber), a sprawling manse reinforced with pattern by [Dworkin](DworkinOfAmber)
 : + Castle Amber was the home of the [Kolvir Pattern](KolvirPattern) until that pattern was taken by [Oberon](OberonOfDworkin), then yanked out and unwalked by [Ferro](FerroOfDworkin)
 : + The place Trump for Castle Amber goes to the courtyard, which is extensively trapped.
 
- + Amber City
+ + <a name="ambercity">Amber City</a>
 : + A smallish seaport city near the castle, devastated by a number of disasters, rebuilding planned by [Neville](NevilleOfEric)
 : + There is a bar in Amber City that is still open; people who go in don't tend to leave, so they apparently haven't noticed the problems.
 : + [Realms Master Shiryu](RealmsMasterShiryu) moved [House Helgram](HouseHelgram) to Amber City; the order-tolerant members of [Neville's](NevilleOfEric) house live there.  (Most of the rest did not survive the transition.)
 
-The paths into Shadow Kolvir include the sea lanes and the [Forest of Arden](ForestOfArden), as well as the [Vale of Garnath](ValeOfGarnath).
+ + <a name="tir">Tir-na Nóg'th</a>
+: + Now missing, this Moon-potent city only showed up at certain times, attached to a stair of rocks.  It was the place that the [Tir Pattern](TirPattern) was anchored to.  A place of visions, dreams, and possiblities.  Possibly a connection between other Chords.
 
-Most of the [Golden Circle Kingdoms](GoldenCircleKingdoms) have fallen to the shores of Kolvir Promontory after the [Shaodw Purge](ShadowPurge), and are being helped by [Neville](NevilleOfEric), Amber's king.
+ + <a name="rebma">Rebma Castle and City</a>
+: + Originally a perfect reflection of Amber's castle and city when the [Rebma Pattern](RebmaPattern] first came into existence, it has grown and changed over the years.
+: + Under the sea, there was a sharp line as to where the limits of Rebma was, the pressure wall of the ocean, was quite strong, and breathing, while not a problem in Rebma for oxygen breather, was much more of a challenge.
+: + At various times more or less loyal to whomever was [King of Amber](KingOfAmber).
+: + The destruction of Rebma was quite a tragedy.  There are still some vendettas and unhappy people who have great losses from that event.
+
+The paths into Shadow Kolvir include the sea lanes and the [Forest of Arden](ForestOfArden), as well as the [Vale of Garnath](ValeOfGarnath).  Both of which are, indeed, on this promotory.
+
+Most of the [Golden Circle Kingdoms](GoldenCircleKingdoms) have fallen to the shores of Kolvir Promontory after the [Shaodw Purge](ShadowPurge), and were being helped by [Neville](NevilleOfEric), when he was [Amber's king](KingOfAmber).
 
 The [Golden Circle Kingdoms](GoldenCircleKingdoms) were essentially depopulated by [Gwen's](GwenOfDworkin) madness-inducing white dust, and were repopulated by [Neville](NevilleOfEric) during [Evil Benedict's](EvilBenedict) reign. [Neville](NevilleOfEric) is massaging the kingdoms to be part of the Amber "shadow", since he realizes it's all the same promontory.

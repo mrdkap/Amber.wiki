@@ -24,7 +24,7 @@
  + <SPAN class="childOfOberon">FlorimelOfOberon</SPAN>: CourtsOfChaos last seen helping restructure Chaos
  + <SPAN class="childOfOberon">JulianOfOberon</SPAN>: JewelOfJudgement, although he's been killed a few times now.
  + <SPAN class="childOfOberon">GerardOfOberon</SPAN>: Missing in ShadowPurge
- + <SPAN class="doubleChildOfOberon">ZachariasOfJulian</SPAN>: [Amber](ShadowKolvir) helping re-stablize the GoldenCircleKingdoms
+ + <SPAN class="doubleChildOfOberon">ZachariasOfJulian</SPAN>: [Amber](KolvirPromontory#shadowkolvir) helping re-stablize the GoldenCircleKingdoms
  + <SPAN class="childOfOberon">RandomOfOberon (both)</SPAN>: CobaltPromontory talking to/with himself, and anyone else he can weird out
  + <SPAN class="doubleChildOfOberon">CelesteOfBleys</SPAN>: UsedUpForClarissa defending Darkover
  + <SPAN class="childOfOberon">MirelleOfOberon</SPAN>: Presumed dead after walking the pattern badly.

@@ -3,7 +3,7 @@
 ### Notes:
 
 1. Ages are as of the introduction of [Cobalt](CobaltPromontory), two time jumps and one Spiral boom ago, needs much updating.
-1. Many Cobalteans have the same name as other Real people, but the [Benedict](BenedictOfOberon) ''is'' Benedict of [Amber](ShadowKolvir).
+1. Many Cobalteans have the same name as other Real people, but the [Benedict](BenedictOfOberon) ''is'' Benedict of [Amber](KolvirPromontory#shadowkolvir).
 1. There are new Cobalteans, and some of the people on this list are dead or missing.
 1. Missing and dead Cobalteans are in italics; those of the Blood of Amber are in color.
 
