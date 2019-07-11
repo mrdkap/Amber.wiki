@@ -9,3 +9,5 @@ Darkover is now run by [Faythe](FaytheOfCeleste), and the [Saviour of Chaos](Ilk
 The [Sea of Thought](SeaOfThought), mostly but not entirely composed of members of the [Philosophers](PhilosophersGuild) [Guild](ChaosGuilds), has also been migrated to Darkover.  It sits near the base of the ramp connecting the crust to the desert.
 
 [Serpent's Apprentice](IlkandacianOfCara) brought a city controlled by [Samantha](SamanthaOfHubert) to Darkover, and she has continued to manage it there. The city was higher technology than the rest of Darkover, and after its migration was known as "Terra Port" (at least by [Faythe](FaytheOfCeleste)).
+
+[Osric](OsricOfChanicut) towed the entire promontory across the [Sea of Chance](SeaOfChance) to be much more proximate to [Chaos](CourtsOfChaos) just post the [Shadow Purge](ShadowPurge).
