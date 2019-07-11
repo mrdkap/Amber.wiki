@@ -8,7 +8,7 @@ On this promontory are:
  + <a name="shadowkolvir">Shadow Kolvir</a>
 : "One shadow over", what most people mean when they say "Amber".
 
- + <a name="castleamber>Castle Amber</a>
+ + <a name="castleamber">Castle Amber</a>
 : + Seat of the [King of Amber](KingOfAmber), a sprawling manse reinforced with pattern by [Dworkin](DworkinOfAmber)
 : + Castle Amber was the home of the [Kolvir Pattern](KolvirPattern) until that pattern was taken by [Oberon](OberonOfDworkin), then yanked out and unwalked by [Ferro](FerroOfDworkin)
 : + The place Trump for Castle Amber goes to the courtyard, which is extensively trapped.

@@ -35,7 +35,7 @@
  + <SPAN class="doubleChildOfOberon">ConnorOfFiona</SPAN>: The garden of CastleAmber as a massively time-slowed statue
  + <SPAN class="doubleChildOfOberon">MalachaiOfCorwin</SPAN>: [Pearl](CorwinPromontory)
  + <SPAN class="tripleChildOfOberon">CaelinOfLaetatio</SPAN>: CobaltPromontory dealing with the wearing of the reality there
- + <SPAN class="tripleChildOfOberon">CaelinOfLaetatio (backup copy)</SPAN>: GreySphere on the desk of PrincessChandra in the AssassinsGuild
+ + <SPAN class="tripleChildOfOberon">CaelinOfLaetatio (backup copy)</SPAN>: GreySphere on the desk of [Princess Chandra](PrincessChandraOfAssassins) in the AssassinsGuild
  + <SPAN class="tripleChildOfOberon">(ex-) CaelinOfLaetatio</SPAN>: SeaOfChance and expiated due to a fungo-bat
  + <SPAN class="doubleChildOfOberon">AlisterOfBleys</SPAN>: JewelOfJudgement
  + <SPAN class="doubleChildOfOberon">ValeriaOfGerard</SPAN>: Whereabouts Unknown
@@ -49,7 +49,7 @@
  + <SPAN class="doubleChildOfOberon">CassandraOfCorwin</SPAN>: [Pearl](CorwinPromontory)
  + <SPAN class="doubleChildOfOberon">JeanOfFlorimel</SPAN>: Everywhere
  + <SPAN class="oberon">FerroOfDworkin</SPAN>: PrimalKolvir in conference with AuricleOfTir
- + <SPAN class="childOfOberon">WhendyOfFerro</SPAN>: Missing in ShadowPurge
+ + <SPAN class="childOfOberon">WhendyOfFerro</SPAN>: Missing in [Shadow Purge](ShadowPurge)
  + <SPAN class="doubleChildOfOberon">DuncanOfGerard</SPAN>: NortonsHead dead, but there anyway
  + <SPAN class="doubleChildOfOberon">ShannonOfRandom</SPAN>: NortonsHead dead, but there anyway
  + <SPAN class="tripleChildOfOberon">BeldanOfBrandt</SPAN>: HouseMoonlight waiting for [Caelin](CaelinOfLaetatio) to show back up and helping ArchivistOfLaetatio
@@ -58,12 +58,12 @@
 
  + <SPAN class="doubleChildOfOberon">HubertOfCorwin</SPAN>: JewelOfJudgement awaiting re-construction by NortonOfBeastmasters, disassembled at the AssassinsGuild by the BlackCouncil
  + <SPAN class="doubleChildOfOberon">RolandOfCorwin</SPAN>: [Darkover](DarkoverPromontory) doing world-settling logistics 
- + <SPAN class="tripleChildOfOberon">SamanthaOfHubert</SPAN>: [Darkover](DarkoverPromontory) running her city, TerraPort
+ + <SPAN class="tripleChildOfOberon">SamanthaOfHubert</SPAN>: [Darkover](DarkoverPromontory) running her city, Terra Port
  + <SPAN class="quadrupleChildOfOberon">BartOfSamantha</SPAN>: Smear on the floor of the AssassinsGuild thanks to the BlackCouncil
  + <SPAN class="quadrupleChildOfOberon">HenryOfSamantha</SPAN>: [Darkover](DarkoverPromontory) helping his mother, and in day-care
  + <SPAN class="quintupleChildOfOberon">AbsalomOfGil</SPAN>: [Darkover](DarkoverPromontory) doing world-settling logistics
- + <SPAN class="doubleChildOfOberon">FrodrichOfLlewella</SPAN>: Missing in ShadowPurge
- + <SPAN class="doubleChildOfOberon">CaeralethienOfLlewella</SPAN>: Missing in ShadowPurge
+ + <SPAN class="doubleChildOfOberon">FrodrichOfLlewella</SPAN>: Missing in [Shadow Purge](ShadowPurge)
+ + <SPAN class="doubleChildOfOberon">CaeralethienOfLlewella</SPAN>: Missing in [Shadow Purge](ShadowPurge)
  + <SPAN class="quadrupleChildOfOberon">CallaOfJanus</SPAN>: [Darkover](DarkoverPromontory) doing world-settling logistics
  + <SPAN class="doubleChildOfOberon">FaytheOfBrand</SPAN>: FerethynsWays at tea
  + <SPAN class="doubleChildOfOberon">FeliceOfBrand</SPAN>: FerethynsWays at tea
@@ -72,8 +72,8 @@
  + <SPAN class="doubleChildOfOberon">TabithaOfFlorimel</SPAN>: DarkoverPromontory at the AngryChildrenTea
  + <SPAN class="quadrupleChildOfOberon">KieronOfCaelin</SPAN>: SerpentsAntechamber being babysat
  + <SPAN class="tripleChildOfOberon">ArchivistOfLaetatio</SPAN>: HouseMoonlight running the house as house second
- + <SPAN class="doubleChildOfOberon">NevilleOfEric</SPAN>: a.k.a. King Eric II. ShadowKolvir and the GoldenCircleKingdoms restoring order
- + AuricleOfTir: PrimalKolvir with FerroOfDworkin
+ + <SPAN class="doubleChildOfOberon">NevilleOfEric</SPAN>: a.k.a. King Eric II. [Amber](ShadowKolvir) and the [Golden Circle Kingdoms](GoldenCircleKingdoms) restoring order
+ + AuricleOfTir: [Greater Arden](GreaterArden) with [Ferro](FerroOfDworkin)
  + CountCagliostro: [Darkover](DarkoverPromontory) doing world-settling logistics
  + [Mistress Janice](JaniceOfCagliostro): [Darkover](DarkoverPromontory) doing world-settling logistics
  + <SPAN class="tripleChildOfOberon">FerencNadasdyOfRaven (vampire)</SPAN>: [Darkover](DarkoverPromontory) doing world-settling logistics
@@ -82,7 +82,7 @@
  + Al-Nazir Of Nairdin: [Darkover](DarkoverPromontory) doing world-settling logistics
  + [Alhaserus](WanderingJew): [Darkover](DarkoverPromontory) doing world-settling logistics
  + IseultOfAlhaserus: [Darkover](DarkoverPromontory) at the AngryChildrenTea
- + <SPAN class="doubleChildOfOberon">[Gerard](GerardOfOberon)'s "evil" son</span>: Missing in the ShadowPurge
+ + <SPAN class="doubleChildOfOberon">[Gerard](GerardOfOberon)'s "evil" son</span>: Missing in the [Shadow Purge](ShadowPurge)
 
 %% <TABLE border="0" cellpadding="0" cellspacing="0" class="tBds">
 <TR><TD>## <A NAME="amberitekey">Amberite Key:</A></TD></TR>
@@ -93,4 +93,4 @@
 <TR><TD><SPAN class="tripleChildOfOberon">great-great-grandchildren</SPAN></TD></TR>
 <TR><TD><SPAN class="quadrupleChildOfOberon">great-great-great-grandchildren</SPAN></TD></TR>
 <TR><TD><SPAN class="quintupleChildOfOberon">great-great-great-great-grandchildren</SPAN></TD></TR>
-</TABLE> %%³agent³Mozilla/5.0 (X11; U; Linux i686; en-US; rv:1.4.1) Gecko/20031030³rev³99³type³edit³textcolor³#000000
+</TABLE>

@@ -19,6 +19,6 @@ Created originally in a locked room, to be simply a visual aid. they way they we
  + <SPAN class="childOfOberon">[Julian](HamsterJulian)</SPAN>: With, and trying to console [Zach](ZachariasOfJulian).
  + <SPAN class="childOfOberon">[Gerard](HamsterGerard)</SPAN>: The [Hamster Verse](HamsterVerse).  For a while, [Gerard](HamsterGerard) was the Steward of [Castle Amber](KolvirPromontory#castleamber), and has now returned to the castle to hang out (unofficially) on the arm of the throne.
  + <SPAN class="childOfOberon">[Flora](HamsterFlorimel)</SPAN>: The [Hamster Verse](HamsterVerse).  Kinda hot, for a hamster.  [Rainbow](RainbowOfDancers) can be blamed for this.
- + <SPAN class="childOfOberon">[Random](HamsterRandom)</SPAN>: Was in Shadow exploring what might and might not effect his physiology, is rumored to be wherever the newly reconstructed [Healers Guild](ChaosGuilds) is.
+ + <SPAN class="childOfOberon">[Random](HamsterRandom)</SPAN>: Was in [Shadow](ShadowPlaces) exploring what might and might not effect his physiology, is rumored to be wherever the newly reconstructed [Healers Guild](ChaosGuilds) is.
  + <SPAN class="childOfOberon">[Mirelle](HamsterMirelle)</SPAN>: The [Hamster Verse](HamsterVerse), after being recreated.  The first [Mirelle](HamsterMirelle) died on the Pattern, not realizing the difficulties inherent in quadrupeds navigating the Pattern.
 

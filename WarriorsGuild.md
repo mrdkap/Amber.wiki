@@ -13,3 +13,4 @@ Warrior's Guild seconds have included:
  + Duke [Borel](BorelOfSwayvill), killed by [Corwin](CorwinOfOberon) during [Pattern Fall](PatternFall)
  + [Corwin](CorwinOfOberon), who eventually found out that he was the guild second and therefore moved to [Chaos](CourtsOfChaos).
  + [Caine](CaineOfOberon), appointed by [Corwin](CorwinOfOberon) as guild second after [Benedict's](BenedictOfOberon) disappearance.
+ + [Raven](RavenOfCaine) being of the line of [Caine](CaineOfOberon) after [Caine's](CaineOfOberon) death.

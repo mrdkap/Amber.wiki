@@ -4,4 +4,4 @@ Although it is not common knowledge, the souls of dead things enter the support 
 
 The [Serpent](SerpentOfChaos) of [Chaos](CourtsOfChaos) has been known to detach scales to assist with pickup or retention of particularly recalictrant or slippery souls.  So far, this has been done for [Gwen](GwenOfDworkin) (after the second? time she was killed) and for [Caine](CaineOfOberon).  Ask [Ilk](IlkandacianOfCara) for details.
 
-The shadow(s?) formerly controlled by [Toram](ToramOfMages) were Scaled by dragons, trapping unalive [Jean](JeanOfFlorimel) inside.
+The [shadow(s?)](ShadowPlaces) formerly controlled by [Toram](ToramOfMages) were Scaled by dragons, trapping unalive [Jean](JeanOfFlorimel) inside.

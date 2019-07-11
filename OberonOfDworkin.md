@@ -4,7 +4,7 @@ Son of [Dworkin](DworkinOfAmber) and [the Unicorn](UnicornOfAmber), husband to m
 
 Almost all of the [Amberites](WhoIsWhereAmberites) trace their lineage through Oberon to [Dworkin](DworkinOfAmber).
 
- + [Cymnea](CymneaOfBarimen) - marriage removed ab initio and later assassinated. Presumably by Oberon, Faiella, or Faiella's family since there was never an investigation.
+ + [Cymnea](CymneaOfBarimen) - marriage removed ab initio and later assassinated. Presumably by Oberon, [Faiella](FaiellaPrincessOfBegma), or her family since there was never an investigation.
     + [Osric](OsricOfOberon) - Deceased. Presumed dead "for the good of Amber", possibly in a traying accident.
     + [Finndo](FinndoOfOberon) - Deceased. Presumed dead "for the good of Amber", possibly in a traying accident.
     + [Benedict](BenedictOfOberon) Not in the line of succession, and has traying PTSD. 
@@ -14,7 +14,7 @@ Almost all of the [Amberites](WhoIsWhereAmberites) trace their lineage through O
     + [Deirdre](DeirdreOfOberon) - Alive, well, was helping [Corwin](CorwinOfOberon) rule [Pearl](PearlPromontory), no longer hiding from Oberon. Now King in [Amber](KolvirPromontory) with [Auricle](AuricleOfTir) as Pattern Master and possibly Regent.
  + [Rilga](RilgaQueenOfTremere) - Affair that produced offspring
     + [Caine](CaineOfOberon) - Born a bastard, but acknowledged, later, by Oberon, after walking the [Pattern](KolvirPattern).
- + [Clarissa](ClarissaOfDarkover) - Married after Faiella's death.  Sometimes referred to as The Woman. Once and Future Queen. Now Deceased.  Well ... unmade by [Shiryu](RealmsMasterShiryu)
+ + [Clarissa](ClarissaOfDarkover) - Married after [Faiella's](FaiellaPrincessOfBegma) death.  Sometimes referred to as The Woman. Once and Future Queen. Now Deceased.  Well ... unmade by [Shiryu](RealmsMasterShiryu)
     + [Fiona](FionaOfOberon) - Used up by [Clarissa](ClarissaOfDarkover) as a [Grey Sphere](GreySphere)
     + [Bleys](BleysOfOberon) - Used up by [Clarissa](ClarissaOfDarkover) as a [Grey Sphere](GreySphere)
  + [Queen Moins](MoinsOfRebma) - Affair while married to [Clarissa](ClarissaOfDarkover), possibly for spite.  Later killed (possibly by [Clarissa](ClarissaOfDarkover), also for spite).
@@ -24,7 +24,7 @@ Almost all of the [Amberites](WhoIsWhereAmberites) trace their lineage through O
  + [Rilga](RilgaQueenOfTremere) - Marriage this time, after the separation, and divorce from [Clarissa](ClarissaOfDarkover).
     + [Julian](JulianOfOberon) - Keeps getting himself killed, often in unfortunate ways, by pissing other people off.
     + [Gerard](GerardOfOberon) - Dotting father, but might be missing at the moment.
- + [Dybele](DybeleOfDancers) - Sent to [Amber](KolvirPromontory) as a spy.  It is unclear if the marriage was because she fell in love, or if it was part of her cover.  She always did have a strange understanding of [Rose](RoseOfAmbassadores) so it might have been both.
+ + [Dybele](DybeleOfDancers) - Sent to [Amber](KolvirPromontory) as a spy.  It is unclear if the marriage was because she fell in love, or if it was part of her cover.  She always did have a strange understanding of [Rose](ChaosGuilds#ambassadors) so it might have been both.
     + [Florimel](FlorimelOfOberon) - aka Flora.  Almost always under-estimated.  Usually by her own efforts.  Has strong ties to both courts.
  + [Paulette AKA Damiana](CobalteanRoyalFamily) - Damiana left [Cobalt](CobaltPromontory) to look for her cousin Paulette, and found Oberon.  Since "Paulette" was the only word they had in common, he thought it was her name.  Dead, but her ghost has shacked up with another ghostly relative, and they are bringing a baby ghost into existance.
     + [Random](RandomOfOberon) - Hanging out in [Cobalt](CobaltPromontory) with the love of his life and wife [Vialle](VialleOfRebma).

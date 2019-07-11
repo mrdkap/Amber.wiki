@@ -14,6 +14,6 @@ From <u>Nine Princes In Amber</u>:
 
 ## The Standard Trump Deck ##
 
-A "standard deck" is drawn by [Dworkin](DworkinOfAmber), and includes most of the Elder [Amberites](WhoIsWhereAmberites), as well as some number of the younger ones. There is only one standard deck, even though multiple people have it (it's [Math](MathematiciansGuild)), so new Trumps show up in multiple places simultaneously. The only place Trump in the standard deck is that of the courtyard in [Castle Amber](KolvirPromontory), which is currently heavily trapped.
+A "standard deck" is drawn by [Dworkin](DworkinOfAmber), and includes most of the Elder [Amberites](WhoIsWhereAmberites), as well as some number of the younger ones. There is only one standard deck, even though multiple people have it (it's [Math](ChaosGuilds#mathematicians)), so new Trumps show up in multiple places simultaneously. The only place Trump in the standard deck is that of the courtyard in [Castle Amber](KolvirPromontory), which is currently heavily trapped.
 
 [Dworkin](DworkinOfAmber) has been teaching [Hamster Dworkin](HamsterDworkin) Trump, so the [Hamsterites](WhoIsWhereHamsterites) have been added to the standard deck.

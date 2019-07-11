@@ -7,7 +7,7 @@ Gwen acted as [Brand's](BrandOfOberon) tutor, and placed control mechanisms in h
 Fun facts about Gwen:
  + She stole Dalkantyr from her [mother](ClarissiaOfDarkover)
  + She had the highest known access to the RealityEngine
- + She managed to set up reality so that anytime someone said her name, white dust dropped in, calcifying the shadow.
+ + She managed to set up reality so that anytime someone said her name, white dust dropped in, calcifying the [shadow](ShadowPlaces).
 
 Gwen was defeated multiple times, and recovered from all but the last one:
  + Gwen was sliced into parts with a [Pattern Blade](PatternBlade), but the parts crawled off.

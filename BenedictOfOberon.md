@@ -32,7 +32,7 @@ Grandfather of:
 Great-Grandfather of:
  + [Calla](CallaOfJanus) - by [Janus](JanusOfIngold)
  + [Gil](GillOfJanus) - by [Janus](JanusOfIngold)
- + [Dara](DaraOfOfOfBenedict) - by [Lintra's](LintraOfHendrake) grandchild
+ + [Dara](DaraOfOfOfBenedict) - by [Lintra's](LintraOfHendrake) grandchild ([Triumph's](TriumphOfLintra) unnamed child is Dara's parent)
  + [Alan](CobalteanRoyalFamily#alan) - by [Catherine](CobalteanRoyalFamily#catherine)
  + [Theresa](CobalteanRoyalFamily#theresa) - by [Hadrian](CobalteanRoyalFamily#hadrian)
  + [Cera](CobalteanRoyalFamily#cera) - by [Hadrian](CobalteanRoyalFamily#hadrian)
@@ -42,7 +42,7 @@ Great-Grandfather of:
 Great-Great-Grandfather of:
  + [Absalom](AbsalomOfGil) - by [Gil](GilOfJanus)
 
-The master tactician of the family as well as the unmatched master of all martial weapons, and a man who seldom smiles. He chose to remove himself from the struggle for the crown, leaving [Eric](EricOfOberon) and [Corwin](CorwinOfOberon) as the eldest surviving heirs. Moreover, [Oberon](OberonOfDworkin) declared his marriage with Cymnea null and void, (ab-initio) rendering all his children by her retroactively illegitimate. Benedict has had an affair with [Lintra the Hellmaid of Chaos](LintraOfHendrake), during a brief interlude in hostilities between them, and was unaware that she bore a child as a result of this. Benedict and [Lintra](LintraOfHendrake) subsequently came to blows again, and Benedict slew Lintra but lost his arm. He still fights better with one arm than anybody else with two, and often, so does his replacement arm, without Benedict attached.
+The master tactician of the family as well as the unmatched master of all martial weapons, and a man who seldom smiles. He chose to remove himself from the struggle for the crown, leaving [Eric](EricOfOberon) and [Corwin](CorwinOfOberon) as the eldest surviving heirs. Moreover, [Oberon](OberonOfDworkin) declared his marriage with [Cymnea](CymneaOfOberon) null and void, (ab-initio) rendering all his children by her retroactively illegitimate. Benedict has had an affair with [Lintra the Hellmaid of Chaos](LintraOfHendrake), during a brief interlude in hostilities between them, and was unaware that she bore a child as a result of this. Benedict and [Lintra](LintraOfHendrake) subsequently came to blows again, and Benedict slew Lintra but lost his arm. He still fights better with one arm than anybody else with two, and often, so does his replacement arm, without Benedict attached.
 
 Spent some time dealing as head of the [Chaosian](CourtsOfChaos) [Warrior's](WarriorsGuild) [Guild](ChaosGuilds), due to having slain the previous title holder.  This is an excerpt of a conversaton between Benedict and [Malachai](MalachaiOfCorwin):
     > Benedict: "Yes. Perhaps soon. I am told that I am considered head of the Warrior's Guild in Chaos, and I would like to take over my post there."

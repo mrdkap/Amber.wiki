@@ -5,3 +5,5 @@ Recently there was a [bit of a turnover](ToramTheBigBad) due to the actiosn of t
 [Jenoir](JenoirOfMages) managed to pass the guild meaningfully, and successfully to [Amaranth](AmaranthOfFlorimel) as Guild Master and the [Bear Mage](BearMage) as guild second.
 
 The new guild heads are currently rebuilding, with some help from [Ferethyn the Realms Mage](RealmsLords), and some of the folks from [Cobalt](CobalteanRoyalFamily).
+
+One of their ongoing tasks is to hunt down and eliminate any taint of the [former Guildmaster](ToramOfMages).

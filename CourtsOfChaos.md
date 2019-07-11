@@ -11,7 +11,7 @@ The power groups in Chaos are:
 Chaos is defined in more detail here: [http://www.train-wreck.org/~dkap/Amber/chaos_info.html](http://www.train-wreck.org/~dkap/Amber/chaos_info.html)
 
 This page is out of date in several important respects:
- 1. [Jance](JanceOfPhilosophers) from the [Philosophers Guild](ChaosGuilds) is no longer King.
+ 1. [Jance](JanceOfPhilosophers) from the [Philosophers](PhilosophersGuild) [Guild](ChaosGuilds) is no longer [King](KingOfChaos).
  1. Some of the [major houses](ChaosHouses) on the list have been destroyed, disbanded (e.g. [House Barimen](ChaosHouses)), or demoted (e.g. [House Hendrake](ChaosHouses)).
  1. Guild leadership is in flux; [Rainbow](RainbowOfDancers) of the [Dancers Guild](ChaosGuilds) is also (secretly) running the [Shifter Guild](ChaosGuilds) after their decimation by [Cyndia](CobalteanRoyalFamily#cyndia). [Andron](AndronOfPsionicists) and [Jenoir](JeniorOfMages) are officially dead, having combined to become the new [Realms Mage Ferethyn](RealmsLords) (after the players and NPCs conspired to drive the last one insane).
 
