@@ -32,7 +32,7 @@ Grandfather of:
 Great-Grandfather of:
  + [Calla](CallaOfJanus) - by [Janus](JanusOfIngold)
  + [Gil](GillOfJanus) - by [Janus](JanusOfIngold)
- + [Dara](DaraOfOfOfBenedict) - by [Lintra's](LintraOfHendrake) grandchild ([Triumph's](TriumphOfLintra) unnamed child is Dara's parent)
+ + [Dara](DaraOfOfOfBenedict) - by [Lintra's](LintraOfHendrake) grandchild ([Triumph's](TriumphOfBenedict) unnamed child is Dara's parent)
  + [Alan](CobalteanRoyalFamily#alan) - by [Catherine](CobalteanRoyalFamily#catherine)
  + [Theresa](CobalteanRoyalFamily#theresa) - by [Hadrian](CobalteanRoyalFamily#hadrian)
  + [Cera](CobalteanRoyalFamily#cera) - by [Hadrian](CobalteanRoyalFamily#hadrian)

@@ -2,7 +2,7 @@
 
 Formally King Eric II of [Amber](KolvirPromontory), never known as "Eric Junior", usually known by his alias "Neville" or his title "the Great Protector".
 
-Neville entered the game at a party [Flora](FlorimelOfOberon) threw in [Castle Amber](KolvirPromontory#castleamber), which led to his surviving more than five minutes.  Over time, he proved to be the least obnoxious member of [House Hendrake](HouseHendrake), and so his bid for control of the house was supported - or at least not opposed - by [Chaos's](CourtsOfChaos) power structure.
+Neville entered the game at a party [Flora](FlorimelOfOberon) threw in [Castle Amber](KolvirPromontory#castleamber), which led to his surviving more than five minutes.  Over time, he proved to be the least obnoxious member of [House Helgram](HouseHelgram), and so his bid for control of the house was supported - or at least not opposed - by [Chaos's](CourtsOfChaos) power structure.
 
 Neville spent some significant time improving direct trade between the [Golden Circle Kingdoms](GoldenCircleKingdoms), and standing up for justice and reason, as the (disguised) "Great Protector".
 
