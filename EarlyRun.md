@@ -7,15 +7,15 @@ Summary of the [divergence](http://haven.org/dkap-amber/divergent_point.html) ev
  + [Corwin](CorwinOfOberon) leaves to [his own reality](CorwinPromontory) to mourn [Deirdre](DeirdreOfOberon).
  + [Malachai](MalachaiOfCorwin) is rescued from a century of torture in [House Hendrake](HouseHendrake), and is returned to something approximating Amberoid form by [Oberon](OberonOfDworkin). [Malachai](MalachaiOfCorwin) is unofficially recognized as a bastard by one of the Amber Royal family and a descendant of [Oberon](OberonOfDworkin).
  + Most of [Oberon's](OberonOfDworkin) children return to [Amber](ShadowKolvir), but [Random](RandomOfOberon) becomes [Amber's](ShadowKolvir) ambassador to the [Courts](CourtsOfChaos).
- + [Jance](JanceOfPhilosophers), guild second of the [Philosophers](PhilosophersGuild) [Guild](ChaosGuilds), is elected [King of Chaos](KingOfChaos), replacing [Borel](BorelOfSwayvill).
+ + [Jance](JanceOfPhilosophers), guild second of the [Philosophers](PhilosophersGuild) [Guild](ChaosGuilds), is elected [King of Chaos](KingOfChaos), replacing [Borel](BorelOfHendrake).
 ## The Early Years Of Run
  + [Malachai](MalachaiOfCorwin) walks the [Pattern](KolvirPattern) and is fully restored.
- + [Malachai](MalachaiOfCorwin) obtains the sword Galantine from [Tazik](TazikTheSwordmaker), the weapons crafter, who crafts it uniquely for him.
+ + [Malachai](MalachaiOfCorwin) obtains the sword Galantine from [Tazik](TazikTheSwordmaker), the weapons crafter, who crafts it uniquely for him. (More information in his logs: [1](https://train-wreck.org/~dkap/Amber/logs/malachai_journal_1.txt) [2](https://train-wreck.org/~dkap/Amber/logs/malachai_journal_2.txt) [2a](https://train-wreck.org/~dkap/Amber/logs/malachai_journal_2a.txt) [3](https://train-wreck.org/~dkap/Amber/logs/malachai_journal_3.txt)) 
  + [Connor](ConnorOfFiona) plays with time and is trapped in a massively slowed personal timeflow in [Amber's](ShadowKolvir) gardens.  It saves his life later.
  + [Malachai](MalachaiOfCorwin) takes the "Wand of Not Yet" from [Ingold](IngoldOfBenedict)'s office.
  + [Toram](ToramOfMages) (or his allies) place massive blocks in [Shadow](ShadowPlaces) against [Pattern](PrimalPattern), [Logrus](TheLogrus), and [Trump](TrumpDeck).  Since those blocks tend to be ignored by anyone powerful enough to deal with them, they remain more or less intact until (presumably) the [Shadow Purge](ShadowPurge).
  + [Gwen](GwenOfDworkin) walks the [Pattern](PrimalPattern), while white statues of a winged woman wearing sunglasses appear throughout many [shadows](ShadowPlaces), mostly not near [Amber](ShadowKolvir).
- + [House Hendrake](ChaosHouses) is disbanded as a house (or demoted to a minor house?), and its members participate in one last suicidal attack on [Amber](ShadowKolvir).
+ + [House Hendrake](HouseHendrake) is disbanded as a house (or demoted to a minor house?), and its members participate in one last suicidal attack on [Amber](ShadowKolvir).
  + [Benedict](BenedictOfOberon) is stripped of his title of Marshal of Amber (or resigns his place before [Oberon](OberonOfDworkin) gets himself killed ignoring [Benedict's](BenedictOfOberon) advice).
 ## The [Locked Room Party](LockedRoomParty) Theme Begins
  + A mercenary troop called the Manato are hired to defend [Amber](ShadowKolvir).
