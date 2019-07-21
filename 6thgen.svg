@@ -1,0 +1,5 @@
+<svg width="2em" height="2em">
+  <circle cx="1em" cy="1em" r=".75em"
+  stroke="green" stroke-width="0" fill="lightgray" />
+  <text fill="#000000" font-family="Verdana" x=".75em" y="1.375em">6</text>
+</svg>
