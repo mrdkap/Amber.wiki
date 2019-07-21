@@ -64,6 +64,7 @@ digraph "Local Amberite Royal Family Tree" {
 	Oberon -> Eric;
 	Oberon -> Corwin;
 	Oberon -> Deirdre;
+	Oberon -> Caine;
 	Oberon -> Fiona;
 	Oberon -> Bleys;
 	Oberon -> Llewella;
