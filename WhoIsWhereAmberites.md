@@ -4,21 +4,19 @@
 
 This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFamily.svg) from the [Local Amber Family GV file](LocalAmberFamily.gv).  To expand out the blue "Cobaltfolk" or more information about Paulette or Kieron, see the [Cobaltean Royal Family Bush](CobalteanRoyalFamily).
 
-%% <TABLE border="0" cellpadding="0" cellspacing="0" class="tBds">
-<TR><TH>## <A NAME="amberitekey">Amberite Key:</A></TH></TR>
-<TR><TD>An oval is missing</TD></TR>
-<TR><TD>A black sqare is in a scale of the [Serpent](SerpentOfChaos), or leaf of the Kraken dead.</TD></TR>
-<TR><TD>A red square is dead in the [Jewel of Judgement](JewelOfJudgement).</TD></TR>
-<TR><TD>A green square is dead in [Norton's](NortonOfBeastmasters) [Head](NortonsHead).</TD></TR>
-<TR><TD>A blue square means see also [Cobalt](CobalteanRoyalFamily).</TD></TR>
-<TR><TD>![First Generation](1stgen.svg "First Generation")First Generation (Dworkin)</TD></TR>
-<TR><TD>![Second Generation](2ndgen.svg "Second Generation")Second Generation (Children of Dworkin)</TD></TR>
-<TR><TD>![Third Generation](3rdgen.svg "Third Generation")Third Generation (Grandchildren of Dworkin)</TD></TR>
-<TR><TD>![Fourth Generation](4thgen.svg "Fourth Generation")Fourth Generation (Great-grandchildren of Dworkin)</TD></TR>
-<TR><TD>![Fifth Generation](5thgen.svg "Fifth Generation")Fifth Generation (Great-great-grandchildren of Dworkin)</TD></TR>
-<TR><TD>![Sixth Generation](6thgen.svg "Sixth Generation")Sixth Generation (Great-great-great-grandchildren of Dworkin)</TD></TR>
-<TR><TD>![Seventh Generation](7thgen.svg "Seventh Generation")Seventh Generation (Great-great-great-great-grandchildren of Dworkin)</TD></TR>
-</TABLE>
+### <a name="amberitekey">Amberite Key:</a>
+ + An oval is missing
+ + A black sqare is in a scale of the [Serpent](SerpentOfChaos), or leaf of the Kraken dead.
+ + A red square is dead in the [Jewel of Judgement](JewelOfJudgement).
+ + A green square is dead in [Norton's](NortonOfBeastmasters) [Head](NortonsHead).
+ + A blue square means see also [Cobalt](CobalteanRoyalFamily).
+ + ![First Generation](1stgen.svg "First Generation")First Generation (Dworkin)
+ + ![Second Generation](2ndgen.svg "Second Generation")Second Generation (Children of Dworkin)
+ + ![Third Generation](3rdgen.svg "Third Generation")Third Generation (Grandchildren of Dworkin)
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")Fourth Generation (Great-grandchildren of Dworkin)
+ + ![Fifth Generation](5thgen.svg "Fifth Generation")Fifth Generation (Great-great-grandchildren of Dworkin)
+ + ![Sixth Generation](6thgen.svg "Sixth Generation")Sixth Generation (Great-great-great-grandchildren of Dworkin)
+ + ![Seventh Generation](7thgen.svg "Seventh Generation")Seventh Generation (Great-great-great-great-grandchildren of Dworkin)
 
 + ![First Generation](1stgen.svg "First Generation")[Dworkin](DworkinOfAmber): the [Badgerverse](BadgerVerse) with [Wonder Dworkin](WonderDworkin), [Alice](AliceOfDworkin), [Jean's s Whale](JeanOfFlorimel), and the [whagons](DragonWhales).
  + ![Second Generation](2ndgen.svg "Second Generation")[Oberon](OberonOfDworkin): [Dead in the Jewel](JewelOfJudgement) killed with malice aforethought.
