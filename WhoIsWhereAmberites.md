@@ -1,4 +1,9 @@
 ## Amberites 
+
+![Local Amber Family from dot](LocalAmberFamily.svg "Local Amber Family from dot")
+
+This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFamily.svg) from the [Local Amber Family GV file](LocalAmberFamily.gv).  To expand out the blue "Cobaltfolk" or more information about Paulette or Kieron, see the [Cobaltean Royal Family Bush](CobalteanRoyalFamily).
+
  + <SPAN class="dworkin">[Dworkin](DworkinOfAmber)</SPAN>: the [Badgerverse](BadgerVerse) with [Wonder Dworkin](WonderDworkin), [Alice](AliceOfDworkin), [Jean's s Whale](JeanOfFlorimel), and the [whagons](DragonWhales).
  + <SPAN class="oberon">[Oberon](OberonOfDworkin)</SPAN>: [Dead in the Jewel](JewelOfJudgement) killed with malice aforethought.
  + <SPAN class="childOfOberon">[Benedict](BenedictOfOberon)</SPAN>: [Courts](CourtsOfChaos) working for [Cyndia](CyndiaOfBenedict)
@@ -10,9 +15,9 @@
  + <SPAN class="childOfOberon">CorwinOfOberon (Clown Prince)</SPAN>: YggPromontory still stomping about and being all pissy
  + <SPAN class="childOfOberon">CorwinOfOberon (Sandy)</SPAN>: Ruling [Pearl](CorwinPromontory), and keeping separate
  + <SPAN class="doubleChildOfOberon">IngoldOfBenedict</SPAN>: Missing in TheVoid, and the target of a fishing experiment
- + <SPAN class="childOfOberon">CaineOfOberon</SPAN>: Scaled and Dead for Dragon slaying and destroying an alternate Chaos belonging to the WingedWyrm
- + <SPAN class="childOfOberon">DeirdreOfOberon</SPAN>: [Pearl](CorwinPromontory), helping [Corwin](CorwinOfOberon) rule
+ + <SPAN class="childOfOberon">DeirdreOfOberon</SPAN>: Hunting the rumored resurrection (#6) of [Gwen](GwenOfDworkin) [Pearl](CorwinPromontory), and [King](KingOfAmber) of [Amber](ShadowKolvir) with [Auricle](AuricleOfTir) as Regent.
  + <SPAN class="oberon">HillbillyDeirdre</SPAN>: The Goth member of HillbillyAmber made it through to local reality. Whereabouts unknown for some time.
+ + <SPAN class="childOfOberon">CaineOfOberon</SPAN>: Scaled and Dead for Dragon slaying and destroying an alternate Chaos belonging to the WingedWyrm
  + <SPAN class="doubleChildOfOberon">KrinOfCaine</SPAN>: JewelOfJudgement, died saving CaineOfOberon (and RavenOfCaine)
  + <SPAN class="doubleChildOfOberon">RavenOfCaine</SPAN>: HouseCara at the party
  + <SPAN class="doubleChildOfOberon">JohannOfBenedict</SPAN>: Missing in the ShadowPurge, and so is his donkey.
@@ -32,7 +37,7 @@
  + <SPAN class="quadrupleChildOfOberon">GilOfJanus</SPAN>: [Darkover](DarkoverPromontory) doing world-settling logistics
  + <SPAN class="doubleChildOfOberon">LaetatioOfRandom</SPAN>: HouseMoonlight
  + <SPAN class="doubleChildOfOberon">RhiannonOfFiona</SPAN>: UsedUpForClarissa
- + <SPAN class="doubleChildOfOberon">ConnorOfFiona</SPAN>: The garden of CastleAmber as a massively time-slowed statue
+ + <SPAN class="doubleChildOfOberon">ConnorOfFiona</SPAN>: Was in the garden of [Castle Amber](ShadowKolvir) as a massively time-slowed statue, but went missing sometime during [Evil Benedict's](EvilBenedict) reign as [King](KingOfAmber).
  + <SPAN class="doubleChildOfOberon">MalachaiOfCorwin</SPAN>: [Pearl](CorwinPromontory)
  + <SPAN class="tripleChildOfOberon">CaelinOfLaetatio</SPAN>: CobaltPromontory dealing with the wearing of the reality there
  + <SPAN class="tripleChildOfOberon">CaelinOfLaetatio (backup copy)</SPAN>: GreySphere on the desk of [Princess Chandra](PrincessChandraOfAssassins) in the AssassinsGuild
@@ -42,13 +47,13 @@
  + <SPAN class="doubleChildOfOberon">TalosOfRandomAdopted</SPAN>: [Darkover](DarkoverPromontory) at the AngryChildrenTea
  + <SPAN class="doubleChildOfOberon">JackieOfFlorimel</SPAN>: [Darkover](DarkoverPromontory) at the AngryChildrenTea
  + <SPAN class="quadrupleChildOfOberon">DaraOfOfOfBenedict</SPAN>: CourtsOfChaos in the care of the healers guild?
- + <SPAN class="doubleChildOfOberon">TheraatOfVale</SPAN>: Whereabouts Unknown. Theraat is originally from an alternate universe; her father Vale is the son of that CaineOfOberon
+ + <SPAN class="doubleChildOfOberon">TheraatOfVale</SPAN>: Whereabouts Unknown. Theraat is originally from an alternate universe; her father Vale is the son of that CaineOfOberon.
  + <SPAN class="childOfOberon">MikailOfOberon</SPAN>: Inprisoned by [Shiryu](RealmsMasterShiryu) for later study
- + <SPAN class="doubleChildOfOberon">AmaranthOfFlorimel</SPAN>: [Darkover](DarkoverPromontory) at the AngryChildrenTea
+ + <SPAN class="doubleChildOfOberon">AmaranthOfFlorimel</SPAN>: [Darkover](DarkoverPromontory) Running the [Mages](MagesGuild) [Guild](ChaosGuilds)
  + <SPAN class="doubleChildOfOberon">CathrynOfRandom</SPAN>: JewelOfJudgement, after [Gwen](GwenOfDworkin)'s guardian hound was gated into her room in Rebma.
  + <SPAN class="doubleChildOfOberon">CassandraOfCorwin</SPAN>: [Pearl](CorwinPromontory)
  + <SPAN class="doubleChildOfOberon">JeanOfFlorimel</SPAN>: Everywhere
- + <SPAN class="oberon">FerroOfDworkin</SPAN>: PrimalKolvir in conference with AuricleOfTir
+ + <SPAN class="oberon">FerroOfDworkin</SPAN>: Died in the Pattern Redraw at the end of the [Shadow Purge](ShaodwPurge). Theoretically in the eye-socket of the [Serpent](SerpentOfChaos), to be reunited with family when the [Eye of the Serpent](JewelOfJudgement) is returned.
  + <SPAN class="childOfOberon">WhendyOfFerro</SPAN>: Missing in [Shadow Purge](ShadowPurge)
  + <SPAN class="doubleChildOfOberon">DuncanOfGerard</SPAN>: NortonsHead dead, but there anyway
  + <SPAN class="doubleChildOfOberon">ShannonOfRandom</SPAN>: NortonsHead dead, but there anyway
@@ -56,6 +61,7 @@
 <hr/>
 (I don't know the age-order of these ... help?)
 
+ + <SPAN class="oberon">[Gwen](GwenOfDworkin)</SPAN>: In the process of Resurrection Number 6 (Unless [King](KingOfAmber) [Deirdre](DeirdreOfOberon) has a say in the matter.
  + <SPAN class="doubleChildOfOberon">HubertOfCorwin</SPAN>: JewelOfJudgement awaiting re-construction by NortonOfBeastmasters, disassembled at the AssassinsGuild by the BlackCouncil
  + <SPAN class="doubleChildOfOberon">RolandOfCorwin</SPAN>: [Darkover](DarkoverPromontory) doing world-settling logistics 
  + <SPAN class="tripleChildOfOberon">SamanthaOfHubert</SPAN>: [Darkover](DarkoverPromontory) running her city, Terra Port
@@ -68,21 +74,21 @@
  + <SPAN class="doubleChildOfOberon">FaytheOfBrand</SPAN>: FerethynsWays at tea
  + <SPAN class="doubleChildOfOberon">FeliceOfBrand</SPAN>: FerethynsWays at tea
  + <SPAN class="doubleChildOfOberon">BrandtOfBrand</SPAN>: CourtsOfChaos outside the door that LlewellaOfOberon is behind
- + <SPAN class="doubleChildOfOberon">BrendanOfBrand</SPAN>: Missing, orchestrated by LlewellaOfOberon
+ + <SPAN class="doubleChildOfOberon">[Brendhyn Hastur](BrendhynOfBrand)</SPAN>: Missing, orchestrated by LlewellaOfOberon
  + <SPAN class="doubleChildOfOberon">TabithaOfFlorimel</SPAN>: DarkoverPromontory at the AngryChildrenTea
  + <SPAN class="quadrupleChildOfOberon">KieronOfCaelin</SPAN>: SerpentsAntechamber being babysat
  + <SPAN class="tripleChildOfOberon">ArchivistOfLaetatio</SPAN>: HouseMoonlight running the house as house second
- + <SPAN class="doubleChildOfOberon">NevilleOfEric</SPAN>: a.k.a. King Eric II. [Amber](ShadowKolvir) and the [Golden Circle Kingdoms](GoldenCircleKingdoms) restoring order
- + AuricleOfTir: [Greater Arden](GreaterArden) with [Ferro](FerroOfDworkin)
- + CountCagliostro: [Darkover](DarkoverPromontory) doing world-settling logistics
- + [Mistress Janice](JaniceOfCagliostro): [Darkover](DarkoverPromontory) doing world-settling logistics
+ + <SPAN class="doubleChildOfOberon">NevilleOfEric</SPAN>: a.k.a. [King](KingOfAmber) Eric II of [Amber](ShadowKolvir) and the Great Savior of the [Golden Circle Kingdoms](GoldenCircleKingdoms). Died in the Pattern Redraw at the end of the [Shadow Purge](ShaodwPurge). Theoretically in the eye-socket of the [Serpent](SerpentOfChaos), to be reunited with family when the [Eye of the Serpent](JewelOfJudgement) is returned.
+ + <SPAN class="doubleChildOfOberon">[Alhaserus](AlhaserusOfBenedict)</SPAN>: a.k.a. The Wandering Jew.  In [Darkover](DarkoverPromontory) doing world-settling logistics
+ + <SPAN class="tripleChildOfOberon">IseultOfAlhaserus</SPAN>: [Darkover](DarkoverPromontory) at the AngryChildrenTea
  + <SPAN class="tripleChildOfOberon">FerencNadasdyOfRaven (vampire)</SPAN>: [Darkover](DarkoverPromontory) doing world-settling logistics
  + <SPAN class="quadrupleChildOfOberon">PaulOfFerenc (skatepunk)</SPAN>: [Darkover](DarkoverPromontory) doing world-settling logistics
+ + AuricleOfTir: [Greater Arden](GreaterArden) (or just pulled away into something ... as usual)
+ + CountCagliostro: [Darkover](DarkoverPromontory) doing world-settling logistics
+ + [Mistress Janice](JaniceOfCagliostro): [Darkover](DarkoverPromontory) doing world-settling logistics
  + Nazirdin Of: [Darkover](DarkoverPromontory) doing world-settling logistics
- + Al-Nazir Of Nairdin: [Darkover](DarkoverPromontory) doing world-settling logistics
- + [Alhaserus](WanderingJew): [Darkover](DarkoverPromontory) doing world-settling logistics
- + IseultOfAlhaserus: [Darkover](DarkoverPromontory) at the AngryChildrenTea
- + <SPAN class="doubleChildOfOberon">[Gerard](GerardOfOberon)'s "evil" son</span>: Missing in the [Shadow Purge](ShadowPurge)
+ + Al-NazirOfNairdin: [Darkover](DarkoverPromontory) doing world-settling logistics
+ + <SPAN class="doubleChildOfOberon">[Gerard](GerardOfOberon)'s as yet unnamed "evil" son</span>: Missing in the [Shadow Purge](ShadowPurge)
 
 %% <TABLE border="0" cellpadding="0" cellspacing="0" class="tBds">
 <TR><TD>## <A NAME="amberitekey">Amberite Key:</A></TD></TR>

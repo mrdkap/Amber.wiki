@@ -7,6 +7,7 @@ Eldest known living son of [Oberon](OberonOfDworkin), acknowledged father of:
 
 Also father of:
  + [Rivka AKA Bridget AKA Paprika AKA Sharra](RivkaOfBenedict) - with [Clarissa](ClarissaOfDarkover) who used him as a stepping stone to [Oberon](OberonOfDworkin).
+ + [Alhaserus](AlhaserusOfBenedict) - with [Clarissa](ClarissaOfDarkover) who lost track of him, surprisingly enough, due to [Flora's](FlorimelOfOberon) assistance.
  + [Alia](CobaltianRoyalFamily#alia) - with [Aura](CobalteanRoyalFamily#aurelia) at the Orgy.
  + [Beauregard](BeauregardOfBenedict#beauregard) - with [Erica](CobalteanRoyalFamily#erica) at the Orgy.
  + [Beryllium](CobalteanRoyalFamily#beryllium) - with [Beryl](CobalteanRoyalFamily#beryl) at the Orgy.
@@ -14,6 +15,7 @@ Also father of:
  + [Carlton](CobalteanRoyalFamily#carlton) - with [Coral](CobalteanRoyalFamily#coral) at the Orgy.
  + [Cyndia](CobalteanRoyalFamily#cyndia) - with [Cynthia](CobalteanRoyalFamily#cynthia) at the Orgy.
  + [Osric](CobalteanRoyalFamily#osric) - with [Ozma](CobalteanRoyalFamily#ozma) at the Orgy.
+ + [Triumph](TriumphOfBenedict) with the [Hellmaid Lintra](LintraOfHendrake)
 
 Grandfather of:
  + [Janus](JanusOfIngold) - by [Ingold](IngoldOfBenedict)

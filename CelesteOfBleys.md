@@ -1,4 +1,4 @@
-[Clarissa](ClarissaOfDarkover)'s granddaughter, [Bleys](BleysOfOberon)'s daughter, [Brand](BrandOfOberon)'s lover.  Mother of [Faythe](FaytheOfBrand), [Brandt](BrandtOfBrand), [Brehndyn Hastur](BrehndynOfBrand), and [Felice](FeliceOfBrand), all with [Brand](BrandOfOberon). Perhaps she was inspired by the [Cobalt Family Bush](CobalteanRoyalFamily).
+[Clarissa](ClarissaOfDarkover)'s granddaughter, [Bleys](BleysOfOberon)'s daughter, [Brand](BrandOfOberon)'s lover.  Mother of [Faythe](FaytheOfBrand), [Brandt](BrandtOfBrand), [Brendhyn Hastur](BrendhynOfBrand), and [Felice](FeliceOfBrand), all with [Brand](BrandOfOberon). Perhaps she was inspired by the [Cobalt Family Bush](CobalteanRoyalFamily).
 
 The post-disk crash remnants of Celeste's journals are at [https://haven.org/Amber/Celeste/](https://haven.org/Amber/Celeste/)
 
