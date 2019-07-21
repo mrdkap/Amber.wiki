@@ -138,7 +138,7 @@ digraph "Local Amberite Royal Family Tree" {
 	Brandt -> Beldan;
 	Hubert -> Samantha;
 	Alhaserus -> Iseult;
-	Ferenc -> Raven;
+	Raven -> Ferenc;
 	Janus -> Gil;
 	Samantha -> Bart;
 	Samantha -> Henry;

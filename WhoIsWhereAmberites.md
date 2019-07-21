@@ -67,13 +67,13 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Third Generation](3rdgen.svg "Third Generation")MikailOfOberon: Inprisoned by [Shiryu](RealmsMasterShiryu) for later study
  + ![Fourth Generation](4thgen.svg "Fourth Generation")AmaranthOfFlorimel: [Darkover](DarkoverPromontory) Running the [Mages](MagesGuild) [Guild](ChaosGuilds)
  + ![Fourth Generation](4thgen.svg "Fourth Generation")CathrynOfRandom: JewelOfJudgement, after [Gwen](GwenOfDworkin)'s guardian hound was gated into her room in Rebma.
- + ![Fourth Generation](4thgen.svg "Fourth Generation")CassandraOfCorwin: [Pearl](CorwinPromontory)
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")![Fourth Generation](4thgen.svg "Fourth Generation")CassandraOfCorwin: [Pearl](CorwinPromontory)
  + ![Fourth Generation](4thgen.svg "Fourth Generation")JeanOfFlorimel: Everywhere
  + ![Second Generation](2ndgen.svg "Second Generation")FerroOfDworkin: Died in the Pattern Redraw at the end of the [Shadow Purge](ShaodwPurge). Theoretically in the eye-socket of the [Serpent](SerpentOfChaos), to be reunited with family when the [Eye of the Serpent](JewelOfJudgement) is returned.
  + ![Third Generation](3rdgen.svg "Third Generation")WhendyOfFerro: Missing in [Shadow Purge](ShadowPurge)
  + ![Fourth Generation](4thgen.svg "Fourth Generation")DuncanOfGerard: NortonsHead dead, but there anyway
  + ![Fourth Generation](4thgen.svg "Fourth Generation")ShannonOfRandom: NortonsHead dead, but there anyway
- + ![Fifth Generation](5thgen.svg "Fifth Generation")BeldanOfBrandt: Soul entangled with [Kipo](CobalteanRoyalFamily#kipo) before birth, so with the children of [Cobalt](CobalteanRoyalFamily.md).
+ + ![Fifth Generation](5thgen.svg "Fifth Generation")![Sixth Generation](6thgen.svg "Sixth Generation")BeldanOfBrandt: Soul entangled with [Kipo](CobalteanRoyalFamily#kipo) before birth, so with the children of [Cobalt](CobalteanRoyalFamily.md).
 <hr/>
 (I don't know the age-order of these ... help?)
 
@@ -87,12 +87,12 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Fourth Generation](4thgen.svg "Fourth Generation")FrodrichOfLlewella: Missing in [Shadow Purge](ShadowPurge)
  + ![Fourth Generation](4thgen.svg "Fourth Generation")CaeralethienOfLlewella: Missing in [Shadow Purge](ShadowPurge)
  + ![Sixth Generation](6thgen.svg "Sixth Generation")CallaOfJanus: [Darkover](DarkoverPromontory) doing world-settling logistics
- + ![Fourth Generation](4thgen.svg "Fourth Generation")FaytheOfBrand: FerethynsWays at tea
- + ![Fourth Generation](4thgen.svg "Fourth Generation")FeliceOfBrand: FerethynsWays at tea
- + ![Fourth Generation](4thgen.svg "Fourth Generation")BrandtOfBrand: CourtsOfChaos outside the door that LlewellaOfOberon is behind
- + ![Fourth Generation](4thgen.svg "Fourth Generation")[Brendhyn Hastur](BrendhynOfBrand): Missing, orchestrated by LlewellaOfOberon
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")![Fifth Generation](5thgen.svg "Fifth Generation")FaytheOfBrand: FerethynsWays at tea
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")![Fifth Generation](5thgen.svg "Fifth Generation")FeliceOfBrand: FerethynsWays at tea
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")![Fifth Generation](5thgen.svg "Fifth Generation")BrandtOfBrand: CourtsOfChaos outside the door that LlewellaOfOberon is behind
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")![Fifth Generation](5thgen.svg "Fifth Generation")[Brendhyn Hastur](BrendhynOfBrand): Missing, orchestrated by LlewellaOfOberon
  + ![Fourth Generation](4thgen.svg "Fourth Generation")TabithaOfFlorimel: DarkoverPromontory at the AngryChildrenTea
- + ![Sixth Generation](6thgen.svg "Sixth Generation")KieronOfCaelin: SerpentsAntechamber being babysat
+ + ![Sixth Generation](6thgen.svg "Sixth Generation")![Sixth Generation](6thgen.svg "Sixth Generation")KieronOfCaelin: SerpentsAntechamber being babysat
  + ![Fifth Generation](5thgen.svg "Fifth Generation")ArchivistOfLaetatio: HouseMoonlight running the house as house second
  + ![Fourth Generation](4thgen.svg "Fourth Generation")NevilleOfEric: a.k.a. [King](KingOfAmber) Eric II of [Amber](ShadowKolvir) and the Great Savior of the [Golden Circle Kingdoms](GoldenCircleKingdoms). Died in the Pattern Redraw at the end of the [Shadow Purge](ShaodwPurge). Theoretically in the eye-socket of the [Serpent](SerpentOfChaos), to be reunited with family when the [Eye of the Serpent](JewelOfJudgement) is returned.
  + ![Fourth Generation](4thgen.svg "Fourth Generation")[Alhaserus](AlhaserusOfBenedict): a.k.a. The Wandering Jew.  In [Darkover](DarkoverPromontory) doing world-settling logistics
