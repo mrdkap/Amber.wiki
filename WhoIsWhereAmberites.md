@@ -73,7 +73,7 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Third Generation](3rdgen.svg "Third Generation")WhendyOfFerro: Missing in [Shadow Purge](ShadowPurge)
  + ![Fourth Generation](4thgen.svg "Fourth Generation")DuncanOfGerard: NortonsHead dead, but there anyway
  + ![Fourth Generation](4thgen.svg "Fourth Generation")ShannonOfRandom: NortonsHead dead, but there anyway
- + ![Fifth Generation](5thgen.svg "Fifth Generation")BeldanOfBrandt: HouseMoonlight waiting for [Caelin](CaelinOfLaetatio) to show back up and helping ArchivistOfLaetatio
+ + ![Fifth Generation](5thgen.svg "Fifth Generation")BeldanOfBrandt: Soul entangled with [Kipo](CobalteanRoyalFamily#kipo) before birth, so with the children of [Cobalt](CobalteanRoyalFamily.md).
 <hr/>
 (I don't know the age-order of these ... help?)
 
