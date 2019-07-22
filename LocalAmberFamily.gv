@@ -39,6 +39,7 @@ digraph "Local Amberite Royal Family Tree" {
 	Krin;
 	Julian;
 	Alister;
+	Merlin;
 	Catheryn;
 	Hubert;
 	node [color=green]; // In Norton's Head
@@ -112,6 +113,8 @@ digraph "Local Amberite Royal Family Tree" {
 	Gerard -> Valeria;
 	Random -> Talos;
 	Florimel -> Jackie;
+	Corwin -> Merlin;
+	Dara -> Merlin;
 	Florimel -> Amaranth;
 	Random -> Catheryn;
 	Corwin -> Cassandra;
@@ -136,7 +139,12 @@ digraph "Local Amberite Royal Family Tree" {
 	Ingold -> Janus;
 	Laetatio -> Caelin;
 	Laetatio -> Archivist;
+	Brandt -> Desilira;
+	Brandt -> Charynna;
 	Brandt -> Beldan;
+	Faythe -> Valdyn;
+	Brendhyn -> Roberto;
+	Brendhyn -> Alicyna;
 	Hubert -> Samantha;
 	Alhaserus -> Iseult;
 	Raven -> Ferenc;

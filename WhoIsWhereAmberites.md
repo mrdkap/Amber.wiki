@@ -2,7 +2,7 @@
 
 ![Local Amber Family from dot](LocalAmberFamily.svg "Local Amber Family from dot")
 
-This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFamily.svg) from the [Local Amber Family GV file](LocalAmberFamily.gv).  To expand out the blue "Cobaltfolk" or more information about Paulette or Kieron, see the [Cobaltean Royal Family Bush](CobalteanRoyalFamily).
+This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFamily.svg) from the [Local Amber Family GV file](LocalAmberFamily.gv).  To expand out the blue "Cobaltfolk" or more information about Paulette or Kieron, see the [Cobaltean Royal Family Bush](CobalteanRoyalFamily).  While the below is (as close to) age order as I can tell (and there are gaps) the [succession list](https://heretek.com/~dkap/Amber/current_inheritance.html) is different.
 
 ### <a name="amberitekey">Amberite Key:</a>
  + An oval is missing
@@ -37,22 +37,22 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Fourth Generation](4thgen.svg "Fourth Generation")KrinOfCaine: JewelOfJudgement, died saving CaineOfOberon (and RavenOfCaine)
  + ![Fourth Generation](4thgen.svg "Fourth Generation")RavenOfCaine: HouseCara at the party
  + ![Fourth Generation](4thgen.svg "Fourth Generation")JohannOfBenedict: Missing in the ShadowPurge, and so is his donkey.
- + ![Third Generation](3rdgen.svg "Third Generation")FionaOfOberon: UsedUpForClarissa as a GreySphere
- + ![Third Generation](3rdgen.svg "Third Generation")BleysOfOberon: UsedUpForClarissa as a GreySphere
- + ![Fifth Generation](5thgen.svg "Fifth Generation")JanusOfIngold: DarkoverPromontory doing world-settling logistics
+ + ![Third Generation](3rdgen.svg "Third Generation")FionaOfOberon: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory) as a [Grey Sphere](GreySphere).
+ + ![Third Generation](3rdgen.svg "Third Generation")BleysOfOberon: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory) as a [Grey Sphere](GreySphere).
+ + ![Fifth Generation](5thgen.svg "Fifth Generation")JanusOfIngold: [Darkover](DarkoverPromontory) doing world-settling logistics
  + ![Third Generation](3rdgen.svg "Third Generation")LlewellaOfOberon: House Arrest in the AssassinsGuild in the CourtsOfChaos
- + ![Third Generation](3rdgen.svg "Third Generation")BrandOfOberon: UsedUpForClarissa defending [Darkover](DarkoverPromontory), after falling into TheAbyss.
+ + ![Third Generation](3rdgen.svg "Third Generation")BrandOfOberon: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory) , after dying by falling into the [Abyss](TheAbyss), being resurrected by [Celeste](CelesteOfBleys) as possibly the first rescue from the [Jewel](JewelOfJudgement].
  + ![Third Generation](3rdgen.svg "Third Generation")FlorimelOfOberon: CourtsOfChaos last seen helping restructure Chaos
  + ![Third Generation](3rdgen.svg "Third Generation")JulianOfOberon: JewelOfJudgement, although he's been killed a few times now.
  + ![Third Generation](3rdgen.svg "Third Generation")GerardOfOberon: Missing in ShadowPurge
  + ![Fourth Generation](4thgen.svg "Fourth Generation")ZachariasOfJulian: [Amber](KolvirPromontory#shadowkolvir) helping re-stablize the GoldenCircleKingdoms
  + ![Third Generation](3rdgen.svg "Third Generation")RandomOfOberon (both): CobaltPromontory talking to/with himself, and anyone else he can weird out
- + ![Fourth Generation](4thgen.svg "Fourth Generation")CelesteOfBleys: UsedUpForClarissa defending Darkover
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")CelesteOfBleys: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory).
  + ![Third Generation](3rdgen.svg "Third Generation")MirelleOfOberon: Presumed dead after walking the pattern badly.
  + ![Fourth Generation](4thgen.svg "Fourth Generation")MartinOfRandom: [The Egg Place](EggPromontory) helping with the hatching and the teaching, and keeping Al-Nazir in line
  + ![Sixth Generation](6thgen.svg "Sixth Generation")GilOfJanus: [Darkover](DarkoverPromontory) doing world-settling logistics
  + ![Fourth Generation](4thgen.svg "Fourth Generation")LaetatioOfRandom: HouseMoonlight
- + ![Fourth Generation](4thgen.svg "Fourth Generation")RhiannonOfFiona: UsedUpForClarissa
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")RhiannonOfFiona: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory).
  + ![Fourth Generation](4thgen.svg "Fourth Generation")ConnorOfFiona: Was in the garden of [Castle Amber](ShadowKolvir) as a massively time-slowed statue, but went missing sometime during [Evil Benedict's](EvilBenedict) reign as [King](KingOfAmber).
  + ![Fourth Generation](4thgen.svg "Fourth Generation")MalachaiOfCorwin: [Pearl](CorwinPromontory)
  + ![Fifth Generation](5thgen.svg "Fifth Generation")CaelinOfLaetatio: CobaltPromontory dealing with the wearing of the reality there
@@ -64,7 +64,8 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Fourth Generation](4thgen.svg "Fourth Generation")JackieOfFlorimel: [Darkover](DarkoverPromontory) at the AngryChildrenTea
  + ![Sixth Generation](6thgen.svg "Sixth Generation")DaraOfOfOfBenedict: CourtsOfChaos in the care of the healers guild?
  + ![Fourth Generation](4thgen.svg "Fourth Generation")TheraatOfVale: Whereabouts Unknown. Theraat is originally from an alternate universe; her father Vale is the son of that CaineOfOberon.
- + ![Third Generation](3rdgen.svg "Third Generation")MikailOfOberon: Inprisoned by [Shiryu](RealmsMasterShiryu) for later study
+ + ![Third Generation](3rdgen.svg "Third Generation")MikailOfOberon: In a scale, held by [Shiryu](RealmsMasterShiryu) for later study.
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")![Seventh Generation](7thgen.svg "Seventh Generation")MerlinOfCorwin: Blown to bits in the [Spiral Explosion](SpiralExplosion).
  + ![Fourth Generation](4thgen.svg "Fourth Generation")AmaranthOfFlorimel: [Darkover](DarkoverPromontory) Running the [Mages](MagesGuild) [Guild](ChaosGuilds)
  + ![Fourth Generation](4thgen.svg "Fourth Generation")CathrynOfRandom: JewelOfJudgement, after [Gwen](GwenOfDworkin)'s guardian hound was gated into her room in Rebma.
  + ![Fourth Generation](4thgen.svg "Fourth Generation")![Fourth Generation](4thgen.svg "Fourth Generation")CassandraOfCorwin: [Pearl](CorwinPromontory)
@@ -91,7 +92,12 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Fourth Generation](4thgen.svg "Fourth Generation")![Fifth Generation](5thgen.svg "Fifth Generation")FeliceOfBrand: FerethynsWays at tea
  + ![Fourth Generation](4thgen.svg "Fourth Generation")![Fifth Generation](5thgen.svg "Fifth Generation")BrandtOfBrand: CourtsOfChaos outside the door that LlewellaOfOberon is behind
  + ![Fourth Generation](4thgen.svg "Fourth Generation")![Fifth Generation](5thgen.svg "Fifth Generation")[Brendhyn Hastur](BrendhynOfBrand): Missing, orchestrated by LlewellaOfOberon
- + ![Fourth Generation](4thgen.svg "Fourth Generation")TabithaOfFlorimel: DarkoverPromontory at the AngryChildrenTea
+ + ![Fifth Generation](5thgen.svg "Fifth Generation")![Sixth Generation](6thgen.svg "Sixth Generation")DesiliraOfBrandt: Used up for [Clarissa](ClarissaOfDarkover) defending [Darkover](Darkover Promontory).
+ + ![Fifth Generation](5thgen.svg "Fifth Generation")![Sixth Generation](6thgen.svg "Sixth Generation")CharynnaOfBrandt: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory).
+ + ![Fifth Generation](5thgen.svg "Fifth Generation")![Sixth Generation](6thgen.svg "Sixth Generation")ValdynOfFaythe: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory).
+ + ![Fifth Generation](5thgen.svg "Fifth Generation")![Sixth Generation](6thgen.svg "Sixth Generation")RobertoOfBrendhyn: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory).
+ + ![Fifth Generation](5thgen.svg "Fifth Generation")![Sixth Generation](6thgen.svg "Sixth Generation")AlicynaOfBrendhyn: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory).
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")TabithaOfFlorimel: [Darkover](DarkoverPromontory) at the AngryChildrenTea
  + ![Sixth Generation](6thgen.svg "Sixth Generation")![Sixth Generation](6thgen.svg "Sixth Generation")KieronOfCaelin: SerpentsAntechamber being babysat
  + ![Fifth Generation](5thgen.svg "Fifth Generation")ArchivistOfLaetatio: HouseMoonlight running the house as house second
  + ![Fourth Generation](4thgen.svg "Fourth Generation")NevilleOfEric: a.k.a. [King](KingOfAmber) Eric II of [Amber](ShadowKolvir) and the Great Savior of the [Golden Circle Kingdoms](GoldenCircleKingdoms). Died in the Pattern Redraw at the end of the [Shadow Purge](ShaodwPurge). Theoretically in the eye-socket of the [Serpent](SerpentOfChaos), to be reunited with family when the [Eye of the Serpent](JewelOfJudgement) is returned.
@@ -105,4 +111,3 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + Nazirdin Of: [Darkover](DarkoverPromontory) doing world-settling logistics
  + Al-NazirOfNairdin: [Darkover](DarkoverPromontory) doing world-settling logistics
  + ![Fourth Generation](4thgen.svg "Fourth Generation")[Gerard](GerardOfOberon)'s as yet unnamed "evil" son: Missing in the [Shadow Purge](ShadowPurge)
-
