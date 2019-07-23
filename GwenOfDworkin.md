@@ -11,7 +11,7 @@ Fun facts about Gwen:
 
 Gwen was defeated multiple times, and recovered from all but the last one:
  + Gwen was sliced into parts with a [Pattern Blade](PatternBlade), but the parts crawled off.
- + A suicide mission from [Chaos](CourtsOfChaos) attacked her power base in [Darkover](DarkoverPromontory) after [Shiryu](RealmsMasterShiryu) unmade [Clarissa](ClarissaOfDarokover). [Celeste](CelesteOfBleys) and [Brand](BrandOfOberon) fought against them, possibly because of Gwen's control.  The only survivors of the Chaosian mission were [Princess Chandra](PrincessChandraOfAssassins) and [Pharaban](PharabanOfPharaban).
+ + A suicide mission from [Chaos](CourtsOfChaos) attacked her power base in [Darkover](DarkoverPromontory) after [Shiryu](RealmsMasterShiryu) unmade [Clarissa](ClarissaOfDarkover). [Celeste](CelesteOfBleys) and [Brand](BrandOfOberon) fought against them, possibly because of Gwen's control.  The only survivors of the Chaosian mission were [Princess Chandra](PrincessChandraOfAssassins) and [Pharaban](PharabanOfPharaban).
  + At the same time, another large mass of powerful people invaded her laboratory and killed her in the reality that became known as [Pride's Folly](PridesFolly)
  + Her contingency plans in the RealityEngine brought her back in [Vanir's Wrath](VanirsWrath), where she was defeated again in a city of angels.
  + At this last defeat, [Princess Chandra](PrincessChandraOfAssassins) placed Gwen's soul in a [Serpent scale](SerpentOfChaos).

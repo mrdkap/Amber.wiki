@@ -1,11 +1,4 @@
----
-Title: AssassinsGuild
-Recent Hit Counter: 253
-Hit Counter: 253
-Date: September 12, 2013
----
-
-The Assassin's Guild of [Chaos](CourtsOfChaos) is led by [Princess Chandra](PrincessChandraOfAssassins).
+The Assassin's [Guild](ChaosGuilds#assassins) of [Chaos](CourtsOfChaos) is led by [Princess Chandra](PrincessChandraOfAssassins).
 
 The guild can be contracted to kill targets, fees negotiable by the Guild.  The Guild sets its own fee structure and makes its own decisions about whether to accept or reject targets. Guild members are sticklers for making sure there is a witness to the assassination to sign a receipt.
 

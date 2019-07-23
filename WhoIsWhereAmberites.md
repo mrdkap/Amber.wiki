@@ -40,7 +40,7 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Third Generation](3rdgen.svg "Third Generation")FionaOfOberon: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory) as a [Grey Sphere](GreySphere).
  + ![Third Generation](3rdgen.svg "Third Generation")BleysOfOberon: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory) as a [Grey Sphere](GreySphere).
  + ![Fifth Generation](5thgen.svg "Fifth Generation")JanusOfIngold: [Darkover](DarkoverPromontory) doing world-settling logistics
- + ![Third Generation](3rdgen.svg "Third Generation")LlewellaOfOberon: House Arrest in the AssassinsGuild in the CourtsOfChaos
+ + ![Third Generation](3rdgen.svg "Third Generation")LlewellaOfOberon: Blinded, muted, spayed, cut off from all power sources possible, and awaiting her fate after trying to take over the [Courts](CourtsOfChaos).
  + ![Third Generation](3rdgen.svg "Third Generation")BrandOfOberon: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory) , after dying by falling into the [Abyss](TheAbyss), being resurrected by [Celeste](CelesteOfBleys) as possibly the first rescue from the [Jewel](JewelOfJudgement].
  + ![Third Generation](3rdgen.svg "Third Generation")FlorimelOfOberon: CourtsOfChaos last seen helping restructure Chaos
  + ![Third Generation](3rdgen.svg "Third Generation")JulianOfOberon: JewelOfJudgement, although he's been killed a few times now.
@@ -56,7 +56,7 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Fourth Generation](4thgen.svg "Fourth Generation")ConnorOfFiona: Was in the garden of [Castle Amber](ShadowKolvir) as a massively time-slowed statue, but went missing sometime during [Evil Benedict's](EvilBenedict) reign as [King](KingOfAmber).
  + ![Fourth Generation](4thgen.svg "Fourth Generation")MalachaiOfCorwin: [Pearl](CorwinPromontory)
  + ![Fifth Generation](5thgen.svg "Fifth Generation")CaelinOfLaetatio: CobaltPromontory dealing with the wearing of the reality there
- + ![Fifth Generation](5thgen.svg "Fifth Generation")CaelinOfLaetatio (backup copy): GreySphere on the desk of [Princess Chandra](PrincessChandraOfAssassins) in the AssassinsGuild
+ + ![Fifth Generation](5thgen.svg "Fifth Generation")CaelinOfLaetatio (backup copy): [Grey Sphere](GreySphere) on the desk of [Princess Chandra](PrincessChandraOfAssassins) in the AssassinsGuild
  + ![Fifth Generation](5thgen.svg "Fifth Generation")(ex-) CaelinOfLaetatio: SeaOfChance and expiated due to a fungo-bat
  + ![Fourth Generation](4thgen.svg "Fourth Generation")AlisterOfBleys: JewelOfJudgement
  + ![Fourth Generation](4thgen.svg "Fourth Generation")ValeriaOfGerard: Whereabouts Unknown
@@ -79,10 +79,10 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
 (I don't know the age-order of these ... help?)
 
  + ![Second Generation](2ndgen.svg "Second Generation")[Gwen](GwenOfDworkin): In the process of Resurrection Number 6 (Unless [King](KingOfAmber) [Deirdre](DeirdreOfOberon) has a say in the matter.
- + ![Fourth Generation](4thgen.svg "Fourth Generation")HubertOfCorwin: JewelOfJudgement awaiting re-construction by NortonOfBeastmasters, disassembled at the AssassinsGuild by the BlackCouncil
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")HubertOfCorwin: In the [Jewel of Judgement](JewelOfJudgement) awaiting re-construction by [Norton, Court Necromancer](NortonOfBeastmasters), disassembled at the [Assassans](AssassinsGuild) [Guild](ChaosGuilds) by the [Black Council](BlackCouncil)
  + ![Fourth Generation](4thgen.svg "Fourth Generation")RolandOfCorwin: [Darkover](DarkoverPromontory) doing world-settling logistics 
  + ![Fifth Generation](5thgen.svg "Fifth Generation")SamanthaOfHubert: [Darkover](DarkoverPromontory) running her city, Terra Port
- + ![Sixth Generation](6thgen.svg "Sixth Generation")BartOfSamantha: Smear on the floor of the AssassinsGuild thanks to the BlackCouncil
+ + ![Sixth Generation](6thgen.svg "Sixth Generation")BartOfSamantha: Smear on the floor of the [Assassans](AssassinsGuild) [Guild](ChaosGuilds) thanks to the [Black Council](BlackCouncil).
  + ![Sixth Generation](6thgen.svg "Sixth Generation")HenryOfSamantha: [Darkover](DarkoverPromontory) helping his mother, and in day-care
  + ![Seventh Generation](7thgen.svg "Seventh Generation")AbsalomOfGil: [Darkover](DarkoverPromontory) doing world-settling logistics
  + ![Fourth Generation](4thgen.svg "Fourth Generation")FrodrichOfLlewella: Missing in [Shadow Purge](ShadowPurge)
