@@ -4,23 +4,18 @@ On this promontory are:
 + <a name="primalkolvir">Primal Kolvir</a>
   + The location of the [Primal Pattern](PrimalPattern), a slow and primal location where few powers work.  The true underpinning of this side of reality, and not well known at all.
   + The [Primal Pattern](PrimalPattern) is protected by the replacement Wixer.  This Wixer was designed by [Jean](JeanOfFlorimel) and [Ilk](IlkandacianOfCara), then made real by [Logrus Master Suhuy](LogrusMasterSuhuy) and [Dworkin](DworkinOfAmber).  Parts of the new Wixer were designed by other people, including [Snarsht](SnarshtOfBeastmasters).  One of Wixer's armaments is [Dworkin-Brau](DworkinBrau).
-
 + <a name="shadowkolvir">Shadow Kolvir</a>
 : "One shadow over", what most people mean when they say "Amber".
-
   + <a name="castleamber">Castle Amber</a>
     + Seat of the [King of Amber](KingOfAmber), a sprawling manse reinforced with pattern by [Dworkin](DworkinOfAmber)
     + Castle Amber was the home of the [Kolvir Pattern](KolvirPattern) until that pattern was taken by [Oberon](OberonOfDworkin), then yanked out and unwalked by [Ferro](FerroOfDworkin)
     + The place Trump for Castle Amber goes to the courtyard, which is extensively trapped.
-
   + <a name="ambercity">Amber City</a>
     + A smallish seaport city near the castle, devastated by a number of disasters, rebuilding planned by [Neville](NevilleOfEric)
     + There is a bar in Amber City that is still open; people who go in don't tend to leave, so they apparently haven't noticed the problems.
     + [Realms Master Shiryu](RealmsMasterShiryu) moved [House Helgram](HouseHelgram) to Amber City; the order-tolerant members of [Neville's](NevilleOfEric) house live there.  (Most of the rest did not survive the transition.)
-
   + <a name="tir">Tir-na Nóg'th</a>
     + Now missing, this Moon-potent city only showed up at certain times, attached to a stair of rocks.  It was the place that the [Tir Pattern](TirPattern) was anchored to.  A place of visions, dreams, and possiblities.  Possibly a connection between other Chords.
-
   + <a name="rebma">Rebma Castle and City</a>
     + Originally a perfect reflection of Amber's castle and city when the [Rebma Pattern](RebmaPattern) first came into existence, it has grown and changed over the years.
     + Under the sea, there was a sharp line as to where the limits of Rebma was. The pressure wall of the ocean was quite strong and breathing - while not a problem in Rebma for oxygen breathers - was much more of a challenge.
