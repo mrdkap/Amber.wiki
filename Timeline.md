@@ -3,7 +3,7 @@ Divisions of the game taken from [the detailed log index](http://web.mit.edu/~ds
 
 1. The [Before Times](BeforeTime), from before the creation of the local multiverse (as we know it) to [Chaos](CourtsOfChaos) declaring their most recent war with [Amber](KolvirPromontory).
 2. [Pattern Fall](PatternFall), the events of the first series of Amber books.
-3. The early days of the game, documented by [Malachi's](MalachaiOfCorwin] Journals. Rebuilding from PatternFall. White statues appear across reality. [Toram](ToramOfMages) tries to take over Chaos with uncountable Logrus wielders. This time is also known as "Malachi and the color-coded scary little girls".
+3. The [early days](EarlyDays) of the game, documented by [Malachi's](MalachaiOfCorwin) Journals. Rebuilding from PatternFall. White statues appear across reality. [Toram](ToramOfMages) tries to take over Chaos with uncountable Logrus wielders. This time is also known as "Malachi and the color-coded scary little girls".
 4. [Oberon's](OberonOfDworkin) infamous Locked Room Party, ending after [Julian](JulianOfOberon) invades [Arden](KolvirPromontory)
 5. Cross-reality hopping, when people discovered cracks in reality that led to other multiverses, often other Amberverses
 6. Cathryne's Pattern Party
@@ -15,3 +15,5 @@ Divisions of the game taken from [the detailed log index](http://web.mit.edu/~ds
 12. "Belated Cleanup 1: Gwen, Evil Titania, Ingold's Pattern, Rifts, Evil Benedict, not-Snarsht, Llewella, and House Barimen"
 13. "Meetings, Investigations, and Waffling"
 14. "Belated Cleanup 2: Darkover, Mikail, Bronelle, Toram's Lands, the Spiral, Silver Lyra, Oberon, ..."
+15. The (ShadowPurge) - the Black Council's attack 
+16. A new age dawns - the [Primal Pattern](PrimalPattern) and other Patterns are removed, and [Auricle](AuricleOfTir) draws a new Primal Pattern, re-creating Shadow
