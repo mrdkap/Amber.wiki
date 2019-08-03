@@ -15,5 +15,5 @@ Divisions of the game taken from [the detailed log index](http://web.mit.edu/~ds
 12. "Belated Cleanup 1: Gwen, Evil Titania, Ingold's Pattern, Rifts, Evil Benedict, not-Snarsht, Llewella, and House Barimen"
 13. "Meetings, Investigations, and Waffling"
 14. "Belated Cleanup 2: Darkover, Mikail, Bronelle, Toram's Lands, the Spiral, Silver Lyra, Oberon, ..."
-15. The [ShadowPurge](ShadowPurge) - the Black Council's attack 
+15. The [ShadowPurge](ShadowPurge) - the [Black Council's](BlackCouncil) attack on the local [Serpent](SerpentOfChaos) destabilizes our local multiverse and most of Shadow falls into the [Sea of Chance](SeaOfChance) and is destroyed 
 16. A new age dawns - the [Primal Pattern](PrimalPattern) and other Patterns are removed, and [Auricle](AuricleOfTir) draws a new Primal Pattern, re-creating Shadow
