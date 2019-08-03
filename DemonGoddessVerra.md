@@ -2,6 +2,6 @@ The Demon Goddess Verra from [Stephen Brust's Vlad Taltos series](http://www.gre
 
 Also, the little sister of [Rainbow](RainbowOfDancers).
 
-Verra-worship was promoted by the PCs (particularly [Jean](JeanOfFlorimel), the Prophet of Verra as a replacement for [Gwen](GwenOfDworkin)-worship after the latter's defeat.
+Verra-worship was promoted by the PCs (particularly [Jean](JeanOfFlorimel)), the Prophet of Verra as a replacement for [Gwen](GwenOfDworkin)-worship after the latter's defeat.
 
 Verra has been seen to use the [Void](TheVoid) at least once.
