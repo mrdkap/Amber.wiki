@@ -11,7 +11,7 @@ Divisions of the game taken from [the detailed log index](http://web.mit.edu/~ds
 8. [A party, and Amber's Formal Court](https://github.com/mrdkap/Amber/wiki/ToramTheBigBad#party-and-amber-formal-court) run by [Queen Clarissa](ClarissaOfDarkover) and [Queen Paulette](https://github.com/mrdkap/Amber/wiki/CobalteanRoyalFamily#damiana).  Malachi is acknowledged as Regent for the King of Amber. Formal court ends rapidly when [Evil Benedict](EvilBenedict) invades Amber.
 9. War in Chaos ends.
 10. [Shiryu](RealmsMasterShiryu) threatens to reboot reality if [Gwen](GwenOfDworkin) is not dealt with, and a large force of allies invades [Pride's Folly](PridesFolly) on what most think is a suicide mission.  Gwen is defeated, for the second time.
-11. Dealing with Evil Benedict and Gwen's first reincarnation
+11. Dealing with Evil Benedict, the rise of Dworkinetics, Gwen's first reincarnation
 12. "Belated Cleanup 1: Gwen, Evil Titania, Ingold's Pattern, Rifts, Evil Benedict, not-Snarsht, Llewella, and House Barimen"
 13. "Meetings, Investigations, and Waffling"
 14. "Belated Cleanup 2: Darkover, Mikail, Bronelle, Toram's Lands, the Spiral, Silver Lyra, Oberon, ..."
