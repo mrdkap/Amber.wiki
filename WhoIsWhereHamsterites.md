@@ -4,7 +4,7 @@ The Hamsters of which all other hamsters are merely shadows.  Or some junk.
 
 Created originally in a locked room, to be simply a visual aid. they way they were created somehow enabled them to be quite real, and of the bloodlines, and with the characteristics of the [Amberites](WhoIsWhereAmberites).  Most of them have walked at least their pattern, and some have even more impressinve credentials to their credit.
 
- + <SPAN class="childOfOberon">[Dworkin](HamsterDworkin)</SPAN>: in the [Badgerverse](BadgerVerse) with other Dworkins.  Creator of Dworkinetics, a hunchbacked shape-shifting hamster, and the wielder of the Hamster [Jewel of Judgement](JewelOfJudgement).
+ + <a href="HamsterDworkin"><SPAN class="childOfOberon">[Dworkin](HamsterDworkin)</SPAN>: in the [Badgerverse](BadgerVerse) with other Dworkins.  Creator of Dworkinetics, a hunchbacked shape-shifting hamster, and the wielder of the Hamster [Jewel of Judgement](JewelOfJudgement).
  + <SPAN class="childOfOberon">[Oberon](HamsterOberon)</SPAN>: The [Hamsterverse](HamsterVerse).  [Hamster Oberon](HamsterOberon) was responsible for recruiting an army of woodland creatures to recapture [Amber](KolvirPromontory#shadowkolvir), who are still in service to the [Amberite King](KingOfAmber).
  + <SPAN class="childOfOberon">[Finndo](HamsterFinndo)</SPAN>: Usually helping defend [House Swayvill](HouseSwayvill) in [Chaos](CourtsOfChaos), but sometimes in the [Hamsterverse](HamsterVerse).
  + <SPAN class="childOfOberon">[Benedict](HamsterBenedict)</SPAN>: The [Hamsterverse](HamsterVerse), with a hamster-scale PatternBlade.
