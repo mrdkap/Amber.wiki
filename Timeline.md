@@ -3,7 +3,7 @@ Divisions of the game are taken from [the detailed log index](http://web.mit.edu
 
 1. The [Before Times](BeforeTime), from before the creation of the local multiverse (as we know it) to [Chaos](CourtsOfChaos) declaring their most recent war with [Amber](KolvirPromontory).
 2. [Pattern Fall](PatternFall), the events of the first series of Amber books ... until we [diverge](https://github.com/mrdkap/Amber/blob/master/divergent_point.md) at the end of _Courts of Chaos_, which marks the start of the game.
-3. The [early days](EarlyDays) of the game, documented by [Malachi's](MalachaiOfCorwin) Journals. Rebuilding from PatternFall. White statues appear across reality. [Toram](ToramOfMages) tries to take over Chaos with uncountable Logrus wielders. This time is also known as "Malachi and the color-coded scary little girls".
+3. The [early days](EarlyDays) of the game, documented by [Malachi's](MalachaiOfCorwin) Journals and some game logs. This period includes rebuilding from PatternFall, white statues appearing across reality, and Chaos filling with demons. This time is also known as "Malachi and the color-coded scary little girls".
 4. [Oberon's](OberonOfDworkin) infamous Locked Room Party, ending after [Julian](JulianOfOberon) invades [Arden](KolvirPromontory)
 5. Cross-reality hopping, when people discovered cracks in reality that led to other multiverses, often other Amberverses
 6. [Cobalteans arrive in Chaos, Cathryne's Pattern Party, confronting Toram as the Big Bad](ToramTheBigBad)
