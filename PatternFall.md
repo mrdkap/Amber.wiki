@@ -6,3 +6,4 @@ Pattern Fall War is the events of the first series of books, which happen normal
  + [Malachai](MalachaiOfCorwin) enlists in [Amber](KolvirPromontory#shadowkolvir)'s army, and becomes a Captain in His Majesty's Second Imperial Lancers.  He is captured by the forces of [Chaos](CourtsOfChaos), recognized as Real but without Pattern, and tortured by shapeshifters in [House Hendrake](HouseHendrake) for over a century.  He is freed after the defeat of the [Courts](CourtsOfChaos), but continues to have... issues... with shapeshifting.
  + At the large battle on the [bare spot](BareSpot) in [Chaos](CourtsOfChaos) between [Amber](KolvirPromontory#shadowkolvir) and [Chaos](CourtsOfChaos), [Corwin](CorwinOfOberon) kills [King](KingOfChaos) [Borel](BorelOfHendrake).
 
+This leads to the [Early Days](EarlyDays) of the game.
