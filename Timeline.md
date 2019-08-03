@@ -1,5 +1,5 @@
 ## A Timeline of events:
-Divisions of the game taken from [the detailed log index](http://web.mit.edu/~dskern/www/amber/#index)
+Divisions of the game are taken from [the detailed log index](http://web.mit.edu/~dskern/www/amber/#index).
 
 1. The [Before Times](BeforeTime), from before the creation of the local multiverse (as we know it) to [Chaos](CourtsOfChaos) declaring their most recent war with [Amber](KolvirPromontory).
 2. [Pattern Fall](PatternFall), the events of the first series of Amber books ... until we [diverge](DivergentPoint) at the end of _Courts of Chaos._
