@@ -22,7 +22,7 @@ On this promontory are:
 : + Now missing, this Moon-potent city only showed up at certain times, attached to a stair of rocks.  It was the place that the [Tir Pattern](TirPattern) was anchored to.  A place of visions, dreams, and possiblities.  Possibly a connection between other Chords.
 
  + <a name="rebma">Rebma Castle and City</a>
-: + Originally a perfect reflection of Amber's castle and city when the [Rebma Pattern](RebmaPattern] first came into existence, it has grown and changed over the years.
+: + Originally a perfect reflection of Amber's castle and city when the [Rebma Pattern](RebmaPattern) first came into existence, it has grown and changed over the years.
 : + Under the sea, there was a sharp line as to where the limits of Rebma was, the pressure wall of the ocean, was quite strong, and breathing, while not a problem in Rebma for oxygen breather, was much more of a challenge.
 : + At various times more or less loyal to whomever was [King of Amber](KingOfAmber).
 : + The destruction of Rebma was quite a tragedy.  There are still some vendettas and unhappy people who have great losses from that event.
