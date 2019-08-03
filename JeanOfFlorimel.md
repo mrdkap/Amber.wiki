@@ -11,13 +11,18 @@ Prominent Jeans:
  + Swayvill - the head of [House Swayvill](HouseSwayvill) is the Jean with the appropriate ring 
 
  + Saucer Jean - present in quite a number of promontories and alternate universes. The saucers were originally born out of an escape route built by [Ilk](IlkandacianOfCara) to get out of [Norton's](NortonOfBeastmasters) [head](NortonsHead), and were based on Ilk's primal (plasma toroid) form.
+   + Barcajeans are sets of saucers that are joined by tractor beams to form the outline of a reclining easy chair. They are a more? comfortable form of transit than just being dragged along by saucers.
  + Torcs - Saucers that have shapeshifted to have a hole in the center.  Torcs are generally worn by priests of the [Demon Goddess Verra](DemonGoddessVerra), which tends to cut down on heresy because the torcs can always shift "back" to saucers.
  + Homonculi Jeans - small [unalive](UnLife) homonculi.
  + Tanks - [unalive](UnLife) tanks built by Jean populate the [Hamsterverse](HamsterVerse) as a sea, and a contingent was moved to the [Courts of Chaos](CourtsOfChaos) to defend it.  It is unclear how many tanks survived [Julian's](JulianOfOberon) invasion, repelled by [Warlord Marial](RealmsLords).
- + Mattress Jeans - the original brain-eating model, based on a primal form of a [Helgramite](HouseHelgram) shifter pricked by a super-[morganti](MorgantiWeapon).  Deprecated because of how antisocial brain-eating is, although it was effective on the sea of demons infesting the [Courts of Chaos](CourtsOfChaos).  Also non-optimal because it ages and actually needs to eat.
+ + Mattress Jeans - the original brain-eating model, based on a primal form of a [Helgramite](HouseHelgram) shifter pricked by a super-[morganti](MorgantiWeapon).  Deprecated because of how antisocial brain-eating is, although it was effective on the sea of [demons](ChaosDemon) infesting the [Courts of Chaos](CourtsOfChaos).  Also non-optimal because it ages and actually needs to eat.
  + Demon Jeans - some homonculi are still piloting their demon bodies, created during [Toram's](ToramOfMages) invasion of the [Courts of Chaos](CourtsOfChaos).
  + Penta-Jeans - Sets of 5 Jean all coordinated.  Usually made up of Demon Jeans.
+
+Notable allies:
+ + The fish - a Trumpish fish that can swim through Jean, and provide transit from one Jean to another. Limited to those able to shapeshift into a fish-compatible scale and shape.
  + Jean-Whale - the Giant Whale that sometimes serves as transport for those who can't fit in a fish.
+ + Whagons - when a whale loves a dragon very much...
 
 Locations:
  + One Primal Jean is Steward of [Amber](KolvirPromontory), and [Uber-Mjolnir](PatternBlade) is his gavel.
