@@ -23,11 +23,11 @@ On this promontory are:
 
  + <a name="rebma">Rebma Castle and City</a>
 : + Originally a perfect reflection of Amber's castle and city when the [Rebma Pattern](RebmaPattern) first came into existence, it has grown and changed over the years.
-: + Under the sea, there was a sharp line as to where the limits of Rebma was, the pressure wall of the ocean, was quite strong, and breathing, while not a problem in Rebma for oxygen breather, was much more of a challenge.
+: + Under the sea, there was a sharp line as to where the limits of Rebma was. The pressure wall of the ocean was quite strong and breathing - while not a problem in Rebma for oxygen breathers - was much more of a challenge.
 : + At various times more or less loyal to whomever was [King of Amber](KingOfAmber).
 : + The destruction of Rebma was quite a tragedy.  There are still some vendettas and unhappy people who have great losses from that event.
 
-The paths into Shadow Kolvir include the sea lanes and the [Forest of Arden](ForestOfArden), as well as the [Vale of Garnath](ValeOfGarnath).  Both of which are, indeed, on this promotory.
+The paths into Shadow Kolvir include the sea lanes and the [Forest of Arden](ForestOfArden), as well as the [Vale of Garnath](ValeOfGarnath).  Both of which are, indeed, on this promontory.
 
 Most of the [Golden Circle Kingdoms](GoldenCircleKingdoms) fell to the shores of Kolvir Promontory after the [Shadow Purge](ShadowPurge), and were helped by [Neville](NevilleOfEric), when he was [Amber's king](KingOfAmber).
 
