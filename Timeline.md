@@ -2,7 +2,7 @@
 Divisions of the game taken from [the detailed log index](http://web.mit.edu/~dskern/www/amber/#index)
 
 1. The [Before Times](BeforeTime), from before the creation of the local multiverse (as we know it) to Chaos's most recent war with Amber.
-2. PatternFall
+2. [Pattern Fall](PatternFall), the events of the first series of Amber books.
 3. The early days of the game, documented by Malachi's Journals. Rebuilding from Patternfall. White statues appear across reality. Known as "Malachi and the color-coded scary little girls".
 4. Oberon's infamous Locked Room Party, ending after Julian invades Arden
 5. Cross-reality hopping, when people discovered cracks in reality that led to other multiverses, often other Amberverses
