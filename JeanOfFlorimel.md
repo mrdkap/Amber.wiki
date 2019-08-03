@@ -1,6 +1,6 @@
 Son of [Flora](FlorimelOfOberon) and [Rainbow](RainbowOfDancers). Half-brother to [Silver Lyra](SilverLyra), [Jackie](JackieOfFlorimel), [Connor](ConnorOfFlorimel), and [Amaranth Sinclair](AmaranthOfFlorimel).
 
-Multi-homed eternal five-year-old master of [Un-Life](UnLife).  The Prophet of [Verra](DemonGoddessVerra) and the [Unicorn](UnicornOfAmber).  Steward of [Amber](KolvirPromontory). Head of [House Swayvill](HouseSwayvill).  Apprentice to [Dworkin](DworkinOfAmber) (in the Jester's Guild of Amber.)  Former [Realms Lord](RealmsLords).
+Multi-homed eternally five-year-old master of [Un-Life](UnLife).  The Prophet of [Verra](DemonGoddessVerra) and the [Unicorn](UnicornOfAmber).  Steward of [Amber](KolvirPromontory). Head of [House Swayvill](HouseSwayvill).  Apprentice to [Dworkin](DworkinOfAmber) (in the Jester's Guild of Amber.)  Former [Realms Lord](RealmsLords).
 
 Jean was born approximately ten (fifteen?) years ago by the Amber clock, but walked the [Primal Pattern](PrimalPattern) when he was five.  His thought processes have evolved since then, but he cannot be said to have "grown up". A shadow of his old coloring book can be found [here](http://home.comcast.net/~sgorton/amber/).
 
