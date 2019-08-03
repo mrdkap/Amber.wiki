@@ -7,8 +7,8 @@ Divisions of the game taken from [the detailed log index](http://web.mit.edu/~ds
 4. [Oberon's](OberonOfDworkin) infamous Locked Room Party, ending after [Julian](JulianOfOberon) invades [Arden](KolvirPromontory)
 5. Cross-reality hopping, when people discovered cracks in reality that led to other multiverses, often other Amberverses
 6. [Cobalteans arrive in Chaos, Cathryne's Pattern Party, confronting Toram as the Big Bad](ToramTheBigBad)
-7. Jenoir's elevation to head of the [Mage's Guild](MagesGuild) of Chaos
-8. A party, and Amber's Formal Court run by Queen Clarissa.  Malachi is acknowledged as Regent of Amber.
+7. [Jenoir's elevation](https://github.com/mrdkap/Amber/wiki/ToramTheBigBad#jenoirs-elevation-vs-toram) to head of the [Mage's Guild](MagesGuild) of Chaos
+8. [A party, and Amber's Formal Court](https://github.com/mrdkap/Amber/wiki/ToramTheBigBad#party-and-amber-formal-court) run by [Queen Clarissa](ClarissaOfDarkover) and [Queen Paulette](https://github.com/mrdkap/Amber/wiki/CobalteanRoyalFamily#damiana).  Malachi is acknowledged as Regent for the King of Amber.
 9. War in Chaos ends.
 10. [Shiryu](RealmsMasterShiryu) threatens to reboot reality if [Gwen](GwenOfDworkin) is not dealt with, and a large force of allies invades [Pride's Folly](PridesFolly) on what most think is a suicide mission.  Gwen is defeated, for the second time.
 11. Dealing with Evil Benedict and Gwen's first reincarnation
