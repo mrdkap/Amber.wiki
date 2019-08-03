@@ -1,7 +1,7 @@
 ## A Timeline of events:
 Divisions of the game taken from [the detailed log index](http://web.mit.edu/~dskern/www/amber/#index)
 
-1. The [Before Times](BeforeTime), from before the creation of the local multiverse (as we know it) to Chaos's most recent war with Amber.
+1. The [Before Times](BeforeTime), from before the creation of the local multiverse (as we know it) to [Chaos](CourtsOfChaos) declaring their most recent war with [Amber](KolvirPromontory).
 2. [Pattern Fall](PatternFall), the events of the first series of Amber books.
 3. The early days of the game, documented by [Malachi's](MalachaiOfCorwin] Journals. Rebuilding from PatternFall. White statues appear across reality. [Toram](ToramOfMages) tries to take over Chaos with uncountable Logrus wielders. This time is also known as "Malachi and the color-coded scary little girls".
 4. [Oberon's](OberonOfDworkin) infamous Locked Room Party, ending after [Julian](JulianOfOberon) invades [Arden](KolvirPromontory)
