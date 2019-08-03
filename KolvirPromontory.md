@@ -29,6 +29,8 @@ On this promontory are:
 
 The paths into Shadow Kolvir include the sea lanes and the [Forest of Arden](ForestOfArden), as well as the [Vale of Garnath](ValeOfGarnath).  Both of which are, indeed, on this promotory.
 
-Most of the [Golden Circle Kingdoms](GoldenCircleKingdoms) have fallen to the shores of Kolvir Promontory after the [Shaodw Purge](ShadowPurge), and were being helped by [Neville](NevilleOfEric), when he was [Amber's king](KingOfAmber).
+Most of the [Golden Circle Kingdoms](GoldenCircleKingdoms) fell to the shores of Kolvir Promontory after the [Shadow Purge](ShadowPurge), and were helped by [Neville](NevilleOfEric), when he was [Amber's king](KingOfAmber).
 
-The [Golden Circle Kingdoms](GoldenCircleKingdoms) were essentially depopulated by [Gwen's](GwenOfDworkin) madness-inducing white dust, and were repopulated by [Neville](NevilleOfEric) during [Evil Benedict's](EvilBenedict) reign. [Neville](NevilleOfEric) is massaging the kingdoms to be part of the Amber "shadow", since he realizes it's all the same promontory.
+The [Golden Circle Kingdoms](GoldenCircleKingdoms) were essentially depopulated by [Gwen's](GwenOfDworkin) madness-inducing white dust, and were repopulated by [Neville](NevilleOfEric) during [Evil Benedict's](EvilBenedict) reign. [Neville](NevilleOfEric) tried to massage the kingdoms to be part of the Amber "shadow", since it's all the same promontory.
+
+When the Pattern was redrawn, it is on Kolvir but the former City and surrounding area were pushed some distance away.
