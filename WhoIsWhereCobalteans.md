@@ -9,5 +9,5 @@ Most of the Cobaltians were in the same place - which was not Cobalt.  It was th
  + <SPAN class="cobalt">[Erica](CobalteanRoyalFamily#erica)</SPAN>: recovering in the Castle, the only Cobaltian left on the promontory.
  + <SPAN class="cobalt">[Llewellyn](CobalteanRoyalFamily#llewellyn)</SPAN>: ruling Sapphire as its King
  + <SPAN class="cobalt">[Sashelas](CobalteanRoyalFamily#sashelas)</SPAN>: in Sapphire, heir to the throne
- + <SPAN class="cobalt">[Natasha]CobalteanRoyalFamily#natasha)</SPAN>: Helping in the MagesGuild while [Caelin](CaelinOfLaetatio) waits for her for once.
+ + <SPAN class="cobalt">[Natasha](CobalteanRoyalFamily#natasha)</SPAN>: Helping in the MagesGuild while [Caelin](CaelinOfLaetatio) waits for her for once.
  + <SPAN class="cobalt">[Bast](CobalteanRoyalFamily#bast)</SPAN>: in Forest Arden, with [Bucephalus](MalachaiOfCorwin)
