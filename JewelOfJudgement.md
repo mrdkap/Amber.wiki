@@ -5,7 +5,7 @@ The Jewel is apparently the respository for [Amberite](WhoIsWhereAmberites) soul
 Although there is only one Jewel, there are several [Amberites](WhoIsWhereAmberites) who have it.
 
  1. [Neville, aka King Eric II](NevilleOfEric) had the Jewel as given to him by [Jean](JeanOfFlorimel), formerly on the mantel at [House Swayvill](HouseSwayvill).  It is presumed that that instance is no more, after the Pattern Redraw Incident.
- 1. [Hamster Dworkin](HamsterDworkin) has a Hamster-scale Jewel, which has briefly been in [Norton's](NortonOfBeastmasters) eye, completely saning him for the nonce.  It is said that that is forbidden from happening again.
+ 1. [Hamster Dworkin](WhoIsWhereHamsterites#dworkin) has a Hamster-scale Jewel, which has briefly been in [Norton's](NortonOfBeastmasters) eye, completely saning him for the nonce.  It is said that that is forbidden from happening again.
  1. Bucephalus, [Malachai's](MalachiOfCorwin) horse, has a Jewel, on his chest harness.
  1. Both [Janus](JanusOfIngold) and [Corwin](CorwinOfOberon) have been known to walk around with (the same set of) half a dozen Jewels.  (Where is this set now?  No one seems to know.)
 

@@ -4,4 +4,4 @@ After this, [Jean](JeanOfFlorimel) inhabited the house, as well as the bodies of
 
 House Swayvill is insistent that it be ranked lower than [House Pharaban](HousePharaban).
 
-House Swayvill is patrolled by [Jean Saucers](JeanOfFlorimel), usually supplemented by [Hamster Finndo](HamsterFinndo), [Hamster Osric](HamsterOsric), or [Hamster Deirdre](HamsterDeirdre).
+House Swayvill is patrolled by [Jean Saucers](JeanOfFlorimel), usually supplemented by [Hamster Finndo](WhoIsWhereHamsterites#finndo), [Hamster Osric](WhoIsWhereHamsterites#osric), or [Hamster Deirdre](WhoIsWhereHamsterites#deirdre).

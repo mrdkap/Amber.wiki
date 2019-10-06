@@ -54,5 +54,5 @@ Spent some time dealing as head of the [Chaosian](CourtsOfChaos) [Warrior's](War
     > Benedict: "I killed the previous head of the guild during the war."
 
 
-Killed and vivisected by an [alternate Benedict](EvilBenedict) from the [Evil-Verse](EvilAmber), then sealed in blucite, removed and rebuilt, then lost and found once again, and now doing the Family Thing. The [evil alternate Benedict](EvilBenedict) has apparently converted to righeousness, and was helping [Hamster Dworkin](HamsterDworkin) convert [Julian](JulianOfOberon).
+Killed and vivisected by an [alternate Benedict](EvilBenedict) from the [Evil-Verse](EvilAmber), then sealed in blucite, removed and rebuilt, then lost and found once again, and now doing the Family Thing. The [evil alternate Benedict](EvilBenedict) has apparently converted to righeousness, and was helping [Hamster Dworkin](WhoIsWhereHamsterites#dworkin) convert [Julian](JulianOfOberon).
 

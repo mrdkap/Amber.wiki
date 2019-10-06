@@ -22,10 +22,11 @@ Prominent Jeans:
 Notable allies:
  + The fish - a Trumpish fish that can swim through Jean, and provide transit from one Jean to another. Limited to those able to shapeshift into a fish-compatible scale and shape.
  + Jean-Whale - the Giant Whale that sometimes serves as transport for those who can't fit in a fish.
- + Whagons - when a whale loves a dragon very much...
+ + [Whagons](DragonWhales) - when a whale loves a dragon very much...
+ * [Hamsterites](WhoIsWhereHamsterites) - since being in on their inception, they both feel very loyal to each-other, and often help out each-other.  And they fit in a fish.
 
 Locations:
- + One Primal Jean is Steward of [Amber](KolvirPromontory), and [Uber-Mjolnir](PatternBlade) is his gavel.
+ + One Primal Jean used to be Steward of [Amber](KolvirPromontory), and [Uber-Mjolnir](PatternBlade) was his gavel.  Disappeared when [Evil Benedict](Evil Benedict) invaded.  Might be lost somewhere in Tir.
  + Mecha-Jean is protecting the [Paths of the Dead](DragaeraPromontory) for Jean's aunt, [Demon Goddess Verra](DemonGoddessVerra).
  + Two Penta-Jeans of Demons escort and attempt to bodyguard [Faythe](FaytheOfCeleste) and [Felice](FeliceOfCeleste). 
  + Swayvill is in his [House](HouseSwayvill).

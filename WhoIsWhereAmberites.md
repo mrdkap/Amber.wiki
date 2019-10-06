@@ -23,7 +23,7 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
 + ![First Generation](1stgen.svg "First Generation")[Dworkin](DworkinOfAmber): the [Badgerverse](BadgerVerse) with [Wonder Dworkin](WonderDworkin), [Alice](AliceOfDworkin), [Jean's s Whale](JeanOfFlorimel), and the [whagons](DragonWhales).
  + ![Second Generation](2ndgen.svg "Second Generation")[Oberon](OberonOfDworkin): [Dead in the Jewel](JewelOfJudgement) killed with malice aforethought.
  + ![Third Generation](3rdgen.svg "Third Generation")[Benedict](BenedictOfOberon): [Courts](CourtsOfChaos) working for [Cyndia](CyndiaOfBenedict)
- + ![Third Generation](3rdgen.svg "Third Generation")[Misunderstood (Nee Evil) Benedict](EvilBenedict): meditating somewhere with [Hamster Dworkin](HamsterDworkin) and those learning Dworkinetics.
+ + ![Third Generation](3rdgen.svg "Third Generation")[Misunderstood (Nee Evil) Benedict](EvilBenedict): meditating somewhere with [Hamster Dworkin](WhoIsWhereHamsterites#Dworkin) and those learning Dworkinetics.
  + ![Third Generation](3rdgen.svg "Third Generation")[Osric](OsricOfOberon): Presumed dead for the good of Amber, possibly in traying incident
  + ![Third Generation](3rdgen.svg "Third Generation")[Finndo](FinndoOfOberon): Presumed dead for the good of Amber, possibly in traying incident
  + ![Third Generation](3rdgen.svg "Third Generation")EricOfOberon: JewelOfJudgement, killed by NortonOfBeastmasters most recently
