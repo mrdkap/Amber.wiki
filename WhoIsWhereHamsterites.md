@@ -2,9 +2,9 @@
 
 The Hamsters of which all other hamsters are merely shadows.  Or some junk.
 
-Created originally in a locked room, to be simply a visual aid, to explain the, at the time, current Family Amber difficulties, the way they were created somehow enabled them to be quite real, and of the bloodlines, and with the characteristics of the [Amberites](WhoIsWhereAmberites).  All of them have walked at least their [pattern](PrimalPattern), situated in the [HamsterVerse](HamsterVerse) and some have even more impressinve credentials to their credit.  Yes, they are actually hamsters, not hamster sized people.  Fur and all.
+Created originally in a locked room, to be simply a visual aid, to explain the, at the time, current [Family Amber](WhoIsWhereAmberites) difficulties, the way they were created somehow enabled them to be quite real, and of the bloodlines, and with the characteristics of the [Amberites](WhoIsWhereAmberites).  All of them have walked at least their [pattern](PrimalPattern), situated in the [HamsterVerse](HamsterVerse) and some have even more impressinve credentials to their credit.  Yes, they are actually hamsters, not hamster sized people.  Fur and all.
 
-The [Hamsterverse](Hamster Verse) is their new home. An invite there is a signal honor, or a statement that you need to spend some time studying Dworkinetics.  Sometimes both.
+The [HamsterVerse](HamsterVerse) is their new home. An invite there is a signal honor, or a statement that you need to spend some time studying Dworkinetics.  Sometimes both.
 
 Dworkinetics is a whole new way of looking at an individuals place in the universe.  It seems to be mostly successful in those that are taught this way, to get along better with, in comparison to trying to oppose the entire universal order, and change it to their image.
 
@@ -17,7 +17,7 @@ All of the Hamsterites rank as Child Of [Dworkin](DworkinOfAmber) level ([Oberon
  + <a name="benedict">Benedict</a>: The [Hamsterverse](HamsterVerse), with a hamster-scale [[PatternBlade]].
  + <a name="eric">Eric</a>: Hanging out with, and helping the Serenity crew, in the [Count's](CountCagliostro) area of [Darkover](DarkoverPromontory).
  + <a name="corwin">Corwin</a>: Working with Finndo and Osric to defend [House Swayvill](HouseSwayvill) in [Chaos](CourtsOfChaos).  Has a hamster-scale [Greyswandir](PatternBlade).
- + <a name="caine">Caine</a>: The [Hamster Verse](HamsterVerse), trying to learn how to navigate the Nebula Logrus.
+ + <a name="caine">Caine</a>: The [HamsterVerse](HamsterVerse), trying to learn how to navigate the Nebula Logrus.
  + <a name="deirdre">Deirdre</a>: in [Darkover](DarkoverPromontory), laying Dworkinetics groundwork for a wooden samurai.
  + <a name="fiona">Fiona</a>: The [Hamster Verse](HamsterVerse), studying the local esoterica, and the history of the 17 powers.
  + <a name="bleys">Bleys</a>: Hanging out with, and helping the Serenity crew, in the [Count's](CountCagliostro) area of [Darkover](DarkoverPromontory).

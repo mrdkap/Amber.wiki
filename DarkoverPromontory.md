@@ -6,6 +6,11 @@ During the course of the game run Darkover was razed by a suicide force from [Ch
 
 Darkover is now run by [Faythe](FaytheOfCeleste), and the [Saviour of Chaos](IlkandacianOfCara) has imported a few cities to repopulate it.  Just prior to the [Shadow Purge](ShadowPurge), [Ilk](IlkandacianOfCara) brought over the entire crust and atmosphere (intact) from the planet where the [Count of Cagliostro](CountCagliostro) lived.  The crust was spread out over a (hopefully) unpopulated area of Darkover, and a twelve-mile ramp was constructed to desert level.
 
+Map:
+[![Avalon On Darkover](AvalonOnDarkover.jpg "Avalon On Darkover")](AvalonOnDarkover.jpg)
+
+[More information](https://github.com/mrdkap/Amber/blob/master/info/shadows/echoes_of_avalon.md)
+
 The [Sea of Thought](SeaOfThought), mostly but not entirely composed of members of the [Philosophers](PhilosophersGuild) [Guild](ChaosGuilds), has also been migrated to Darkover.  It sits near the base of the ramp connecting the crust to the desert.
 
 [Serpent's Apprentice](IlkandacianOfCara) brought a city controlled by [Samantha](SamanthaOfHubert) to Darkover, and she has continued to manage it there. The city was higher technology than the rest of Darkover, and after its migration was known as "Terra Port" (at least by [Faythe](FaytheOfCeleste)).
