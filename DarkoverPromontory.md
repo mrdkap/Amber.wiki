@@ -7,7 +7,7 @@ During the course of the game run Darkover was razed by a suicide force from [Ch
 Darkover is now run by [Faythe](FaytheOfCeleste), and the [Saviour of Chaos](IlkandacianOfCara) has imported a few cities to repopulate it.  Just prior to the [Shadow Purge](ShadowPurge), [Ilk](IlkandacianOfCara) brought over the entire crust and atmosphere (intact) from the planet where the [Count of Cagliostro](CountCagliostro) lived.  The crust was spread out over a (hopefully) unpopulated area of Darkover, and a twelve-mile ramp was constructed to desert level.
 
 Map:
-[![Avalon On Darkover](AvalonOnDarkover.jpg "Avalon On Darkover")](AvalonOnDarkover.jpg)
+[![Avalon On Darkover Map](AvalonOnDarkoverMap.jpg "Avalon On Darkover Map")](AvalonOnDarkoverMap.jpg)
 
 [More information](https://github.com/mrdkap/Amber/blob/master/info/shadows/echoes_of_avalon.md)
 
