@@ -1,6 +1,6 @@
 ![Bust of Count Cagliostro](https://upload.wikimedia.org/wikipedia/commons/5/5b/Portrait_of_Giuseppe_Balsamo_%28called_Count_Alessandro_Cagliostro%29_LACMA_62.18_%281_of_2%29.jpg)
 
-Count Alessandro di Cagliostro is the ruler of [one of the smallest countries in his world, the County of Cagliostro].(https://github.com/mrdkap/Amber/blob/master/info/shadows/echoes_of_avalon.md).  Cagliostro the country is a mountain valley in the Alps with a single city.  The crust of that entire world has been flensed and relocated to [Darkover](DarkoverPromontory), with all the disruption that entailed.
+Count Alessandro di Cagliostro is the ruler of [one of the smallest countries in his world, the County of Cagliostro](https://github.com/mrdkap/Amber/blob/master/info/shadows/echoes_of_avalon.md).  Cagliostro the country is a mountain valley in the Alps with a single city.  The crust of that entire world has been flensed and relocated to [Darkover](DarkoverPromontory), with all the disruption that entailed.
 
 Publicly, Count Cagliostro is the latest in a string of rulers of Cagliostro dating back more than a century.
 Privately, there are crazy rumors about the Count being some sort of immortal sorcerer who founded the Freemasons.  Perish the thought!
