@@ -26,7 +26,7 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Third Generation](3rdgen.svg "Third Generation")[Misunderstood (Nee Evil) Benedict](EvilBenedict): meditating somewhere with [Hamster Dworkin](WhoIsWhereHamsterites#Dworkin) and those learning Dworkinetics.
  + ![Third Generation](3rdgen.svg "Third Generation")[Osric](OsricOfOberon): Presumed dead for the good of Amber, possibly in traying incident
  + ![Third Generation](3rdgen.svg "Third Generation")[Finndo](FinndoOfOberon): Presumed dead for the good of Amber, possibly in traying incident
- + ![Third Generation](3rdgen.svg "Third Generation")EricOfOberon: JewelOfJudgement, killed by NortonOfBeastmasters most recently
+ + ![Third Generation](3rdgen.svg "Third Generation")[Eric](EricOfOberon): [Jewel Of Judgement](JewelOfJudgement), repeatedly killed by [Norton](NortonOfBeastmasters) most recently
  + ![Fourth Generation](4thgen.svg "Fourth Generation")RivkaOfBenedict: (aka Bridget) SeaOfChance by her own volition, to avoid [Oberon](OberonOfCorwin)'s punishment for breaking his laws.
  + ![Third Generation](3rdgen.svg "Third Generation")CorwinOfOberon (Clown Prince): YggPromontory still stomping about and being all pissy
  + ![Third Generation](3rdgen.svg "Third Generation")CorwinOfOberon (Sandy): Ruling [Pearl](CorwinPromontory), and keeping separate
