@@ -6,4 +6,4 @@ Eric, oldest son of [Oberon](OberonOfDworkin) and [Faiella](FaiellaPrincessOfBeg
 
 Eric's only known issue is [Eric Junior, also known as Neville](NevilleOfEric) of [House Helgram](HouseHelgram), later [King Eric II of Amber](KingOfAmber).
 
-It is rumored that once [Flora](FlorimelOfOberon) was grown up, he fell in love with her, and didn't want to be entangled with anyone else, on the off-chance she might decide to go with him.  This made him somewhat open to manipulation by [Julian](JulianOfOberon).
+It is rumored that once [Flora](FlorimelOfOberon) was grown up (or possibly before), he fell in love with her, and didn't want to be entangled with anyone else, on the off-chance she might decide to go with him.  This made him somewhat open to manipulation by [Julian](JulianOfOberon).
