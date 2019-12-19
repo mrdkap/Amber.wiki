@@ -45,7 +45,7 @@ Great-Grandfather of:
  + [Alan](CobalteanRoyalFamily#alan) - by [Catherine](CobalteanRoyalFamily#catherine)
  + [Theresa](CobalteanRoyalFamily#theresa) - by [Hadrian](CobalteanRoyalFamily#hadrian)
  + [Cera](CobalteanRoyalFamily#cera) - by [Hadrian](CobalteanRoyalFamily#hadrian)
- + [Kieron](KieronOfCaelin) - by [Natasha](CobalteanRoyalFamily#natasha) and [Caelin](CaelinOfLaetatio) (While a double cross in Oberon's line, both aren't of Benedict's line0
+ + [Kieron](KieronOfCaelin) - by [Natasha](CobalteanRoyalFamily#natasha) and [Caelin](CaelinOfLaetatio) (While a double cross in Oberon's line, both aren't of Benedict's line)
  + [Paulette](CobalteanRoyalFamily#paulette) - by [Beauregard](CobalteanRoyalFamily#beauregard) and [Samantha](CobalteanRoyalFamily#samantha) (Yes, both grandfather and great-grandfather.)
 
 Great-Great-Grandfather of:
