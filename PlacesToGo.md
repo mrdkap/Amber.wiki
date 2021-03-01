@@ -1,5 +1,5 @@
 Local Promontories:
-* [[Amber|PrimalAmber]]
+* [[Amber|KolvirPromontory]]
 * [[Argent|CorwinPromontory]]
 * [[Cobalt|CobaltPromontory]] 
 * [[The Courts of Chaos|CourtsOfChaos]]
@@ -17,7 +17,8 @@ Notable Shadow Locations:
 Non-Local Promontories:
 * [[the BadgerVerse|BadgerVerse]]
 * Earthsea, home of Caelin's mother Circe
-* [[the EvilVerse|EvilVerse]], a more powerful alternate Amberverse
+* the Egg Place
+* [[Evil Amber|EvilAmber]], a more powerful alternate Amberverse
 * the Hamsterverse
 * Hillbilly Amber
 * [[Pride's Folly|PridesFolly]]
