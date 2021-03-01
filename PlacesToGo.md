@@ -11,7 +11,7 @@ Local Promontories:
 Notable Shadow Locations:
 * [[Black Zone of Chaos|BlackZone]]
 * the Fringe is a cross-shadow transit mechanism that is self-rebooting.  Its central control room may be a promontory?
-* The Golden Circle of Amber
+* [[The Golden Circle|GoldenCircleKingdoms]] of Amber
 * Greater Arden (formerly known as Amber)
 
 Non-Local Promontories:
