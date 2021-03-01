@@ -1,7 +1,7 @@
 Local Promontories:
 * [[Amber|KolvirPromontory]]
 * [[Argent|CorwinPromontory]]
-* [[Cobalt|CobaltPromontory]] 
+* [[Cobalt and the Fractal Realm|CobaltPromontory]] 
 * [[The Courts of Chaos|CourtsOfChaos]]
 * [[Darkover|DarkoverPromontory]]
 * [[Dragaera|DragaeraPromontory]] may no longer be local post Pattern-redraw
