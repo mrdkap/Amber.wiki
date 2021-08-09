@@ -1,9 +1,21 @@
 The area lumped together as "Amber" rests on the Kolvir Promontory (which in turn is supported by a 'kraken', not a Serpent.)
 
+## Amber-that-is
+
+[King](KingOfAmber) Deirdre reigns over Amber, and Auricle is the new Dworkin.  A primal [Jean](JeanOfFlorimel) with UberMjolnir is the Steward of Amber.
+
+The former Amber City and Amber Castle - and their surroundings - have been pushed out into Shadow and are now known as [Greater Arden](GreaterArden) and protected by [Zack](ZachariasOfJulian).
+
+The new [Primal Pattern](PrimalPattern) is still protected by the replacement Wixer designed by [Jean](JeanOfFlorimel) and [Ilk](IlkandacianOfCara), then made real by [Logrus Master Suhuy](LogrusMasterSuhuy) and [Dworkin](DworkinOfAmber).  Parts of the new Wixer were designed by other people, including [Snarsht](SnarshtOfBeastmasters).  One of Wixer's armaments is [Dworkin-Brau](DworkinBrau).
+
+## Amber-that-was
+
+Before the original Primal Pattern was erased, 
+
 On this promontory are:
 + <a name="primalkolvir">Primal Kolvir</a>
   + The location of the [Primal Pattern](PrimalPattern), a slow and primal location where few powers work.  The true underpinning of this side of reality, and not well known at all.
-  + The [Primal Pattern](PrimalPattern) is protected by the replacement Wixer.  This Wixer was designed by [Jean](JeanOfFlorimel) and [Ilk](IlkandacianOfCara), then made real by [Logrus Master Suhuy](LogrusMasterSuhuy) and [Dworkin](DworkinOfAmber).  Parts of the new Wixer were designed by other people, including [Snarsht](SnarshtOfBeastmasters).  One of Wixer's armaments is [Dworkin-Brau](DworkinBrau).
+  + The [Primal Pattern](PrimalPattern) was protected by the replacement Wixer, after the original Wixer was slain by Brand during Patternfall.
 + <a name="shadowkolvir">Shadow Kolvir</a>
 : "One shadow over", what most people mean when they say "Amber".
   + <a name="castleamber">Castle Amber</a>
@@ -22,10 +34,10 @@ On this promontory are:
     + At various times more or less loyal to whomever was [King of Amber](KingOfAmber).
     + The destruction of Rebma was quite a tragedy.  There are still some vendettas and unhappy people who have great losses from that event.
 
-The paths into Shadow Kolvir include the sea lanes and the [Forest of Arden](ForestOfArden), as well as the [Vale of Garnath](ValeOfGarnath).  Both of which are, indeed, on this promontory.
+The paths into Shadow Kolvir included the sea lanes and the [Forest of Arden](ForestOfArden), as well as the [Vale of Garnath](ValeOfGarnath).  Both of which were, indeed, on this promontory.
 
 Most of the [Golden Circle Kingdoms](GoldenCircleKingdoms) fell to the shores of Kolvir Promontory after the [Shadow Purge](ShadowPurge), and were helped by [Neville](NevilleOfEric), when he was [Amber's king](KingOfAmber).
 
 The [Golden Circle Kingdoms](GoldenCircleKingdoms) were essentially depopulated by [Gwen's](GwenOfDworkin) madness-inducing white dust, and were repopulated by [Neville](NevilleOfEric) during [Evil Benedict's](EvilBenedict) reign. [Neville](NevilleOfEric) tried to massage the kingdoms to be part of the Amber "shadow", since it's all the same promontory.
 
-When the Pattern was redrawn, it is on Kolvir but the former City and surrounding area were pushed some distance away.
+When the Pattern was redrawn, the new Pattern and its reflection(s?) is on Kolvir but the former City and surrounding area were pushed some distance away.
