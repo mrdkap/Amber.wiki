@@ -2,7 +2,7 @@ A new, unblemished [Primal Pattern](PrimalPattern), drawn to replace the one tha
 
 Part of the reason why it was redrawn was to reestablish [Shadow](ShadowPlaces) after the [Shadow Purge](ShadowPurge) happened.
 
-This pattern is said to still belong to the "Bloodline of [Dworkin](DworkinOfAmber)" and, on [Ferro](FerroOfDworkin)'s assurance, before [Deidre](DeidreOfOberon) could become [King of Amber](KingOfAmber) she proved her worth by walking it. in a small, private, family-only ceremony.
+This pattern is said to still belong to the "Bloodline of [Dworkin](DworkinOfAmber)" and, on [Ferro](FerroOfDworkin)'s assurance, before [Deidre](DeidreOfOberon) could become [King of Amber](KingOfAmber) she proved her worth by walking it in a small, private, family-only ceremony.
 
 This pattern is much more complex than the one [Dworkin](DworkinOfAmber) drew, mostly because it had three authors, none of which think similarly.  Reflections of it are much harder to come by, at the moment, although, that might change over time, as it begins to influence reality more and more over time.
 
