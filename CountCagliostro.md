@@ -19,6 +19,6 @@ There is no record of Cagliostro's parentage, and his daughter believes her Ambe
 
 [Princess Chandra](PrincessChandraOfAssassins) has marked Cagliostro as "useful" with Serpent Power, and strictly forbidden anyone from researching his true origins.
 
-Cagliostro is a powerful mage and conjurer, and has learned quite a few tricks in recent travels around the universes. He had created a race of Ifrit when preparing to take over and escape from a (HellPromontory).  The Ifrit were not necessary for that, but did participate in the attack on [Pride's Folly](PridesFolly) and a few dozen have since trained as mages under Cagliostro's tutelage.
+Cagliostro is a powerful mage and conjurer, and has learned quite a few tricks in recent travels around the universes. He had created a race of Ifrit when preparing to take over and escape from a [HellPromontory].  Said takeover was not necessary, but the Ifrit did participate in the attack on [Pride's Folly](PridesFolly) and a few dozen have since trained as mages under Cagliostro's tutelage.
 
 Cagliostro's entourage usually includes his two Sword Sisters from Darkover, his daughter [Mistress Janice of the Archives](JaniceOfCagliostro), one or more Ifrit, and frequently Cemen.  Cagliostro is attempting to help in Cemen's rehabilitation and learning of new tricks. In his absence, Cagliostro's seneschal and butler Jodo runs the County of Cagliostro and the Freemasons.  They are no longer hiring people to pretend to be Count Cagliostro after a fiasco involving one imposter and a cat burglar.
