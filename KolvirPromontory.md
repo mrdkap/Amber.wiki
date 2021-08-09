@@ -6,7 +6,7 @@ The area lumped together as "Amber" rests on the Kolvir Promontory (which in tur
 
 The former Amber City and Amber Castle - and their surroundings - have been pushed out into Shadow and are now known as [Greater Arden](GreaterArden) and protected by [Zack](ZachariasOfJulian).
 
-The new [Primal Pattern](PrimalPattern) is still protected by the replacement Wixer designed by [Jean](JeanOfFlorimel) and [Ilk](IlkandacianOfCara), then made real by [Logrus Master Suhuy](LogrusMasterSuhuy) and [Dworkin](DworkinOfAmber).  Parts of the new Wixer were designed by other people, including [Snarsht](SnarshtOfBeastmasters).  One of Wixer's armaments is [Dworkin-Brau](DworkinBrau).
+Auricle's new [Primal Pattern](NevilleAuriclePattern) is still protected by the replacement Wixer designed by [Jean](JeanOfFlorimel) and [Ilk](IlkandacianOfCara), then made real by [Logrus Master Suhuy](LogrusMasterSuhuy) and [Dworkin](DworkinOfAmber).  Parts of the new Wixer were designed by other people, including [Snarsht](SnarshtOfBeastmasters).  One of Wixer's armaments is [Dworkin-Brau](DworkinBrau).
 
 ## Amber-that-was
 
