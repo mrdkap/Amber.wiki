@@ -10,7 +10,7 @@ Corwin's acknowledged offspring include:
 * His acknowledged son (by unknown circumstance) [Malachai](MalachaiOfCorwin)
 
 Through complicated means (aka [Norton](NortonOfBeastmasters)) there are now two Corwins running around:
-# Original Corwin, now beastmastered into clown makeup and large clown feet with the Pattern stripped out of him
-# a spiritual duplicate of Corwin that was incarnated into sand ("Sandy Corwin") and regenerated into fleshy form because Amberite.
+* Original Corwin, now beastmastered into clown makeup and large clown feet with the Pattern stripped out of him
+* a spiritual duplicate of Corwin that was incarnated into sand ("Sandy Corwin") and regenerated into fleshy form because Amberite.
 
 We decided that we prefer the duplicate Corwin and consider him the "real" one and ignore the original, who has not been seen since the ShadowPurge.
