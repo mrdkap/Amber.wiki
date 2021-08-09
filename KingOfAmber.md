@@ -6,7 +6,7 @@ A record of those who have ruled [Amber](KolvirPromontory):
  + [Eric](EricOfOberon), who assumed the Regency then the Crown during the [Pattern Fall War](PatternFall).
  + [Corwin](CorwinOfOberon), who took over as a new Regent after [Eric](EricOfOberon) died nobly for the good of [Amber](KolvirPromontory#shadowkolvir).
  + [Oberon](OberonOfDworkin), again, after the [Pattern Fall War](PatternFall).
- + [Malachi](MalachiOfCorwin) took over as Regent after [Oberon](OberonOfDworkin) mysteriously disappeared, again.
+ + [Malachai](MalachaiOfCorwin) took over as Regent after [Oberon](OberonOfDworkin) mysteriously disappeared, again.
  + [Celeste](CelesteOfBleys) was asked by [Malachi](MalachaiOfCorwin) to keep an eye on things while he was gone (and he never returned), and was considered the Regent to the Regent.
  + Two of [Oberon's](OberonOfDworkin) ex-queens jointly and briefly held formal court in Amber: [Clarissa](ClarissaOfDarkover) and [Damia, aka Queen Paulette](CobalteanRoyalFamily#damiana).
  + [Evil Benedict](EvilBenedict) disrupted that court and was the de facto ruler of [Amber](KolvirPromontory#castleamber) for some years, having killed anyone and anything near the castle. The [Courts](CourtsOfChaos) considered [Faythe](FaytheOfBrand) (the heir to the regent for the regent) as the King of Amber in Exile.
