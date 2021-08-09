@@ -10,7 +10,7 @@ Local Promontories:
 
 Notable Shadow Locations:
 * [[Black Zone of Chaos|BlackZone]]
-* the Fringe is a cross-shadow transit mechanism that is self-rebooting.  Its central control room may be a promontory?
+* the [Fringe](TheFringe) is a [cross-shadow transit mechanism](FringeGate) originally created by the Tehrmelern.  It is self-rebooting.  Its central control room may be a promontory?
 * [[The Golden Circle|GoldenCircleKingdoms]] of Amber
 * [Greater Arden](GreaterArden) (formerly known as Amber)
 
