@@ -2,7 +2,7 @@ The area lumped together as "Amber" rests on the Kolvir Promontory (which in tur
 
 ## Amber-that-is
 
-[King](KingOfAmber) Deirdre reigns over Amber, and Auricle is the new Dworkin.  A primal [Jean](JeanOfFlorimel) with UberMjolnir is the Steward of Amber.
+[King](KingOfAmber) [Deirdre](DeirdreOfOberon) reigns over Amber, and Auricle is the new Dworkin.  A primal [Jean](JeanOfFlorimel) with UberMjolnir is the Steward of Amber.
 
 The former Amber City and Amber Castle - and their surroundings - have been pushed out into Shadow and are now known as [Greater Arden](GreaterArden) and protected by [Zack](ZachariasOfJulian).
 
