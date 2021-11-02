@@ -6,7 +6,7 @@ This lead to several actions, including the kidnapping at torture of [Malachai](
 
 Claimed by [Norton](NortonOfBeastmasters) by "Right of Conquest", after he took the remains of the house by force. Thus making the house a target of the enemies of [Snarsht](SnarshtOfBeastmasters).  These enemies so descrated it that it is now abandoned, all but in title.
 
-All of these activities had the house reduced from a [Major Housei](ChaosHouses) to a completely empty Minor House thus, proving the prophesy.
+All of these activities had the house reduced from a [Major House](ChaosHouses) to a completely empty Minor House thus, proving the prophesy.
 
 ## Notable Members:
  + [Borel](BorelOfHendrake) - [King of Chaos](KingOfChaos), guild second of the [Warriors](WarriorsGuild) [Guild](ChaosGuilds), Head of [House](ChaosHouses), and author of it's lowest point in it's history.
