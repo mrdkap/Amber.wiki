@@ -1,4 +1,4 @@
-There are seventeen major houses in Chaos, and some number of minor houses.  When necessary, the houses elect the king of Chaos. The king does not need to be a house member or even a Chaosian.
+There are seventeen major houses in Chaos, and some number of minor houses.  When necessary, the houses elect the [king of Chaos](KingOfChaos). The king does not need to be a house member or even a Chaosian.
 
 At Shiryu's request, each house has a House Head and a House Second, and each have rings to mark their position.  All other house titles are up to the house.
 
@@ -9,7 +9,7 @@ In the Council of Houses, votes are tallied as follows:
 1.  The lowest ranked house gets one vote, the next highest house gets two votes, up to the first house which gets seventeen votes
 1.  Because of house alliances (or sucking up) it's common for a house to assigns its vote to a later one ("We vote with House X")
 
-Relative house standings is probably determined by the Etiquette Guild.
+Relative house standings is probably determined by the [Etiquette Guild](ChaosGuilds).
 
 The [last recorded](http://web.mit.edu/~dskern/www/amber/log020709.html#sect1) list and order of Chaosian major houses was:
 
