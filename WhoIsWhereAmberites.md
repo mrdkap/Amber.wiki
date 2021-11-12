@@ -10,13 +10,13 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + A red square is dead in the [Jewel of Judgement](JewelOfJudgement).
  + A green square is dead in [Norton's](NortonOfBeastmasters) [Head](NortonsHead).
  + A blue square means see also [Cobalt](CobalteanRoyalFamily).
- + ![First Generation](1stgen.svg "First Generation")First Generation (Dworkin)
- + ![Second Generation](2ndgen.svg "Second Generation")Second Generation (Children of Dworkin)
- + ![Third Generation](3rdgen.svg "Third Generation")Third Generation (Grandchildren of Dworkin)
- + ![Fourth Generation](4thgen.svg "Fourth Generation")Fourth Generation (Great-grandchildren of Dworkin)
- + ![Fifth Generation](5thgen.svg "Fifth Generation")Fifth Generation (Great-great-grandchildren of Dworkin)
- + ![Sixth Generation](6thgen.svg "Sixth Generation")Sixth Generation (Great-great-great-grandchildren of Dworkin)
- + ![Seventh Generation](7thgen.svg "Seventh Generation")Seventh Generation (Great-great-great-great-grandchildren of Dworkin)
+ + ![First Generation](1stgen.svg "First Generation")First Generation ([Dworkin](DworkinOfAmber))
+ + ![Second Generation](2ndgen.svg "Second Generation")Second Generation (Children of [Dworkin](DworkinOfAmber))
+ + ![Third Generation](3rdgen.svg "Third Generation")Third Generation (Grandchildren of [Dworkin](DworkinOfAmber))
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")Fourth Generation (Great-grandchildren of [Dworkin](DworkinOfAmber))
+ + ![Fifth Generation](5thgen.svg "Fifth Generation")Fifth Generation (Great-great-grandchildren of [Dworkin](DworkinOfAmber))
+ + ![Sixth Generation](6thgen.svg "Sixth Generation")Sixth Generation (Great-great-great-grandchildren of [Dworkin](DworkinOfAmber))
+ + ![Seventh Generation](7thgen.svg "Seventh Generation")Seventh Generation (Great-great-great-great-grandchildren of [Dworkin](DworkinOfAmber))
 
 ## Who is Where Amberites
 
@@ -27,25 +27,25 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Third Generation](3rdgen.svg "Third Generation")[Osric](OsricOfOberon): Presumed dead for the good of Amber, possibly in traying incident
  + ![Third Generation](3rdgen.svg "Third Generation")[Finndo](FinndoOfOberon): Presumed dead for the good of Amber, possibly in traying incident
  + ![Third Generation](3rdgen.svg "Third Generation")[Eric](EricOfOberon): [Jewel Of Judgement](JewelOfJudgement), repeatedly killed by [Norton](NortonOfBeastmasters) most recently
- + ![Fourth Generation](4thgen.svg "Fourth Generation")RivkaOfBenedict: (aka Bridget) SeaOfChance by her own volition, to avoid [Oberon](OberonOfCorwin)'s punishment for breaking his laws.
- + ![Third Generation](3rdgen.svg "Third Generation")CorwinOfOberon (Clown Prince): YggPromontory still stomping about and being all pissy
- + ![Third Generation](3rdgen.svg "Third Generation")CorwinOfOberon (Sandy): Ruling [Pearl](CorwinPromontory), and keeping separate
- + ![Fourth Generation](4thgen.svg "Fourth Generation")IngoldOfBenedict: Missing in TheVoid, and the target of a fishing experiment
- + ![Third Generation](3rdgen.svg "Third Generation")DeirdreOfOberon: Hunting the rumored resurrection (#6) of [Gwen](GwenOfDworkin) [Pearl](CorwinPromontory), and [King](KingOfAmber) of [Amber](ShadowKolvir) with [Auricle](AuricleOfTir) as Regent.
- + ![Second Generation](2ndgen.svg "Second Generation")HillbillyDeirdre: The Goth member of HillbillyAmber made it through to local reality. Whereabouts unknown for some time.
- + ![Third Generation](3rdgen.svg "Third Generation")CaineOfOberon: Scaled and Dead for Dragon slaying and destroying an alternate Chaos belonging to the WingedWyrm
- + ![Fourth Generation](4thgen.svg "Fourth Generation")KrinOfCaine: JewelOfJudgement, died saving CaineOfOberon (and RavenOfCaine)
- + ![Fourth Generation](4thgen.svg "Fourth Generation")RavenOfCaine: HouseCara at the party
- + ![Fourth Generation](4thgen.svg "Fourth Generation")JohannOfBenedict: Missing in the ShadowPurge, and so is his donkey.
- + ![Third Generation](3rdgen.svg "Third Generation")FionaOfOberon: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory) as a [Grey Sphere](GreySphere).
- + ![Third Generation](3rdgen.svg "Third Generation")BleysOfOberon: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory) as a [Grey Sphere](GreySphere).
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")RivkaOfBenedict: (aka Bridget/Paprika) [Sea of Chance](SeaOfChance) by her own volition, to avoid [Oberon](OberonOfCorwin)'s punishment for breaking his laws.
+ + ![Third Generation](3rdgen.svg "Third Generation")[Corwin](CorwinOfOberon) (Clown Prince): YggPromontory still stomping about and being all pissy
+ + ![Third Generation](3rdgen.svg "Third Generation")[Corwin](CorwinOfOberon) (Sandy): Ruling [Pearl](CorwinPromontory), and keeping separate
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")[Ingold](IngoldOfBenedict): Missing in (The Void)[TheVoid], and the target of a fishing experiment
+ + ![Third Generation](3rdgen.svg "Third Generation")[Deirdre](DeirdreOfOberon): Hunting the rumored resurrection (#6) of [Gwen](GwenOfDworkin) in [Pearl](CorwinPromontory), and is currently [King](KingOfAmber) of [Amber](ShadowKolvir) with [Auricle](AuricleOfTir) as Regent.
+ + ![Second Generation](2ndgen.svg "Second Generation")HillbillyDeirdre: The Goth member of [Hillbilly Amber](HillbillyAmber) made it through to local reality. Whereabouts unknown for some time.
+ + ![Third Generation](3rdgen.svg "Third Generation")[Caine](CaineOfOberon): Scaled and Dead for Dragon slaying and destroying an alternate Chaos belonging to the WingedWyrm.
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")[K'rin](KrinOfCaine): [Jewel Of Judgement](JewelOfJudgement), died saving [Caine](CaineOfOberon) (and [Raven](RavenOfCaine)).
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")[Raven](RavenOfCaine): [House Cara](HouseCara) at the party.
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")JohannOfBenedict: Missing in the [Shadow Purge](ShadowPurge), and so is his donkey.
+ + ![Third Generation](3rdgen.svg "Third Generation")[Fiona](FionaOfOberon): Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory) as a [Grey Sphere](GreySphere).
+ + ![Third Generation](3rdgen.svg "Third Generation")[Bleys](BleysOfOberon): Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory) as a [Grey Sphere](GreySphere).
  + ![Fifth Generation](5thgen.svg "Fifth Generation")JanusOfIngold: [Darkover](DarkoverPromontory) doing world-settling logistics
  + ![Third Generation](3rdgen.svg "Third Generation")LlewellaOfOberon: Blinded, muted, spayed, cut off from all power sources possible, and awaiting her fate after trying to take over the [Courts](CourtsOfChaos).
- + ![Third Generation](3rdgen.svg "Third Generation")BrandOfOberon: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory) , after dying by falling into the [Abyss](TheAbyss), being resurrected by [Celeste](CelesteOfBleys) as possibly the first rescue from the [Jewel](JewelOfJudgement].
- + ![Third Generation](3rdgen.svg "Third Generation")FlorimelOfOberon: CourtsOfChaos last seen helping restructure Chaos
- + ![Third Generation](3rdgen.svg "Third Generation")JulianOfOberon: JewelOfJudgement, although he's been killed a few times now.
- + ![Third Generation](3rdgen.svg "Third Generation")GerardOfOberon: Missing in ShadowPurge
- + ![Fourth Generation](4thgen.svg "Fourth Generation")ZachariasOfJulian: [Amber](KolvirPromontory#shadowkolvir) helping re-stablize the GoldenCircleKingdoms
+ + ![Third Generation](3rdgen.svg "Third Generation")BrandOfOberon: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory) , after dying by falling into the [Abyss](TheAbyss), being resurrected by [Celeste](CelesteOfBleys) as possibly the first rescue from the [Jewel](JewelOfJudgement).
+ + ![Third Generation](3rdgen.svg "Third Generation")FlorimelOfOberon: The [Courts of Chaos](CourtsOfChaos) last seen helping restructure [The Courts](CorutsOfChaos).
+ + ![Third Generation](3rdgen.svg "Third Generation")[Julian](JulianOfOberon): [Jewel of Judgement](JewelOfJudgement), although he's been killed a few times now.
+ + ![Third Generation](3rdgen.svg "Third Generation")[Gerard](GerardOfOberon): Missing in the [Shadow Purge](ShadowPurge).
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")[Zacharias](ZachariasOfJulian): (Zach) [Amber](KolvirPromontory#shadowkolvir) helping re-stablize the [Golden Circle](GoldenCircleKingdoms).
  + ![Third Generation](3rdgen.svg "Third Generation")RandomOfOberon (both): CobaltPromontory talking to/with himself, and anyone else he can weird out
  + ![Fourth Generation](4thgen.svg "Fourth Generation")CelesteOfBleys: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory).
  + ![Third Generation](3rdgen.svg "Third Generation")MirelleOfOberon: Presumed dead after walking the pattern badly.
@@ -54,7 +54,7 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Fourth Generation](4thgen.svg "Fourth Generation")LaetatioOfRandom: HouseMoonlight
  + ![Fourth Generation](4thgen.svg "Fourth Generation")RhiannonOfFiona: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory).
  + ![Fourth Generation](4thgen.svg "Fourth Generation")ConnorOfFiona: Was in the garden of [Castle Amber](ShadowKolvir) as a massively time-slowed statue, but went missing sometime during [Evil Benedict's](EvilBenedict) reign as [King](KingOfAmber).
- + ![Fourth Generation](4thgen.svg "Fourth Generation")MalachaiOfCorwin: [Pearl](CorwinPromontory)
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")[Malachai](MalachaiOfCorwin): [Pearl](CorwinPromontory)
  + ![Fifth Generation](5thgen.svg "Fifth Generation")CaelinOfLaetatio: CobaltPromontory dealing with the wearing of the reality there
  + ![Fifth Generation](5thgen.svg "Fifth Generation")CaelinOfLaetatio (backup copy): [Grey Sphere](GreySphere) on the desk of [Princess Chandra](PrincessChandraOfAssassins) in the AssassinsGuild
  + ![Fifth Generation](5thgen.svg "Fifth Generation")(ex-) CaelinOfLaetatio: SeaOfChance and expiated due to a fungo-bat
