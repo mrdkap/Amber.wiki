@@ -2,7 +2,8 @@
 
 Want to know about Auricle?  Ask her Gargoyle.
 
-She looks something like <A HREF="http://codollaeytharis.deviantart.com/art/Auricle-of-Amber-60546867">This</A>
+She looks something like <A HREF="http://codollaeytharis.deviantart.com/art/Auricle-of-Amber-60546867"><img</A>
+![Auricle](http://codollaeytharis.deviantart.com/art/Auricle-of-Amber-60546867 "Auricle")
 
 "Auricle & [Zack](ZachariasOfJulian): Private Investigators. 'No Amber Too Big, No Amber Too Small' (Vivisections at no extra cost)"
 
