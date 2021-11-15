@@ -1,6 +1,6 @@
-"I am what the Pattern dreams of" -- Auricle
+"I am what the Pattern dreams of ..." -- Auricle
 
-Want to know about Auricle?  Ask her Gargoyle.
+Want to know about Auricle?  Ask her [Gargoyle](GargoyleOfAuricle).
 
 She looks something like <A HREF="http://codollaeytharis.deviantart.com/art/Auricle-of-Amber-60546867">this</A>
 
