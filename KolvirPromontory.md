@@ -9,6 +9,8 @@ The former Amber City and Amber Castle - and their surroundings - have been push
 The space that houses the first pattern reflecton looks like:
 ![New Pattern Home](NewPatternHome.jpg "New Pattern Home")
 
+And it is guarded by someithing similar to The Mazing/Queen's Hendge from Girl Genius (Starting at: [The Queen's Henge](https://www.girlgeniusonline.com/comic.php?date=20181203).
+
 Auricle's new [Primal Pattern](NevilleAuriclePattern) is still protected by the replacement Wixer designed by [Jean](JeanOfFlorimel) and [Ilk](IlkandacianOfCara), then made real by [Logrus Master Suhuy](LogrusMasterSuhuy) and [Dworkin](DworkinOfAmber).  Parts of the new Wixer were designed by other people, including [Snarsht](SnarshtOfBeastmasters).  One of Wixer's armaments is [Dworkin-Brau](DworkinBrau).
 
 ## Amber-that-was
