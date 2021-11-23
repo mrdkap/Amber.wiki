@@ -13,7 +13,7 @@ A promontory is a solid bit in the SeaOfChance.
 * [The Garden](TheGarden) - Probably want to leave metal behind.
 * The promontory of [Mikail's Last Stand](MikailsLastStand)
 
-## <A NAME="Nonlocal_Promontories>Non-Local Promontories</A>
+## <A NAME="Nonlocal_Promontories">Non-Local Promontories</A>
 * The [BadgerVerse](BadgerVerse)
 * [Earthsea](EarthSea), home of [Caelin](CaelinOfLaetatio)'s mother Circe
 * The [Egg Place](EggPromontory)
