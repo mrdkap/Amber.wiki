@@ -1,7 +1,7 @@
 ## Run Starts
  + [Zach](ZachariasOfJulian) helps defend the forces of [Amber](WhoIsWhereAmberites) at the [Bare Spot](BareSpot) in [Chaos](CourtsOfChaos), and is cheered on by [House Cara](HouseCara), who is sitting out [Pattern Fall](PatternFall).
 ## Divergence
-Summary of the [divergence](http://haven.org/dkap-amber/divergent_point.html) events:
+Summary of the [divergence](http://plan-b.org/~dkap/Amber/divergent_point.html) events:
  + [Caine](CaineOfOberon) kills [Brand](BrandOfOberon) , but a mortally wounded [Deirdre](DeirdreOfOberon) saves the [Jewel of Judgement](JewelOfJudgement) from the [Abyss](TheAbyss) heroically.
  + [Oberon](OberonOfDworkin) survives repairing the [Primal Pattern](PrimalPattern), and arrives at the [Courts](CourtsOfChaos) with fresh troops.  He makes/renews an arrangement with the [Courts](CourtsOfChaos).
  + [Corwin](CorwinOfOberon) leaves to [his own reality](CorwinPromontory) to mourn [Deirdre](DeirdreOfOberon).
