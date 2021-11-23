@@ -2,7 +2,7 @@ Picture a grand, open field, with a large ash tree in the distance, its branches
 
 Then you realize that the dots are giant corvids, thrusting Yggdrasil deep into the distance, and realizing the gentle rolling land is actually mountanous foothills.  And that's one dragon-sized squirrel.  And Yggdrasil seems to have put all of it's branches out of casual reach.
 
-In the foreground there is a large pavillion, with the smell of good food, and occasionally the sound of (not so good) music emerging from it.
+In the foreground there is a large pavillion, with the smell of good food, and occasionally the sound of music emerging from it, when the [Clown Prince](CorwinOfOberon) can be moved to perform.
 
 Inside the pavilion there is a central section with a grand feast (that never seems to wilt, rot, or putrify) layed out and pleanty of tables and benches, for a number of differntly-heighted individuals.  There is also some sleeping partitions off to either side.
 
