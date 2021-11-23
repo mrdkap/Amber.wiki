@@ -24,9 +24,9 @@ Summary of the [divergence](http://haven.org/dkap-amber/divergent_point.html) ev
  + [Dworkin](DworkinOfAmber) and [Suhuy](LogrusMasterSuhuy) create [Ferro](FerroOfDworkin) out of marzipan (with a bit of help from [DarkStar](DarkStar)), and send him over to scold [Oberon](OberonOfDworkin).
  + For a time, the Manato blockade [Amber's](ShadowKolvir) harbor. [Malachai](MalachaiOfCorwin) leads a caravan to bring supplies into [Amber](ShadowKolvir), and makes a fair amount of money doing so.
 ## Julian Invades Arden
- + [Julian](JulianOfOberon), upset at losing responsibility and just generally obnoxious, invades [Arden](ForestOfArden), but is persuaded to leave by [Zach](ZachariasOfJulian) ([log](http://www2.primushost.com/~dskern/amber/log960611.html#julian)).
+ + [Julian](JulianOfOberon), upset at losing responsibility and just generally obnoxious, invades [Arden](ForestOfArden), but is persuaded to leave by [Zach](ZachariasOfJulian) ([log](http://www2.primushost.com/~dskern/www/amber/log960611.html#julian)).
  + [Cathryn](CathrynOfRandom) and others assist [Clarissa](ClarissaOfDarkover) in collecting [Draegearan](DragaeraPromontory) personages of power, who are apparently turned into [Grey Spheres](GreySphere).
- + [Julian](JulianOfOberon) fights a duel with [Cathryn](CathrynOfRandom) at the Mazelands, in which [Cathryn](CathrynOfRandom) is victorious ([log](http://www2.primushost.com/~dskern/amber/log960625.html#duel)).
+ + [Julian](JulianOfOberon) fights a duel with [Cathryn](CathrynOfRandom) at the Mazelands, in which [Cathryn](CathrynOfRandom) is victorious ([log](http://www2.primushost.com/~dskern/www/amber/log960625.html#duel)).
  + [Caine](CaineOfOberon) arrives in [Amber](ShadowKolvir) with his fleet, and his arrival (and his troops) trigger a riot in [Amber City](ShadowKolvir)
  + [Rivka](RivkaOfBenedict) teleports into the [Sea of Chance](SeaOfChance) to avoid [Oberon](OberonOfDworkin)'s wrath for violating his edict (having slept with a few of her relatives, including [her father, Benedict](BenedictOfOberon)).
     + During [Rivka](RivkaOfBenedict)'s conversation with [Benedict](BenedictOfOberon), he mentions a child from an illicit relationship between [Eric](EricOfOberon) and [Flora](FlorimelOfOberon).

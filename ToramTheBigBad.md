@@ -36,7 +36,7 @@
    + Both [Cassandra](CassandraOfCorwin) and ["Corwin"](NortonOfBeastmasters) have Greyswandir the [Pattern Blade](PatternBlade).
    + [Ilk](IlkandacianOfCara) imports a serving staff for the party, who are later killed by [Benedict](BenedictOfOberon). (Green cards are very important in [Amber](KolvirPromontory#shadowkolvir), apparently.)
  + [Cathryne](CathryneOfRandom) receives many gifts at her party
- + [Norton](NortonOfBeastmasters) restores the original [Corwin](CorwinOfOberon), but later shifts into [Eric](EricOfOberon) with less entertaining results. (<a href="http://www.haven.org/~dskern/amber/log970701.txt">log</a>)
+ + [Norton](NortonOfBeastmasters) restores the original [Corwin](CorwinOfOberon), but later shifts into [Eric](EricOfOberon) with less entertaining results. (<a href="http://www.haven.org/~dskern/www/amber/log970701.txt">log</a>)
  + [Cathryne](CatheryneOfRandom) talks with [Ferethyn](RealmsMageFerethyn) and [Shiryu](RealmsMasterShiryu), who restore (and ward) the physical structure of her house in change for her help with the plague of identical violent demons in the [Courts](CourtsOfChaos).
  + [Snarsht](SnarshtOfBeastmasters), [Ilk](IlkandacianOfCara), [Zack](ZachariasOfJulian), and [Norton](NortonOfBeastmasters) encounter [Gwen](GwenOfDworkin)'s white dust.  They confirm that the dust is conscious, insane (megalomaniacal), and appears when you say [Gwen's](GwenOfDworkin) name.
 

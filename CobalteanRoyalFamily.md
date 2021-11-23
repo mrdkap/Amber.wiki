@@ -7,7 +7,7 @@
 1. There are new Cobalteans, and some of the people on this list are dead or missing.
 1. Missing and dead Cobalteans are in italics; those of the Blood of Amber are in color.
 
-The [Cobalt Family Bush](http://www2.primushost.com/~dskern/amber/CobaltXtreeXcolor.GIF) is more graphic, but outdated:
+The [Cobalt Family Bush](http://www2.primushost.com/~dskern/www/amber/CobaltXtreeXcolor.GIF) is more graphic, but outdated:
 
 [![Cobalt Family Bush](http://web.mit.edu/~dskern/www/amber/CobaltXtreeXcolor.GIF "Cobalt Family Bush")](http://web.mit.edu/~dskern/www/amber/CobaltXtreeXcolor.GIF)
 

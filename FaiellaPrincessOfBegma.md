@@ -7,8 +7,8 @@ Perhaps, as a slight consideration, though, [Eric](EricOfOberon) was never ackno
 Mother of:
  + [Eric](EricOfOberon): (Theoretically Illegitimate)
  + [Corwin](CorwinOfOberon): Gave up his claim to the throne in favor of [Pearl](CorwinPromontory), and is now doubled in both "Sandy" and "Clown Prince" versions of self.
- + [Deirdre](DeirdreOfOberon): With whom she died in childbirth.
+ + [Deirdre](DeirdreOfOberon): With whom she died in childbirth, who is now [King of Amber](KingOfAmber)
 
-[Begma](GoldenCircleKingdoms) is no more, obliterated by [Realms Master Shiryu](RealmsMasterShiryu) when he was investigating the rise of [Gwen](GwenOfDworkin) and wiped it to its foundation. [log](//web.mit.edu/~dskern/amber/log990706.html)
+[Begma](GoldenCircleKingdoms) is no more, obliterated by [Realms Master Shiryu](RealmsMasterShiryu) when he was investigating the rise of [Gwen](GwenOfDworkin) and wiped it to its foundation. [log](//web.mit.edu/~dskern/www/amber/log990706.html)
 
 There is speculation that [Gwen](GwenOfDworkin) targeted [Begma](GoldenCircleKingdoms) specifically because of what Faiella meant to [Oberon](OberonOfDworkin).

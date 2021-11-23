@@ -1,4 +1,4 @@
-A bad, bad place. (<a href="http://www.haven.org/~dskern/amber/log970812.txt">text log 1 - scroll to "Watching Eric Burn"</a>) [Alternate Location](http://web.mit.edu/~dskern/www/amber/log970812.txt) (<a href="http://www.haven.org/~dskern/amber/log970909.txt">text log 2 - scroll to "Ferro versus Oberon"</a>) [Alternate Location](http://web.mit.edu/~dskern/www/amber/log970909.txt)
+A bad, bad place. (<a href="http://www.haven.org/~dskern/www/amber/log970812.txt">text log 1 - scroll to "Watching Eric Burn"</a>) [Alternate Location](http://web.mit.edu/~dskern/www/amber/log970812.txt) (<a href="http://www.haven.org/~dskern/www/amber/log970909.txt">text log 2 - scroll to "Ferro versus Oberon"</a>) [Alternate Location](http://web.mit.edu/~dskern/www/amber/log970909.txt)
 
 In the Evil Amber: 
  + [Oberon](EvilOberon) assumed the power of [Dworkin](EvilDworkin).
