@@ -34,5 +34,5 @@ Oberon has two known half-siblings:
  + [Clarissa](ClarissaOfDarkover) - Finally found the progenitor of Oberon, and convinced [Dworkin](DworkinOfAmber) to mate and make a child with her.
     + [Gwen](GwenOfDworkin) - Multiple Ressurection points threat to all of the Amberverse.
  + [Suhuy](LogrusMasterSuhuy) and [Darkstar](DarkStar) - Yes, with his brother and the bug.
-    + [Ferro Marz](FerroOfDworkin) - Brought into this world (via Marzipan) to skold and clean up after Oberon.
+    + [Ferro Marz](FerroOfDworkin) - Brought into this world (via Marzipan) to scold and clean up after Oberon.
 

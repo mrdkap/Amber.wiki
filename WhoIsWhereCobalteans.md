@@ -2,7 +2,7 @@
 
 Look at the [Cobaltean Royal Family](CobalteanRoyalFamily) page for more detail.
 
-Most of the Cobaltians were in the same place - which was not Cobalt.  It was the [Egg Place](EggPlace), but then they moved back to their promontory, when [Erica](CobalteanRoyalFamily#erica) trumped them that all is stable, and they have begun to rebiuld.
+Most of the Cobaltians were in the same place - which was not Cobalt.  It was the [Egg Place](EggPromontory), but then they moved back to their promontory, when [Erica](CobalteanRoyalFamily#erica) trumped them that all is stable, and they have begun to rebiuld.
 
  + <SPAN class="cobalt">[Beryl](CobalteanRoyalFamily#beryl)</span> - in the [Fractal Realm](CobaltPromontory), with her father Mortalius
  + <SPAN class="cobalt">[Coral](CobalteanRoyalFamily#coral)</span> - [Melk](TimeLordMelkizedek)'s Apprentice. The standing wave of time that will be.
