@@ -27,7 +27,7 @@ A promontory is a solid bit in the SeaOfChance.
 
 ## <A NAME="Primal">Primal Areas</A>
 * [The Sea of Chance](SeaOfChance) - If you have to ask, you probably don't want to go there.
-* [The Void](TheVoid) - 
+* [The Void](TheVoid) - The Void is a cross-shadow (possibly cross promentory) connecting power.  It is also not a comfortable place to be, since is seeks to eradicate all who enter.
 * the [Fringe](TheFringe) is a [cross-shadow transit mechanism](FringeGate) originally created by the Tehrmelern.  It is self-rebooting.  Its central control room may be a promontory, or may also just be made of the same that is neither shadow nor sea.
 
 ## <A NAME="ways">Major Ways or Places</A>
