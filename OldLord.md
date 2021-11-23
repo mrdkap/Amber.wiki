@@ -2,6 +2,6 @@ Technically, an Old Lord is any being who successfully pulls themselves ashore f
 
 Originally the Old Lords were those that were on the Chaos Promontory, when the last (or several of the last) [Sea of Chance](SeaOfChance) waves washed over, obliterating everything.  Those that got off, were safe, and got back once the wave receeded were considered Old Lords. Some have been known to do this several times over.  Since sometimes it is hard to tell time in the Sea, an Old Lord could, theoretically, just be getting around to coming ashore at any particular point in time.  Hence the tenchicality above.
 
-All of this is opposed to being a Daemon, which is defined as someone else doing the pulling, or rescuing from the [Sea of Chance](SeaOfChance) or the [Abyss](TheAbyss), or desendent from one such.  There is also then, the naming of said Daemon.
+All of this is opposed to being a Demon, which is defined as someone else doing the pulling, or rescuing from the [Sea of Chance](SeaOfChance) or the [Abyss](TheAbyss), or desendent from one such.  There is also then, the naming of said Demon.
 
 It is said that there is a "look" about Old Lords.  Although that might just be the inherent paranoia and trauma left behind after their "welcoming party" tried to annihilate them.
