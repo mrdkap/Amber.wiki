@@ -4,6 +4,6 @@ Probably the best place to start is the [Who is Where](WhoIsWhere), the [Powers,
 
 More historically minded folks might want to start with the [Before Times](BeforeTime), [overview timeline](Timeline) or the logs/journals from Malachai's Journals [1](//plan-b.org/~dkap/Amber/logs/malachai_journal_1.txt) [2a](//plan-b.org/~dkap/Amber/logs/malachai_journal_2a.txt) [2](//plan-b.org/~dkap/Amber/logs/malachai_journal_2.txt) [3](//plan-b.org/~dkap/Amber/logs/malachai_journal_3.txt), the most impressive [run log archive](//web.mit.edu/~dskern/www/amber/), or the later [run logs](//plan-b.org/~dkap/Amber/logs).
 
-More hysterically minded folks might wat to start wit the [game quotes](//web.mit.edu/~dskern/www/amber/quotes.html)
+More hysterically minded folks might want to start with the [game quotes](//web.mit.edu/~dskern/www/amber/quotes.html)
 
 ![Logo](serpent-unicorn.jpg "Logo")
