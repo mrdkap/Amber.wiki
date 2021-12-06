@@ -28,7 +28,7 @@ Almost all of the [Amberites](WhoIsWhereAmberites) trace their lineage through O
     + [Florimel](FlorimelOfOberon) - aka Flora.  Almost always under-estimated.  Usually by her own efforts.  Has strong ties to both courts.
  + [Paulette AKA Damiana](CobalteanRoyalFamily) - Damiana left [Cobalt](CobaltPromontory) to look for her cousin Paulette, and found Oberon.  Since "Paulette" was the only word they had in common, he thought it was her name.  Dead, but her ghost has shacked up with another ghostly relative, and they are bringing a baby ghost into existance.
     + [Random](RandomOfOberon) - Hanging out in [Cobalt](CobaltPromontory) with the love of his life and wife [Vialle](VialleOfRebma).
-    + [Mirelle](MirelleOfOberon) - Died, walking the pattern too soon, with no instruction.
+    + [Mirelle](MirelleOfOberon) - Died, walking the pattern too soon, with no instruction.  At least, that's the story.
 
 Oberon has two known half-siblings:
  + [Clarissa](ClarissaOfDarkover) - Finally found the progenitor of Oberon, and convinced [Dworkin](DworkinOfAmber) to mate and make a child with her.

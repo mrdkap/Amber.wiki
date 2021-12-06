@@ -24,3 +24,5 @@ Caught on the shore - (re)populated
   + Megapatagonia - Ruled over by Mnemosyne, and having the main export as arts and culture, a source of muses in both senses of the word.  Her daughter Melpomene was the Ambassador to Amber for quite some time.  These long-lived (functionally immortal?) folks refined the arts to such a high degree to deal with the boredom of such a long life.  Flora has been known to heavily recruit from this kingdom for her events.
 
 (Need to be placed, above:)
+  + Juri - Delegation sent, including Sasami
+  + Vain - Kal Roderick is king, smoky water chunks similar to blucite?
