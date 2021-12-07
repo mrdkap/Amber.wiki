@@ -6,7 +6,7 @@ digraph "Local Amberite Royal Family Tree" {
 	Johann;
 	Gerard;
 	Connor;
-	Valeria;
+	Velaria;
 	Whendy;
 	Frodrich;
 	Caeralethien;
@@ -110,7 +110,7 @@ digraph "Local Amberite Royal Family Tree" {
 	Fiona -> Connor;
 	Corwin -> Malachai;
 	Bleys -> Alister;
-	Gerard -> Valeria;
+	Gerard -> Velaria;
 	Random -> Talos;
 	Florimel -> Jackie;
 	Corwin -> Merlin;

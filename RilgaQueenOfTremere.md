@@ -16,7 +16,7 @@ Acknowledged Grandmother of:
  + [K'rin](KrinOfCaine)
  + [Raven](RavenOfCaine)
  + [Zach](ZachariasOfJulian)
- + [Valeria](ValeriaOfGerard)
+ + [Velaria](VelariaOfGerard)
   
 Unacknowledged Ancestor of:
  + [Duncan](DuncanOfGerard)

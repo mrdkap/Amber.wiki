@@ -59,7 +59,7 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Fifth Generation](5thgen.svg "Fifth Generation")CaelinOfLaetatio (backup copy): [Grey Sphere](GreySphere) on the desk of [Princess Chandra](PrincessChandraOfAssassins) in the AssassinsGuild.
  + ![Fifth Generation](5thgen.svg "Fifth Generation")(ex-) CaelinOfLaetatio: SeaOfChance and expiated due to a fungo-bat.
  + ![Fourth Generation](4thgen.svg "Fourth Generation")AlisterOfBleys: JewelOfJudgement.
- + ![Fourth Generation](4thgen.svg "Fourth Generation")ValeriaOfGerard: Whereabouts Unknown.
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")VelariaOfGerard: Whereabouts Unknown.
  + ![Fourth Generation](4thgen.svg "Fourth Generation")TalosOfRandomAdopted: [Darkover](DarkoverPromontory) at the AngryChildrenTea.
  + ![Fourth Generation](4thgen.svg "Fourth Generation")JackieOfFlorimel: [Darkover](DarkoverPromontory) at the AngryChildrenTea.
  + ![Sixth Generation](6thgen.svg "Sixth Generation")DaraOfOfOfBenedict: CourtsOfChaos in the care of the healers guild?

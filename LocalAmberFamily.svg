@@ -44,15 +44,15 @@
 <ellipse fill="none" stroke="#000000" cx="250.7399" cy="-1458" rx="35.194" ry="18"/>
 <text text-anchor="middle" x="250.7399" y="-1454.3" font-family="Times,serif" font-size="14.00" fill="#000000">Gerard</text>
 </g>
-<!-- Valeria -->
+<!-- Velaria -->
 <g id="node6" class="node">
-<title>Valeria</title>
+<title>Velaria</title>
 <ellipse fill="none" stroke="#000000" cx="382.9314" cy="-1498" rx="36.2938" ry="18"/>
-<text text-anchor="middle" x="382.9314" y="-1494.3" font-family="Times,serif" font-size="14.00" fill="#000000">Valeria</text>
+<text text-anchor="middle" x="382.9314" y="-1494.3" font-family="Times,serif" font-size="14.00" fill="#000000">Velaria</text>
 </g>
-<!-- Gerard&#45;&gt;Valeria -->
+<!-- Gerard&#45;&gt;Velaria -->
 <g id="edge62" class="edge">
-<title>Gerard&#45;&gt;Valeria</title>
+<title>Gerard&#45;&gt;Velaria</title>
 <path fill="none" stroke="#000000" d="M281.0673,-1467.1768C299.1953,-1472.6622 322.4601,-1479.7019 342.1787,-1485.6686"/>
 <polygon fill="#000000" stroke="#000000" points="341.2423,-1489.0419 351.8274,-1488.5882 343.2697,-1482.3419 341.2423,-1489.0419"/>
 </g>
