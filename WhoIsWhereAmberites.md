@@ -33,7 +33,7 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Fourth Generation](4thgen.svg "Fourth Generation")[Ingold](IngoldOfBenedict): Missing in the [Void](TheVoid), and the target of a fishing experiment.
  + ![Third Generation](3rdgen.svg "Third Generation")[Deirdre](DeirdreOfOberon): Hunting the rumored resurrection (#6) of [Gwen](GwenOfDworkin) in [Pearl](CorwinPromontory), and is currently [King](KingOfAmber) of [Amber](ShadowKolvir) with [Auricle](AuricleOfTir) as Regent.
  + ![Second Generation](2ndgen.svg "Second Generation")HillbillyDeirdre: The Goth member of [Hillbilly Amber](HillbillyAmber) made it through to local reality. Whereabouts unknown for some time.
- + ![Third Generation](3rdgen.svg "Third Generation")[Caine](CaineOfOberon): Scaled and Dead for Dragon slaying and destroying an alternate Chaos belonging to the WingedWyrm.
+ + ![Third Generation](3rdgen.svg "Third Generation")[Caine](CaineOfOberon): Scaled and Dead for Dragon slaying and destroying an alternate Chaos belonging to the [Winged Wyrm](WingedWyrm).
  + ![Fourth Generation](4thgen.svg "Fourth Generation")[K'rin](KrinOfCaine): [Jewel of Judgement](JewelOfJudgement), died saving [Caine](CaineOfOberon) (and [Raven](RavenOfCaine)).
  + ![Fourth Generation](4thgen.svg "Fourth Generation")[Raven](RavenOfCaine): [House Cara](HouseCara) at the party.
  + ![Fourth Generation](4thgen.svg "Fourth Generation")JohannOfBenedict: Missing in the [Shadow Purge](ShadowPurge), and so is his donkey.

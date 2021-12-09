@@ -13,7 +13,7 @@ Almost all of the [Amberites](WhoIsWhereAmberites) trace their lineage through O
     + [Corwin](CorwinOfOberon) - It's ... complicated.  And he has a number of decendents.
     + [Deirdre](DeirdreOfOberon) - Alive, well, was helping [Corwin](CorwinOfOberon) rule [Pearl](PearlPromontory), no longer hiding from Oberon. Now King in [Amber](KolvirPromontory) with [Auricle](AuricleOfTir) as Pattern Master and possibly Regent.
  + [Rilga](RilgaQueenOfTremere) - Affair that produced offspring
-    + [Caine](CaineOfOberon) - Born a bastard, but acknowledged, later, by Oberon, after walking the [Pattern](KolvirPattern).
+    + [Caine](CaineOfOberon) - Born a bastard, but acknowledged, later, by Oberon, after walking the [Pattern](KolvirPattern).  Very dead (not coming back/scaled dead).
  + [Clarissa](ClarissaOfDarkover) - Married after [Faiella's](FaiellaPrincessOfBegma) death.  Sometimes referred to as The Woman. Once and Future Queen. Now Deceased.  Well ... unmade by [Shiryu](RealmsMasterShiryu)
     + [Fiona](FionaOfOberon) - Used up by [Clarissa](ClarissaOfDarkover) as a [Grey Sphere](GreySphere)
     + [Bleys](BleysOfOberon) - Used up by [Clarissa](ClarissaOfDarkover) as a [Grey Sphere](GreySphere)

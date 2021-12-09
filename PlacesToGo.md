@@ -17,7 +17,7 @@ A promontory is a solid bit in the SeaOfChance.
 * The [BadgerVerse](BadgerVerse)
 * [Earthsea](EarthSea), home of [Caelin](CaelinOfLaetatio)'s mother Circe
 * The [Egg Place](EggPromontory)
-* The cave where the Dragon Council meets - actually if you are not a dragon, probably not wise to go there, and if you are, probably only with an invitation.
+* The cave where the [Dragon Council](DragonCouncil) meets - actually if you are not a dragon, probably not wise to go there, and if you are, probably only with an invitation.
 * [Vanir's Wrath](VanirsWrath) - the home (or at least birthplace) of Bibliomancy and the [Archivist](TheArchivist)
 * [Evil Amber](EvilAmber), a more powerful alternate Amberverse (presumed destroyed)
 * the [Hamster-verse](HamsterVerse) - Warning, Sane Dworkin lives here.
