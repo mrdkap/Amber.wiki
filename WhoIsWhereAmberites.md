@@ -59,6 +59,7 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Fourth Generation](4thgen.svg "Fourth Generation")RhiannonOfFiona: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory).
  + ![Fourth Generation](4thgen.svg "Fourth Generation")ConnorOfFiona: Was in the garden of [Castle Amber](ShadowKolvir) as a massively time-slowed statue, but went missing sometime during [Evil Benedict's](EvilBenedict) reign as [King](KingOfAmber).
  + ![Fourth Generation](4thgen.svg "Fourth Generation")TabithaOfFlorimel: [Darkover](DarkoverPromontory) at the AngryChildrenTea.
+ + ![Fifth Generation](5thgen.svg "Fifth Generation")ArchivistOfLaetatio: HouseMoonlight running the house as house second. 
  + ![Fourth Generation](4thgen.svg "Fourth Generation")[Malachai](MalachaiOfCorwin): [Pearl](CorwinPromontory).
  + ![Fifth Generation](5thgen.svg "Fifth Generation")CaelinOfLaetatio: CobaltPromontory dealing with the wearing of the reality there.
  + ![Fifth Generation](5thgen.svg "Fifth Generation")CaelinOfLaetatio (backup copy): [Grey Sphere](GreySphere) on the desk of [Princess Chandra](PrincessChandraOfAssassins) in the AssassinsGuild.
@@ -86,6 +87,7 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Fifth Generation](5thgen.svg "Fifth Generation")![Sixth Generation](6thgen.svg "Sixth Generation")CharynnaOfBrandt: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory).
  + ![Fifth Generation](5thgen.svg "Fifth Generation")![Sixth Generation](6thgen.svg "Sixth Generation")AlicynaOfBrendhyn: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory).
  + ![Fourth Generation](4thgen.svg "Fourth Generation")JeanOfFlorimel: Everywhere.
+ + ![Sixth Generation](6thgen.svg "Sixth Generation")PaulOfFerenc (skatepunk): [Darkover](DarkoverPromontory) doing world-settling logistics.
  + ![Sixth Generation](6thgen.svg "Sixth Generation")![Sixth Generation](6thgen.svg "Sixth Generation")KieronOfCaelin: SerpentsAntechamber being babysat.
  + ![Second Generation](2ndgen.svg "Second Generation")FerroOfDworkin: Died in the Pattern Redraw at the end of the [Shadow Purge](ShaodwPurge). Theoretically in the eye-socket of the [Serpent](SerpentOfChaos), to be reunited with family when the [Eye of the Serpent](JewelOfJudgement) is returned.
  + ![Sixth Generation](6thgen.svg "Sixth Generation")BartOfSamantha: Smear on the floor of the [Assassans](AssassinsGuild) [Guild](ChaosGuilds) thanks to the [Black Council](BlackCouncil).
@@ -94,20 +96,21 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Sixth Generation](6thgen.svg "Sixth Generation")HenryOfSamantha: [Darkover](DarkoverPromontory) helping his mother, and in day-care.
  + ![Fourth Generation](4thgen.svg "Fourth Generation")ShannonOfRandom: NortonsHead dead, but there anyway.
  + ![Fifth Generation](5thgen.svg "Fifth Generation")![Sixth Generation](6thgen.svg "Sixth Generation")BeldanOfBrandt: Soul entangled with [Kipo](CobalteanRoyalFamily#kipo) before birth, so with the children of [Cobalt](CobalteanRoyalFamily.md).
-<hr/>
-(I don't know the age-order of these ... help?)
 
- + ![Second Generation](2ndgen.svg "Second Generation")[Gwen](GwenOfDworkin): In the process of Resurrection Number 6 (Unless [King](KingOfAmber) [Deirdre](DeirdreOfOberon) has a say in the matter.
- + ![Fourth Generation](4thgen.svg "Fourth Generation")HubertOfCorwin: In the [Jewel of Judgement](JewelOfJudgement) awaiting re-construction by [Norton, Court Necromancer](NortonOfBeastmasters), disassembled at the [Assassans](AssassinsGuild) [Guild](ChaosGuilds) by the [Black Council](BlackCouncil).
- + ![Fourth Generation](4thgen.svg "Fourth Generation")RolandOfCorwin: [Darkover](DarkoverPromontory) doing world-settling logistics .
- + ![Fifth Generation](5thgen.svg "Fifth Generation")SamanthaOfHubert: [Darkover](DarkoverPromontory) running her city, Terra Port.
- + ![Fourth Generation](4thgen.svg "Fourth Generation")FrodrichOfLlewella: Missing in [Shadow Purge](ShadowPurge).
- + ![Fourth Generation](4thgen.svg "Fourth Generation")CaeralethienOfLlewella: Missing in [Shadow Purge](ShadowPurge).
- + ![Sixth Generation](6thgen.svg "Sixth Generation")CallaOfJanus: [Darkover](DarkoverPromontory) doing world-settling logistics.
- + ![Fifth Generation](5thgen.svg "Fifth Generation")ArchivistOfLaetatio: HouseMoonlight running the house as house second.
- + ![Fifth Generation](5thgen.svg "Fifth Generation")FerencNadasdyOfRaven (vampire): [Darkover](DarkoverPromontory) doing world-settling logistics.
- + ![Sixth Generation](6thgen.svg "Sixth Generation")PaulOfFerenc (skatepunk): [Darkover](DarkoverPromontory) doing world-settling logistics.
+## Currently unknowable age order:
+
  + AuricleOfTir: [Greater Arden](GreaterArden) (or just pulled away into something ... as usual).
  + CountCagliostro: [Darkover](DarkoverPromontory) doing world-settling logistics.
  + [Mistress Janice](JaniceOfCagliostro): [Darkover](DarkoverPromontory) doing world-settling logistics.
+
+## I don't know the age-order of these ... help?
+
+ + ![Second Generation](2ndgen.svg "Second Generation")[Gwen](GwenOfDworkin): In the process of Resurrection Number 6 (Unless [King](KingOfAmber) [Deirdre](DeirdreOfOberon) has a say in the matter. (Somewhere between Brand and Mikail)
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")HubertOfCorwin: In the [Jewel of Judgement](JewelOfJudgement) awaiting re-construction by [Norton, Court Necromancer](NortonOfBeastmasters), disassembled at the [Assassans](AssassinsGuild) [Guild](ChaosGuilds) by the [Black Council](BlackCouncil). (While Corwin didn't have his memory on Shadow Earth I believe)
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")RolandOfCorwin: [Darkover](DarkoverPromontory) doing world-settling logistics. (From another chord, so hard to tell)
+ + ![Fifth Generation](5thgen.svg "Fifth Generation")SamanthaOfHubert: [Darkover](DarkoverPromontory) running her city, Terra Port. (Not that far in the past, since she thinks herself not overly old for a human, well within her peers age.)
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")FrodrichOfLlewella: Missing in [Shadow Purge](ShadowPurge).
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")CaeralethienOfLlewella: Missing in [Shadow Purge](ShadowPurge).
+ + ![Sixth Generation](6thgen.svg "Sixth Generation")CallaOfJanus: [Darkover](DarkoverPromontory) doing world-settling logistics. (check with the player)
+ + ![Fifth Generation](5thgen.svg "Fifth Generation")FerencNadasdyOfRaven (vampire): [Darkover](DarkoverPromontory) doing world-settling logistics. (Have to figure out Norton's timeline, and when Raven might have been fighing with K'rin)
  + ![Fourth Generation](4thgen.svg "Fourth Generation")[Gerard](GerardOfOberon)'s as yet unnamed "evil" son: Missing in the [Shadow Purge](ShadowPurge).
