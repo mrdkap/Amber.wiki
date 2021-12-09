@@ -6,6 +6,8 @@ Caine faked his own death during [Pattern Fall](PatternFall), and attempted to k
 
 Postwar, [Corwin](CorwinOfOberon) eventually appointed Caine the guild second of the [Warriors](WarriorsGuild) [Guild](ChaosGuilds) when [Benedict](BenedictOfOberon) was missing. Caine was briefly [King of Chaos](KingOfChaos) until he angered [Shiryu](RealmsMasterShiryu) and was dethroned.  This triggered a chain of events that led to Caine destroying an alternate [Chaos](CourtsOfChaos), angering the [Winged Wyrm](WingedWyrm), and being killed and scaled with extreme prejudice.
 
+Owns (owned?) a [Logrus Blade](LogrusBlade) named "Shoals".
+
 There is rumor that there might have been another child or two either after [K'rin](KrinOfCaine) died, or (unlikely) that she missed in her fratricidal obsession.  But none that have been officially recognized as far as anyone knows, and now, that Caine is dead, unlikely to be so.
 
 Father of:

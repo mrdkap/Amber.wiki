@@ -27,16 +27,16 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Third Generation](3rdgen.svg "Third Generation")[Osric](OsricOfOberon): Presumed dead for the good of Amber, possibly in traying incident.
  + ![Third Generation](3rdgen.svg "Third Generation")[Finndo](FinndoOfOberon): Presumed dead for the good of Amber, possibly in traying incident.
  + ![Third Generation](3rdgen.svg "Third Generation")[Eric](EricOfOberon): [Jewel of Judgement](JewelOfJudgement), repeatedly killed by [Norton](NortonOfBeastmasters) most recently.
- + ![Fourth Generation](4thgen.svg "Fourth Generation")RivkaOfBenedict: (aka Bridget/Paprika) [Sea of Chance](SeaOfChance) by her own volition, to avoid [Oberon](OberonOfCorwin)'s punishment for breaking his laws.
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")[Rivka](RivkaOfBenedict): (aka Bridget/Paprika) [Sea of Chance](SeaOfChance) by her own volition, to avoid [Oberon](OberonOfCorwin)'s punishment for breaking his laws.
  + ![Third Generation](3rdgen.svg "Third Generation")[Corwin](CorwinOfOberon) (Clown Prince): [Ygg](YggPromontory) still stomping about and being all pissy.
  + ![Third Generation](3rdgen.svg "Third Generation")[Corwin](CorwinOfOberon) (Sandy): Ruling [Pearl](CorwinPromontory), and keeping separate.
  + ![Fourth Generation](4thgen.svg "Fourth Generation")[Ingold](IngoldOfBenedict): Missing in the [Void](TheVoid), and the target of a fishing experiment.
  + ![Third Generation](3rdgen.svg "Third Generation")[Deirdre](DeirdreOfOberon): Hunting the rumored resurrection (#6) of [Gwen](GwenOfDworkin) in [Pearl](CorwinPromontory), and is currently [King](KingOfAmber) of [Amber](ShadowKolvir) with [Auricle](AuricleOfTir) as Regent.
- + ![Second Generation](2ndgen.svg "Second Generation")HillbillyDeirdre: The Goth member of [Hillbilly Amber](HillbillyAmber) made it through to local reality. Whereabouts unknown for some time.
+ + ![Second Generation](2ndgen.svg "Second Generation")[Hillbilly Deirdre](HillbillyDeirdre): The Goth member of [Hillbilly Amber](HillbillyAmber) made it through to local reality. Whereabouts unknown for some time. Rumored to have been haning out in a restaurant halfway down a cliff face.
  + ![Third Generation](3rdgen.svg "Third Generation")[Caine](CaineOfOberon): Scaled and Dead for Dragon slaying and destroying an alternate Chaos belonging to the [Winged Wyrm](WingedWyrm).
  + ![Fourth Generation](4thgen.svg "Fourth Generation")[K'rin](KrinOfCaine): [Jewel of Judgement](JewelOfJudgement), died saving [Caine](CaineOfOberon) (and [Raven](RavenOfCaine)).
- + ![Fourth Generation](4thgen.svg "Fourth Generation")[Raven](RavenOfCaine): [House Cara](HouseCara) at the party.
- + ![Fourth Generation](4thgen.svg "Fourth Generation")JohannOfBenedict: Missing in the [Shadow Purge](ShadowPurge), and so is his donkey.
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")[Raven](RavenOfCaine): [House Cara](HouseCara) at the party.  Occasionally going outside for a [Warriors'](WarriorsGuild) [Guild](ChaosGuilds) duel to make sure nothing in [Cara](HouseCara) gets broken in the process.
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")[Johann](JohannOfBenedict): (aka Sir Erik) Missing in the [Shadow Purge](ShadowPurge), and so is his donkey.
  + ![Third Generation](3rdgen.svg "Third Generation")[Fiona](FionaOfOberon): Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory) as a [Grey Sphere](GreySphere).
  + ![Third Generation](3rdgen.svg "Third Generation")[Bleys](BleysOfOberon): Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory) as a [Grey Sphere](GreySphere).
  + ![Fifth Generation](5thgen.svg "Fifth Generation")JanusOfIngold: [Darkover](DarkoverPromontory) doing world-settling logistics.
