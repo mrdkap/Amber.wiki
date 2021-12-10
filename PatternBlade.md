@@ -18,3 +18,5 @@ Known Pattern weapons are:
 [Duncan](DuncanOfGerard) created a large number of Pattern weapons and artifacts.
 
 I believe the Pattern Blade brought to a duel by someone defeated by [Janus](JanusOfIngold) is still floating around, but I forget where.
+
+See also the entry on [Logrus Blades](LogrusBlade) and [Morganti Weapons](MorgantiWeapons).
