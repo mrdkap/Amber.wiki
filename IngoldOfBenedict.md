@@ -5,10 +5,12 @@ Ingold is the eldest son of our local [Benedict](BenedictOfOberon), and is by fa
 There are some issues between [Benedict](BenedictOfOberon) and his son that are not public knowledge.
 
 Ingold's line includes:
- + Ingold's son, [Janus](JanusOfIngold)
-  + [Janus's](JanusOfIngold) daughter, [Gil](GilOfJanus)
-     + [Gil's](GilOfJanus) son, [Absalom](AbsalomOfGil)
-  + [Janus's](JanusOfIngold) daughter, [Calla](CallaOfJanus)
+ + [Janus](JanusOfIngold) - Ingold's eldest son, born soon after his pattern inauguration.
+   + [Gil](GilOfJanus) - [Janus's](JanusOfIngold) daughter
+     + [Absalom](AbsalomOfGil) - [Gil's](GilOfJanus) son
+   + [Calla](CallaOfJanus) - [Janus's](JanusOfIngold) daughter, 
+ + [Nasirdin](NazirdinOfIngold) - Another son of Ingold, born in Shadow Earth when he had tried to use the Pattern to take him to Corwin, after Eric's abandonment of him.
+   + [Al-Nazir](AlNazirOfNazirdin) - [Nasirdin](NasirdinOfIngold)'s son.
 
 <hr/>
 

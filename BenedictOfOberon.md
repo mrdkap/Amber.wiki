@@ -26,6 +26,7 @@ Also father of:
 
 Grandfather of:
  + [Janus](JanusOfIngold) - by [Ingold](IngoldOfBenedict)
+ + [Nasirdin](NazirdinOfIngold) - by [Ingold](IngoldOfBenedict)
  + [Charlemange](CobalteanRoyalFamily#charlemange) - by both [Beauregard](CobalteanRoyalFamily#beauregard) and [Cyndia](CobalteanRoyalFamily#cyndia) (grandfather on both sides)
  + [Samantha](CobalteanRoyalFamily#samantha) - by [Beauregard](CobalteanRoyalFamily#beauregard)
  + [Catherine](CobalteanRoyalFamily#catherine) - by [Beauregard](CobalteanRoyalFamily#beauregard)
@@ -41,6 +42,7 @@ Grandfather of:
 Great-Grandfather of:
  + [Calla](CallaOfJanus) - by [Janus](JanusOfIngold)
  + [Gil](GillOfJanus) - by [Janus](JanusOfIngold)
+ + [Al-Nazir](AlNazirOfNazirdin) - by [Nasirdin](NasirdinOfIngold)
  + [Dara](DaraOfOfOfBenedict) - by [Lintra's](LintraOfHendrake) grandchild ([Triumph's](TriumphOfBenedict) unnamed child is Dara's parent)
  + [Alan](CobalteanRoyalFamily#alan) - by [Catherine](CobalteanRoyalFamily#catherine)
  + [Theresa](CobalteanRoyalFamily#theresa) - by [Hadrian](CobalteanRoyalFamily#hadrian)

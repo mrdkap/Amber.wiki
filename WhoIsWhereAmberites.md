@@ -37,16 +37,16 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Fourth Generation](4thgen.svg "Fourth Generation")[K'rin](KrinOfCaine): [Jewel of Judgement](JewelOfJudgement), died saving [Caine](CaineOfOberon) (and [Raven](RavenOfCaine)).
  + ![Fourth Generation](4thgen.svg "Fourth Generation")[Raven](RavenOfCaine): [House Cara](HouseCara) at the party.  Occasionally going outside for a [Warriors'](WarriorsGuild) [Guild](ChaosGuilds) duel to make sure nothing in [Cara](HouseCara) gets broken in the process.
  + ![Fourth Generation](4thgen.svg "Fourth Generation")[Johann](JohannOfBenedict): (aka Sir Erik) Missing in the [Shadow Purge](ShadowPurge), and so is his donkey.
- + ![Fourth Generation](4thgen.svg "Fourth Generation")[Alhaserus](AlhaserusOfBenedict): a.k.a. The Wandering Jew.  In [Darkover](DarkoverPromontory) doing world-settling logistics.
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")[Alhaserus](AlhaserusOfBenedict): (a.k.a. The Wandering Jew)  In [Darkover](DarkoverPromontory) doing world-settling logistics.
  + ![Third Generation](3rdgen.svg "Third Generation")[Fiona](FionaOfOberon): Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory) as a [Grey Sphere](GreySphere).
  + ![Third Generation](3rdgen.svg "Third Generation")[Bleys](BleysOfOberon): Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory) as a [Grey Sphere](GreySphere).
  + ![Fifth Generation](5thgen.svg "Fifth Generation")JanusOfIngold: [Darkover](DarkoverPromontory) doing world-settling logistics.
  + ![Third Generation](3rdgen.svg "Third Generation")LlewellaOfOberon: Blinded, muted, spayed, cut off from all power sources possible, and awaiting her fate after trying to take over the [Courts](CourtsOfChaos).
  + ![Third Generation](3rdgen.svg "Third Generation")BrandOfOberon: Used up by [Clarissa](ClarissaOfDarkover) defending [Darkover](DarkoverPromontory) , after dying by falling into the [Abyss](TheAbyss), being resurrected by [Celeste](CelesteOfBleys) as possibly the first rescue from the [Jewel](JewelOfJudgement).
+ + ![Fourth Generation](4thgen.svg "Fourth Generation")[Neville](NevilleOfEric): (a.k.a. [King](KingOfAmber) Eric II of [Amber](ShadowKolvir) and the Great Savior of the [Golden Circle Kingdoms](GoldenCircleKingdoms)) Died in the Pattern Redraw at the end of the [Shadow Purge](ShaodwPurge). Theoretically in the eye-socket of the [Serpent](SerpentOfChaos), to be reunited with family when the [Eye of the Serpent](JewelOfJudgement) is returned.
  + ![Third Generation](3rdgen.svg "Third Generation")[Florimel](FlorimelOfOberon): (Flora) The [Courts of Chaos](CourtsOfChaos) last seen helping restructure [The Courts](CorutsOfChaos).
  + ![Fifth Generation](5thgen.svg "Fifth Generation")IseultOfAlhaserus: [Darkover](DarkoverPromontory) at the AngryChildrenTea.
  + ![Third Generation](3rdgen.svg "Third Generation")[Julian](JulianOfOberon): [Jewel of Judgement](JewelOfJudgement), although he's been killed a few times now.
- + ![Fourth Generation](4thgen.svg "Fourth Generation")NevilleOfEric: a.k.a. [King](KingOfAmber) Eric II of [Amber](ShadowKolvir) and the Great Savior of the [Golden Circle Kingdoms](GoldenCircleKingdoms). Died in the Pattern Redraw at the end of the [Shadow Purge](ShaodwPurge). Theoretically in the eye-socket of the [Serpent](SerpentOfChaos), to be reunited with family when the [Eye of the Serpent](JewelOfJudgement) is returned.
  + ![Third Generation](3rdgen.svg "Third Generation")[Gerard](GerardOfOberon): Missing in the [Shadow Purge](ShadowPurge).
  + ![Fifth Generation](5thgen.svg "Fifth Generation")NazirdinOfIngold: [Darkover](DarkoverPromontory) doing world-settling logistics.
  + ![Fourth Generation](4thgen.svg "Fourth Generation")[Zacharias](ZachariasOfJulian): (Zach) [Amber](KolvirPromontory#shadowkolvir) helping re-stablize the [Golden Circle](GoldenCircleKingdoms).
@@ -67,7 +67,7 @@ This is a dot-generated picture (dot -Tsvg LocalAmberFamily.gv -o LocalAmberFami
  + ![Fourth Generation](4thgen.svg "Fourth Generation")AlisterOfBleys: JewelOfJudgement.
  + ![Seventh Generation](7thgen.svg "Seventh Generation")AbsalomOfGil: [Darkover](DarkoverPromontory) doing world-settling logistics.
  + ![Fourth Generation](4thgen.svg "Fourth Generation")VelariaOfGerard: Whereabouts Unknown.
- + ![Sixth Generation](6thgen.svg "Sixth Generation")Al-NazirOfNazirdin: [Darkover](DarkoverPromontory) doing world-settling logistics.
+ + ![Sixth Generation](6thgen.svg "Sixth Generation")[Al-Nazir](AlNazirOfNazirdin): [Darkover](DarkoverPromontory) doing world-settling logistics.
  + ![Fourth Generation](4thgen.svg "Fourth Generation")TalosOfRandomAdopted: [Darkover](DarkoverPromontory) at the AngryChildrenTea.
  + ![Fourth Generation](4thgen.svg "Fourth Generation")JackieOfFlorimel: [Darkover](DarkoverPromontory) at the AngryChildrenTea.
  + ![Sixth Generation](6thgen.svg "Sixth Generation")DaraOfOfOfBenedict: CourtsOfChaos in the care of the healers guild?
