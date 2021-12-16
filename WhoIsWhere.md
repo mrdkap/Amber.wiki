@@ -27,3 +27,7 @@ This page is primarily for players to keep track of PC and NPC locations. The pl
 ## Or This way:
 
 {% include_relative WhoIsWhereAmberites.md %}
+
+## Or this way:
+
+![WhoIsWhereAmberites](WhoIsWhereAmberites)
