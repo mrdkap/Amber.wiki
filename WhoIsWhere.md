@@ -20,14 +20,26 @@ This page is primarily for players to keep track of PC and NPC locations. The pl
  + [Superhero Group](WhoIsWhereSuperheroGroup)
  + [Dead](WhoIsWhereDead)
 
-## Everything included:
+## The included sections:
 
-{% include_relative WhoIsWhereAmberites %}
+<details><summary>Amberites</summary>
 
-## Or This way:
+{% capture my_include %}{% include_relative WhoIsWhereAmberites.md %}{% endcapture %}
+{{ my_include | markdownify }}
 
-{% include_relative WhoIsWhereAmberites.md %}
+</details>
 
-## Or this way:
+<details><summary>Hamsterites</summary>
 
-![WhoIsWhereAmberites](WhoIsWhereAmberites)
+{% capture my_include %}{% include_relative WhoIsWhereHamsterites.md %}{% endcapture %}
+{{ my_include | markdownify }}
+
+</details>
+
+<details><summary>Cobalteans</summary>
+
+{% capture my_include %}{% include_relative WhoIsWhereCobalteans.md %}{% endcapture %}
+{{ my_include | markdownify }}
+
+</details>
+
