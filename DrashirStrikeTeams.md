@@ -38,12 +38,31 @@ Team makeup:
    an ace in the hole to be in play and not be seen on the board
    until the endgame, he'll give Bravo the mission and know they will
    be there and ready when the time comes. The team has experts in
-   survival and resource acquisition.
+   survival and resource acquisition. Cal Flirts with everyone, but
+   low-key means it with Millie and Cycle. J-Rig and Cycle are
+   besties. Optics and J-Rig have a NSA physical relationship, because
+   her heart actually belongs to someone on another team. Cycle and
+   Millie are close. Optics see Millie as a Big Brother. She sometimes
+   has impure thoughts about him (she is absolutely poly) and when
+   she does, she takes J-Rig into a corner to horizontally work out
+   the aggression. (Although she does not tell J-Rig what the stimuli
+   is, and he frankly doesn't care.) 
    + [Millie](MaximillianMastersonIII)
-   - 
-   - 
-   - 
-   - 
+   - Cal (F): Think Melida May/The Cavalry from Agents of Shield with
+     Ming-Na Wen actual personality (sultry/sassy)
+   - Optics (F): Sniper trained by Drae. Youngest on Bravo and their
+     personal relations specialist. Always up to date on current
+     trends, and can blend in with people
+   - J-Rig (M): A high end techie who loves cutting-edge tech, but
+     adores breaking it down to the most basic bits. If somene watched
+     MacGuyver and thought: "How do I do that?" for 25 years, they'd
+     grow up to be J-Rig
+   - Cycle (NB): Always studying on the different ways to make due no
+     matter where you are. Spends their free time being dropped in
+     locations with nothing but the clothes on their back and making
+     it back to base in time for the next assignment.  Has a game with
+     J-Rig where they talk about how they would build a working
+     situation from some random location they pull up on a map.
  * Charlie
    They are all about distractions. The specialists there handle
    practical gear as well as hacking into enemy communications when
